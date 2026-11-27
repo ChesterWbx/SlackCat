@@ -1,0 +1,4384 @@
+{
+  "glossary": {
+    "the": {
+      "pos": "art.",
+      "phonetic": "/ðə/",
+      "meaning": "这；该（定冠词）",
+      "explain": "used before a noun to talk about a particular thing"
+    },
+    "a": {
+      "pos": "art.",
+      "phonetic": "/ə/",
+      "meaning": "一个（不定冠词）",
+      "explain": "used before a singular noun that is not specific"
+    },
+    "and": {
+      "pos": "conj.",
+      "phonetic": "/ənd/",
+      "meaning": "和；而且",
+      "explain": "used to join words or ideas"
+    },
+    "was": {
+      "pos": "v.",
+      "phonetic": "/wɒz/",
+      "meaning": "是（be 的过去式，单数）",
+      "explain": "past tense of be, used with I, he, she, it"
+    },
+    "i": {
+      "pos": "pron.",
+      "phonetic": "/aɪ/",
+      "meaning": "我",
+      "explain": "the person who is speaking"
+    },
+    "to": {
+      "pos": "prep.",
+      "phonetic": "/tə/",
+      "meaning": "到；向；去",
+      "explain": "showing direction, place or purpose"
+    },
+    "he": {
+      "pos": "pron.",
+      "phonetic": "/hiː/",
+      "meaning": "他",
+      "explain": "a male person already mentioned"
+    },
+    "she": {
+      "pos": "pron.",
+      "phonetic": "/ʃiː/",
+      "meaning": "她",
+      "explain": "a female person already mentioned"
+    },
+    "in": {
+      "pos": "prep.",
+      "phonetic": "/ɪn/",
+      "meaning": "在…里；在…内",
+      "explain": "inside something or a place"
+    },
+    "of": {
+      "pos": "prep.",
+      "phonetic": "/əv/",
+      "meaning": "…的；属于",
+      "explain": "showing what something belongs to or is part of"
+    },
+    "said": {
+      "pos": "v.",
+      "phonetic": "/sed/",
+      "meaning": "说（say 的过去式）",
+      "explain": "past tense of say"
+    },
+    "her": {
+      "pos": "pron.",
+      "phonetic": "/hɜː(r)/",
+      "meaning": "她的；她（宾格）",
+      "explain": "belonging to a female, or the object form of she"
+    },
+    "it": {
+      "pos": "pron.",
+      "phonetic": "/ɪt/",
+      "meaning": "它",
+      "explain": "the thing already mentioned"
+    },
+    "but": {
+      "pos": "conj.",
+      "phonetic": "/bʌt/",
+      "meaning": "但是",
+      "explain": "used to introduce something different"
+    },
+    "not": {
+      "pos": "adv.",
+      "phonetic": "/nɒt/",
+      "meaning": "不；没有",
+      "explain": "used to make a word or sentence negative"
+    },
+    "had": {
+      "pos": "v.",
+      "phonetic": "/hæd/",
+      "meaning": "有（have 的过去式）",
+      "explain": "past tense of have"
+    },
+    "for": {
+      "pos": "prep.",
+      "phonetic": "/fə(r)/",
+      "meaning": "为了；给",
+      "explain": "intended to be given to or used by"
+    },
+    "on": {
+      "pos": "prep.",
+      "phonetic": "/ɒn/",
+      "meaning": "在…上",
+      "explain": "touching the top surface of something"
+    },
+    "him": {
+      "pos": "pron.",
+      "phonetic": "/hɪm/",
+      "meaning": "他（宾格）",
+      "explain": "the object form of he"
+    },
+    "with": {
+      "pos": "prep.",
+      "phonetic": "/wɪð/",
+      "meaning": "和…一起；带有",
+      "explain": "together with, or having"
+    },
+    "me": {
+      "pos": "pron.",
+      "phonetic": "/miː/",
+      "meaning": "我（宾格）",
+      "explain": "the object form of I"
+    },
+    "his": {
+      "pos": "pron.",
+      "phonetic": "/hɪz/",
+      "meaning": "他的",
+      "explain": "belonging to a male"
+    },
+    "you": {
+      "pos": "pron.",
+      "phonetic": "/juː/",
+      "meaning": "你；你们",
+      "explain": "the person or people being spoken to"
+    },
+    "at": {
+      "pos": "prep.",
+      "phonetic": "/ət/",
+      "meaning": "在（某处或某时）",
+      "explain": "used to show a place or time"
+    },
+    "man": {
+      "pos": "n.",
+      "phonetic": "/mæn/",
+      "meaning": "男人；人",
+      "explain": "an adult male person"
+    },
+    "were": {
+      "pos": "v.",
+      "phonetic": "/wɜː(r)/",
+      "meaning": "是（be 的过去式，复数）",
+      "explain": "past tense of be, used with we, you, they"
+    },
+    "one": {
+      "pos": "num.",
+      "phonetic": "/wʌn/",
+      "meaning": "一；一个",
+      "explain": "the number 1"
+    },
+    "they": {
+      "pos": "pron.",
+      "phonetic": "/ðeɪ/",
+      "meaning": "他们",
+      "explain": "more than one person already mentioned"
+    },
+    "there": {
+      "pos": "adv.",
+      "phonetic": "/ðeə(r)/",
+      "meaning": "那里；有（存在）",
+      "explain": "in or to that place, or used with be to say something exists"
+    },
+    "then": {
+      "pos": "adv.",
+      "phonetic": "/ðen/",
+      "meaning": "然后；那时",
+      "explain": "after that, or at that time"
+    },
+    "my": {
+      "pos": "pron.",
+      "phonetic": "/maɪ/",
+      "meaning": "我的",
+      "explain": "belonging to me"
+    },
+    "that": {
+      "pos": "pron.",
+      "phonetic": "/ðæt/",
+      "meaning": "那个；…的",
+      "explain": "the thing further away, or used to join clauses"
+    },
+    "came": {
+      "pos": "v.",
+      "phonetic": "/keɪm/",
+      "meaning": "来（come 的过去式）",
+      "explain": "past tense of come"
+    },
+    "who": {
+      "pos": "pron.",
+      "phonetic": "/huː/",
+      "meaning": "谁；…的人",
+      "explain": "used to ask about people, or to introduce a clause about a person"
+    },
+    "did": {
+      "pos": "v.",
+      "phonetic": "/dɪd/",
+      "meaning": "做（do 的过去式）",
+      "explain": "past tense of do"
+    },
+    "up": {
+      "pos": "adv.",
+      "phonetic": "/ʌp/",
+      "meaning": "向上；起来",
+      "explain": "towards a higher place"
+    },
+    "them": {
+      "pos": "pron.",
+      "phonetic": "/ðem/",
+      "meaning": "他们（宾格）",
+      "explain": "the object form of they"
+    },
+    "could": {
+      "pos": "v.",
+      "phonetic": "/kʊd/",
+      "meaning": "能；可以（can 的过去式）",
+      "explain": "past tense of can, or used for possibility"
+    },
+    "have": {
+      "pos": "v.",
+      "phonetic": "/hæv/",
+      "meaning": "有",
+      "explain": "to own or hold something"
+    },
+    "we": {
+      "pos": "pron.",
+      "phonetic": "/wiː/",
+      "meaning": "我们",
+      "explain": "the speaker together with others"
+    },
+    "long": {
+      "pos": "adj.",
+      "phonetic": "/lɒŋ/",
+      "meaning": "长的；久的",
+      "explain": "measuring a great distance or time"
+    },
+    "time": {
+      "pos": "n.",
+      "phonetic": "/taɪm/",
+      "meaning": "时间；次数",
+      "explain": "what is measured in minutes, hours and years"
+    },
+    "told": {
+      "pos": "v.",
+      "phonetic": "/təʊld/",
+      "meaning": "告诉（tell 的过去式）",
+      "explain": "past tense of tell"
+    },
+    "room": {
+      "pos": "n.",
+      "phonetic": "/ruːm/",
+      "meaning": "房间；空间",
+      "explain": "a part of a building with walls, or space"
+    },
+    "when": {
+      "pos": "conj.",
+      "phonetic": "/wen/",
+      "meaning": "当…时；什么时候",
+      "explain": "at the time that"
+    },
+    "be": {
+      "pos": "v.",
+      "phonetic": "/biː/",
+      "meaning": "是；成为",
+      "explain": "used to link a subject with a description"
+    },
+    "stood": {
+      "pos": "v.",
+      "phonetic": "/stʊd/",
+      "meaning": "站立；站着（stand 的过去式）",
+      "explain": "past tense of stand"
+    },
+    "small": {
+      "pos": "adj.",
+      "phonetic": "/smɔːl/",
+      "meaning": "小的",
+      "explain": "not large in size"
+    },
+    "go": {
+      "pos": "v.",
+      "phonetic": "/ɡəʊ/",
+      "meaning": "去",
+      "explain": "to move to another place"
+    },
+    "little": {
+      "pos": "adj.",
+      "phonetic": "/ˈlɪtl/",
+      "meaning": "小的；少的",
+      "explain": "small in size or amount"
+    },
+    "ran": {
+      "pos": "v.",
+      "phonetic": "/ræn/",
+      "meaning": "跑（run 的过去式）",
+      "explain": "past tense of run"
+    },
+    "into": {
+      "pos": "prep.",
+      "phonetic": "/ˈɪntə/",
+      "meaning": "进入；到…里",
+      "explain": "to the inside of something"
+    },
+    "down": {
+      "pos": "adv.",
+      "phonetic": "/daʊn/",
+      "meaning": "向下",
+      "explain": "towards a lower place"
+    },
+    "table": {
+      "pos": "n.",
+      "phonetic": "/ˈteɪbl/",
+      "meaning": "桌子；表格",
+      "explain": "a piece of furniture with a flat top"
+    },
+    "saw": {
+      "pos": "v.",
+      "phonetic": "/sɔː/",
+      "meaning": "看见（see 的过去式）",
+      "explain": "past tense of see"
+    },
+    "so": {
+      "pos": "adv.",
+      "phonetic": "/səʊ/",
+      "meaning": "如此；所以",
+      "explain": "to that degree, or for that reason"
+    },
+    "away": {
+      "pos": "adv.",
+      "phonetic": "/əˈweɪ/",
+      "meaning": "离开；远离",
+      "explain": "to another place, or at a distance"
+    },
+    "will": {
+      "pos": "v.",
+      "phonetic": "/wɪl/",
+      "meaning": "将要；会",
+      "explain": "used to talk about the future"
+    },
+    "took": {
+      "pos": "v.",
+      "phonetic": "/tʊk/",
+      "meaning": "拿；带走（take 的过去式）",
+      "explain": "past tense of take"
+    },
+    "never": {
+      "pos": "adv.",
+      "phonetic": "/ˈnevə(r)/",
+      "meaning": "从不",
+      "explain": "not at any time"
+    },
+    "an": {
+      "pos": "art.",
+      "phonetic": "/ən/",
+      "meaning": "一个（元音前）",
+      "explain": "used before a singular noun beginning with a vowel sound"
+    },
+    "as": {
+      "pos": "conj.",
+      "phonetic": "/əz/",
+      "meaning": "像；作为；当…时",
+      "explain": "in the same way, or while"
+    },
+    "too": {
+      "pos": "adv.",
+      "phonetic": "/tuː/",
+      "meaning": "也；太",
+      "explain": "also, or more than is wanted"
+    },
+    "sat": {
+      "pos": "v.",
+      "phonetic": "/sæt/",
+      "meaning": "坐（sit 的过去式）",
+      "explain": "past tense of sit"
+    },
+    "all": {
+      "pos": "det.",
+      "phonetic": "/ɔːl/",
+      "meaning": "所有；全部",
+      "explain": "every one or the whole of something"
+    },
+    "three": {
+      "pos": "num.",
+      "phonetic": "/θriː/",
+      "meaning": "三",
+      "explain": "the number 3"
+    },
+    "asked": {
+      "pos": "v.",
+      "phonetic": "/ɑːskt/",
+      "meaning": "问；请求（ask 的过去式）",
+      "explain": "past tense of ask"
+    },
+    "like": {
+      "pos": "prep.",
+      "phonetic": "/laɪk/",
+      "meaning": "像；喜欢",
+      "explain": "similar to, or to enjoy something"
+    },
+    "wanted": {
+      "pos": "v.",
+      "phonetic": "/ˈwɒntɪd/",
+      "meaning": "想要（want 的过去式）",
+      "explain": "past tense of want"
+    },
+    "first": {
+      "pos": "adj.",
+      "phonetic": "/fɜːst/",
+      "meaning": "第一的；首先",
+      "explain": "coming before all others"
+    },
+    "life": {
+      "pos": "n.",
+      "phonetic": "/laɪf/",
+      "meaning": "生活；生命",
+      "explain": "the time you are alive, or the way you live"
+    },
+    "night": {
+      "pos": "n.",
+      "phonetic": "/naɪt/",
+      "meaning": "夜晚",
+      "explain": "the dark part of the day"
+    },
+    "people": {
+      "pos": "n.",
+      "phonetic": "/ˈpiːpl/",
+      "meaning": "人们",
+      "explain": "more than one person"
+    },
+    "old": {
+      "pos": "adj.",
+      "phonetic": "/əʊld/",
+      "meaning": "老的；旧的",
+      "explain": "having lived a long time, or not new"
+    },
+    "back": {
+      "pos": "adv.",
+      "phonetic": "/bæk/",
+      "meaning": "回到；向后",
+      "explain": "to the place you came from, or backwards"
+    },
+    "dead": {
+      "pos": "adj.",
+      "phonetic": "/ded/",
+      "meaning": "死的",
+      "explain": "no longer alive"
+    },
+    "went": {
+      "pos": "v.",
+      "phonetic": "/went/",
+      "meaning": "去（go 的过去式）",
+      "explain": "past tense of go"
+    },
+    "very": {
+      "pos": "adv.",
+      "phonetic": "/ˈveri/",
+      "meaning": "非常",
+      "explain": "used to make an adjective stronger"
+    },
+    "door": {
+      "pos": "n.",
+      "phonetic": "/dɔː(r)/",
+      "meaning": "门",
+      "explain": "the part you open to go into a room or building"
+    },
+    "only": {
+      "pos": "adv.",
+      "phonetic": "/ˈəʊnli/",
+      "meaning": "只；仅仅",
+      "explain": "no more than, and nothing else"
+    },
+    "met": {
+      "pos": "v.",
+      "phonetic": "/met/",
+      "meaning": "遇见（meet 的过去式）",
+      "explain": "past tense of meet"
+    },
+    "other": {
+      "pos": "adj.",
+      "phonetic": "/ˈʌðə(r)/",
+      "meaning": "其他的",
+      "explain": "different from the one mentioned"
+    },
+    "laughed": {
+      "pos": "v.",
+      "phonetic": "/lɑːft/",
+      "meaning": "笑（laugh 的过去式）",
+      "explain": "past tense of laugh"
+    },
+    "angry": {
+      "pos": "adj.",
+      "phonetic": "/ˈæŋɡri/",
+      "meaning": "生气的",
+      "explain": "feeling strong displeasure"
+    },
+    "are": {
+      "pos": "v.",
+      "phonetic": "/ɑː(r)/",
+      "meaning": "是（be 的现在式复数）",
+      "explain": "present tense of be with we, you, they"
+    },
+    "been": {
+      "pos": "v.",
+      "phonetic": "/biːn/",
+      "meaning": "是（be 的过去分词）",
+      "explain": "past participle of be"
+    },
+    "dog": {
+      "pos": "n.",
+      "phonetic": "/dɒɡ/",
+      "meaning": "狗",
+      "explain": "an animal that people keep as a pet"
+    },
+    "fire": {
+      "pos": "n.",
+      "phonetic": "/ˈfaɪə(r)/",
+      "meaning": "火；火灾",
+      "explain": "the flames and heat produced by burning"
+    },
+    "from": {
+      "pos": "prep.",
+      "phonetic": "/frəm/",
+      "meaning": "从；来自",
+      "explain": "showing the place or point something starts at"
+    },
+    "bed": {
+      "pos": "n.",
+      "phonetic": "/bed/",
+      "meaning": "床",
+      "explain": "the piece of furniture you sleep on"
+    },
+    "morning": {
+      "pos": "n.",
+      "phonetic": "/ˈmɔːnɪŋ/",
+      "meaning": "早晨",
+      "explain": "the early part of the day"
+    },
+    "called": {
+      "pos": "v.",
+      "phonetic": "/kɔːld/",
+      "meaning": "叫；喊（call 的过去式）",
+      "explain": "past tense of call; also means named"
+    },
+    "home": {
+      "pos": "n.",
+      "phonetic": "/həʊm/",
+      "meaning": "家",
+      "explain": "the place where you live"
+    },
+    "friends": {
+      "pos": "n.",
+      "phonetic": "/frendz/",
+      "meaning": "朋友（复数）",
+      "explain": "people you like and know well"
+    },
+    "men": {
+      "pos": "n.",
+      "phonetic": "/men/",
+      "meaning": "男人（复数）",
+      "explain": "more than one man"
+    },
+    "under": {
+      "pos": "prep.",
+      "phonetic": "/ˈʌndə(r)/",
+      "meaning": "在…下面",
+      "explain": "below or beneath something"
+    },
+    "nothing": {
+      "pos": "pron.",
+      "phonetic": "/ˈnʌθɪŋ/",
+      "meaning": "没有什么",
+      "explain": "not anything"
+    },
+    "white": {
+      "pos": "adj.",
+      "phonetic": "/waɪt/",
+      "meaning": "白色的",
+      "explain": "the colour of snow or milk"
+    },
+    "fell": {
+      "pos": "v.",
+      "phonetic": "/fel/",
+      "meaning": "落下（fall 的过去式）",
+      "explain": "past tense of fall"
+    },
+    "opened": {
+      "pos": "v.",
+      "phonetic": "/ˈəʊpənd/",
+      "meaning": "打开（open 的过去式）",
+      "explain": "past tense of open"
+    },
+    "through": {
+      "pos": "prep.",
+      "phonetic": "/θruː/",
+      "meaning": "穿过",
+      "explain": "from one side to the other"
+    },
+    "began": {
+      "pos": "v.",
+      "phonetic": "/bɪˈɡæn/",
+      "meaning": "开始（begin 的过去式）",
+      "explain": "past tense of begin"
+    },
+    "large": {
+      "pos": "adj.",
+      "phonetic": "/lɑːdʒ/",
+      "meaning": "大的",
+      "explain": "big in size or amount"
+    },
+    "still": {
+      "pos": "adv.",
+      "phonetic": "/stɪl/",
+      "meaning": "仍然；静止",
+      "explain": "continuing until now, or not moving"
+    },
+    "head": {
+      "pos": "n.",
+      "phonetic": "/hed/",
+      "meaning": "头；头部",
+      "explain": "the top part of the body"
+    },
+    "made": {
+      "pos": "v.",
+      "phonetic": "/meɪd/",
+      "meaning": "做（make 的过去式）",
+      "explain": "past tense of make"
+    },
+    "thought": {
+      "pos": "v.",
+      "phonetic": "/θɔːt/",
+      "meaning": "想（think 的过去式）",
+      "explain": "past tense of think"
+    },
+    "here": {
+      "pos": "adv.",
+      "phonetic": "/hɪə(r)/",
+      "meaning": "这里",
+      "explain": "in or to this place"
+    },
+    "do": {
+      "pos": "v.",
+      "phonetic": "/duː/",
+      "meaning": "做",
+      "explain": "to perform an action"
+    },
+    "became": {
+      "pos": "v.",
+      "phonetic": "/bɪˈkeɪm/",
+      "meaning": "变成（become 的过去式）",
+      "explain": "past tense of become"
+    },
+    "red": {
+      "pos": "adj.",
+      "phonetic": "/red/",
+      "meaning": "红色的",
+      "explain": "the colour of blood"
+    },
+    "heard": {
+      "pos": "v.",
+      "phonetic": "/hɜːd/",
+      "meaning": "听见（hear 的过去式）",
+      "explain": "past tense of hear"
+    },
+    "voice": {
+      "pos": "n.",
+      "phonetic": "/vɔɪs/",
+      "meaning": "嗓音；声音",
+      "explain": "the sound you make when you speak"
+    },
+    "gold": {
+      "pos": "n.",
+      "phonetic": "/ɡəʊld/",
+      "meaning": "黄金",
+      "explain": "a valuable yellow metal"
+    },
+    "north": {
+      "pos": "n.",
+      "phonetic": "/nɔːθ/",
+      "meaning": "北方",
+      "explain": "the direction on your left when you face the sunrise"
+    },
+    "place": {
+      "pos": "n.",
+      "phonetic": "/pleɪs/",
+      "meaning": "地方",
+      "explain": "a particular area or position"
+    },
+    "love": {
+      "pos": "v.",
+      "phonetic": "/lʌv/",
+      "meaning": "爱",
+      "explain": "to care about someone very much"
+    },
+    "loved": {
+      "pos": "v.",
+      "phonetic": "/lʌvd/",
+      "meaning": "爱（love 的过去式）",
+      "explain": "past tense of love"
+    },
+    "by": {
+      "pos": "prep.",
+      "phonetic": "/baɪ/",
+      "meaning": "由；在旁边",
+      "explain": "showing who did something, or near"
+    },
+    "day": {
+      "pos": "n.",
+      "phonetic": "/deɪ/",
+      "meaning": "白天；一天",
+      "explain": "24 hours, or the light part of the day"
+    },
+    "see": {
+      "pos": "v.",
+      "phonetic": "/siː/",
+      "meaning": "看见",
+      "explain": "to notice with your eyes"
+    },
+    "your": {
+      "pos": "pron.",
+      "phonetic": "/jɔː(r)/",
+      "meaning": "你的",
+      "explain": "belonging to you"
+    },
+    "good": {
+      "pos": "adj.",
+      "phonetic": "/ɡʊd/",
+      "meaning": "好的",
+      "explain": "of high quality or pleasant"
+    },
+    "died": {
+      "pos": "v.",
+      "phonetic": "/daɪd/",
+      "meaning": "死（die 的过去式）",
+      "explain": "past tense of die"
+    },
+    "ever": {
+      "pos": "adv.",
+      "phonetic": "/ˈevə(r)/",
+      "meaning": "曾经；在任何时候",
+      "explain": "at any time"
+    },
+    "shall": {
+      "pos": "v.",
+      "phonetic": "/ʃæl/",
+      "meaning": "将要；应该",
+      "explain": "used with I and we for the future or offers"
+    },
+    "late": {
+      "pos": "adj.",
+      "phonetic": "/leɪt/",
+      "meaning": "晚的；迟的",
+      "explain": "after the expected time"
+    },
+    "every": {
+      "pos": "det.",
+      "phonetic": "/ˈevri/",
+      "meaning": "每一个",
+      "explain": "each one of a group"
+    },
+    "tiny": {
+      "pos": "adj.",
+      "phonetic": "/ˈtaɪni/",
+      "meaning": "极小的",
+      "explain": "extremely small"
+    },
+    "far": {
+      "pos": "adv.",
+      "phonetic": "/fɑː(r)/",
+      "meaning": "远",
+      "explain": "a long distance away"
+    },
+    "put": {
+      "pos": "v.",
+      "phonetic": "/pʊt/",
+      "meaning": "放",
+      "explain": "to move something to a place"
+    },
+    "floor": {
+      "pos": "n.",
+      "phonetic": "/flɔː(r)/",
+      "meaning": "地板；楼层",
+      "explain": "the flat surface you walk on inside"
+    },
+    "own": {
+      "pos": "adj.",
+      "phonetic": "/əʊn/",
+      "meaning": "自己的",
+      "explain": "belonging to a particular person"
+    },
+    "out": {
+      "pos": "adv.",
+      "phonetic": "/aʊt/",
+      "meaning": "出去；外面",
+      "explain": "away from the inside"
+    },
+    "cold": {
+      "pos": "adj.",
+      "phonetic": "/kəʊld/",
+      "meaning": "冷的",
+      "explain": "having a low temperature"
+    },
+    "work": {
+      "pos": "v.",
+      "phonetic": "/wɜːk/",
+      "meaning": "工作",
+      "explain": "to do a job"
+    },
+    "know": {
+      "pos": "v.",
+      "phonetic": "/nəʊ/",
+      "meaning": "知道",
+      "explain": "to have information in your mind"
+    },
+    "once": {
+      "pos": "adv.",
+      "phonetic": "/wʌns/",
+      "meaning": "一次；曾经",
+      "explain": "one time, or in the past"
+    },
+    "afraid": {
+      "pos": "adj.",
+      "phonetic": "/əˈfreɪd/",
+      "meaning": "害怕的",
+      "explain": "feeling fear"
+    },
+    "eyes": {
+      "pos": "n.",
+      "phonetic": "/aɪz/",
+      "meaning": "眼睛（复数）",
+      "explain": "the parts of the body you see with"
+    },
+    "wind": {
+      "pos": "n.",
+      "phonetic": "/wɪnd/",
+      "meaning": "风",
+      "explain": "air moving quickly"
+    },
+    "strong": {
+      "pos": "adj.",
+      "phonetic": "/strɒŋ/",
+      "meaning": "强壮的；强烈的",
+      "explain": "having great physical power"
+    },
+    "needed": {
+      "pos": "v.",
+      "phonetic": "/ˈniːdɪd/",
+      "meaning": "需要（need 的过去式）",
+      "explain": "past tense of need"
+    },
+    "learned": {
+      "pos": "v.",
+      "phonetic": "/lɜːnd/",
+      "meaning": "学会（learn 的过去式）",
+      "explain": "past tense of learn"
+    },
+    "must": {
+      "pos": "v.",
+      "phonetic": "/mʌst/",
+      "meaning": "必须",
+      "explain": "used to say something is necessary"
+    },
+    "hard": {
+      "pos": "adj.",
+      "phonetic": "/hɑːd/",
+      "meaning": "困难的；坚硬的",
+      "explain": "difficult, or firm and solid"
+    },
+    "named": {
+      "pos": "v.",
+      "phonetic": "/neɪmd/",
+      "meaning": "名叫；命名",
+      "explain": "called by a particular name"
+    },
+    "water": {
+      "pos": "n.",
+      "phonetic": "/ˈwɔːtə(r)/",
+      "meaning": "水",
+      "explain": "the clear liquid that falls as rain"
+    },
+    "wild": {
+      "pos": "adj.",
+      "phonetic": "/waɪld/",
+      "meaning": "野生的；狂野的",
+      "explain": "living or growing in nature, not controlled"
+    },
+    "dark": {
+      "pos": "adj.",
+      "phonetic": "/dɑːk/",
+      "meaning": "黑暗的",
+      "explain": "with little or no light"
+    },
+    "call": {
+      "pos": "v.",
+      "phonetic": "/kɔːl/",
+      "meaning": "叫；打电话",
+      "explain": "to speak loudly, or to phone someone"
+    },
+    "over": {
+      "pos": "prep.",
+      "phonetic": "/ˈəʊvə(r)/",
+      "meaning": "在…上方；越过",
+      "explain": "above or across something"
+    },
+    "about": {
+      "pos": "prep.",
+      "phonetic": "/əˈbaʊt/",
+      "meaning": "关于；大约",
+      "explain": "on the subject of, or roughly"
+    },
+    "smiled": {
+      "pos": "v.",
+      "phonetic": "/smaɪld/",
+      "meaning": "微笑（smile 的过去式）",
+      "explain": "past tense of smile"
+    },
+    "want": {
+      "pos": "v.",
+      "phonetic": "/wɒnt/",
+      "meaning": "想要",
+      "explain": "to wish for something"
+    },
+    "family": {
+      "pos": "n.",
+      "phonetic": "/ˈfæməli/",
+      "meaning": "家庭；家人",
+      "explain": "a group of parents and children"
+    },
+    "left": {
+      "pos": "v.",
+      "phonetic": "/left/",
+      "meaning": "离开（leave 的过去式）",
+      "explain": "past tense of leave"
+    },
+    "without": {
+      "pos": "prep.",
+      "phonetic": "/wɪˈðaʊt/",
+      "meaning": "没有",
+      "explain": "not having something"
+    },
+    "years": {
+      "pos": "n.",
+      "phonetic": "/jɪəz/",
+      "meaning": "年（复数）",
+      "explain": "periods of twelve months"
+    },
+    "these": {
+      "pos": "det.",
+      "phonetic": "/ðiːz/",
+      "meaning": "这些",
+      "explain": "the plural of this"
+    },
+    "school": {
+      "pos": "n.",
+      "phonetic": "/skuːl/",
+      "meaning": "学校",
+      "explain": "a place where children learn"
+    },
+    "woman": {
+      "pos": "n.",
+      "phonetic": "/ˈwʊmən/",
+      "meaning": "女人",
+      "explain": "an adult female person"
+    },
+    "more": {
+      "pos": "adv.",
+      "phonetic": "/mɔː(r)/",
+      "meaning": "更多",
+      "explain": "a larger amount"
+    },
+    "father": {
+      "pos": "n.",
+      "phonetic": "/ˈfɑːðə(r)/",
+      "meaning": "父亲",
+      "explain": "a male parent"
+    },
+    "sent": {
+      "pos": "v.",
+      "phonetic": "/sent/",
+      "meaning": "送；寄（send 的过去式）",
+      "explain": "past tense of send"
+    },
+    "help": {
+      "pos": "v.",
+      "phonetic": "/help/",
+      "meaning": "帮助",
+      "explain": "to make things easier for someone"
+    },
+    "where": {
+      "pos": "adv.",
+      "phonetic": "/weə(r)/",
+      "meaning": "哪里；在…的地方",
+      "explain": "in or to what place"
+    },
+    "hand": {
+      "pos": "n.",
+      "phonetic": "/hænd/",
+      "meaning": "手",
+      "explain": "the part at the end of your arm"
+    },
+    "cannot": {
+      "pos": "v.",
+      "phonetic": "/ˈkænɒt/",
+      "meaning": "不能",
+      "explain": "cannot; the negative of can"
+    },
+    "take": {
+      "pos": "v.",
+      "phonetic": "/teɪk/",
+      "meaning": "拿；带走",
+      "explain": "to get hold of something and carry it"
+    },
+    "sitting": {
+      "pos": "v.",
+      "phonetic": "/ˈsɪtɪŋ/",
+      "meaning": "坐着（sit 的现在分词）",
+      "explain": "the -ing form of sit"
+    },
+    "tree": {
+      "pos": "n.",
+      "phonetic": "/triː/",
+      "meaning": "树",
+      "explain": "a tall plant with a wooden trunk and branches"
+    },
+    "sister": {
+      "pos": "n.",
+      "phonetic": "/ˈsɪstə(r)/",
+      "meaning": "姐妹",
+      "explain": "a girl or woman with the same parents as you"
+    },
+    "dear": {
+      "pos": "adj.",
+      "phonetic": "/dɪə(r)/",
+      "meaning": "亲爱的",
+      "explain": "used to show affection, or loved"
+    },
+    "hole": {
+      "pos": "n.",
+      "phonetic": "/həʊl/",
+      "meaning": "洞；孔",
+      "explain": "an opening in something"
+    },
+    "followed": {
+      "pos": "v.",
+      "phonetic": "/ˈfɒləʊd/",
+      "meaning": "跟随（follow 的过去式）",
+      "explain": "past tense of follow"
+    },
+    "looked": {
+      "pos": "v.",
+      "phonetic": "/lʊkt/",
+      "meaning": "看（look 的过去式）",
+      "explain": "past tense of look"
+    },
+    "key": {
+      "pos": "n.",
+      "phonetic": "/kiː/",
+      "meaning": "钥匙",
+      "explain": "a small metal object used to open a lock"
+    },
+    "behind": {
+      "pos": "prep.",
+      "phonetic": "/bɪˈhaɪnd/",
+      "meaning": "在…后面",
+      "explain": "at the back of something"
+    },
+    "now": {
+      "pos": "adv.",
+      "phonetic": "/naʊ/",
+      "meaning": "现在",
+      "explain": "at this moment"
+    },
+    "tried": {
+      "pos": "v.",
+      "phonetic": "/traɪd/",
+      "meaning": "尝试（try 的过去式）",
+      "explain": "past tense of try"
+    },
+    "cried": {
+      "pos": "v.",
+      "phonetic": "/kraɪd/",
+      "meaning": "哭；喊（cry 的过去式）",
+      "explain": "past tense of cry"
+    },
+    "again": {
+      "pos": "adv.",
+      "phonetic": "/əˈɡen/",
+      "meaning": "再次",
+      "explain": "one more time"
+    },
+    "warm": {
+      "pos": "adj.",
+      "phonetic": "/wɔːm/",
+      "meaning": "温暖的",
+      "explain": "fairly hot in a pleasant way"
+    },
+    "later": {
+      "pos": "adv.",
+      "phonetic": "/ˈleɪtə(r)/",
+      "meaning": "后来；之后",
+      "explain": "after some time"
+    },
+    "found": {
+      "pos": "v.",
+      "phonetic": "/faʊnd/",
+      "meaning": "找到（find 的过去式）",
+      "explain": "past tense of find"
+    },
+    "shouted": {
+      "pos": "v.",
+      "phonetic": "/ˈʃaʊtɪd/",
+      "meaning": "喊（shout 的过去式）",
+      "explain": "past tense of shout"
+    },
+    "party": {
+      "pos": "n.",
+      "phonetic": "/ˈpɑːti/",
+      "meaning": "聚会；政党",
+      "explain": "a social event where people enjoy themselves"
+    },
+    "nobody": {
+      "pos": "pron.",
+      "phonetic": "/ˈnəʊbədi/",
+      "meaning": "没有人",
+      "explain": "no person"
+    },
+    "walked": {
+      "pos": "v.",
+      "phonetic": "/wɔːkt/",
+      "meaning": "走（walk 的过去式）",
+      "explain": "past tense of walk"
+    },
+    "our": {
+      "pos": "pron.",
+      "phonetic": "/ˈaʊə(r)/",
+      "meaning": "我们的",
+      "explain": "belonging to us"
+    },
+    "before": {
+      "pos": "prep.",
+      "phonetic": "/bɪˈfɔː(r)/",
+      "meaning": "在…之前",
+      "explain": "earlier than"
+    },
+    "whole": {
+      "pos": "adj.",
+      "phonetic": "/həʊl/",
+      "meaning": "整个的",
+      "explain": "all of something"
+    },
+    "flew": {
+      "pos": "v.",
+      "phonetic": "/fluː/",
+      "meaning": "飞（fly 的过去式）",
+      "explain": "past tense of fly"
+    },
+    "lived": {
+      "pos": "v.",
+      "phonetic": "/lɪvd/",
+      "meaning": "居住；生活（live 的过去式）",
+      "explain": "past tense of live"
+    },
+    "pull": {
+      "pos": "v.",
+      "phonetic": "/pʊl/",
+      "meaning": "拉",
+      "explain": "to move something towards you"
+    },
+    "great": {
+      "pos": "adj.",
+      "phonetic": "/ɡreɪt/",
+      "meaning": "伟大的；极好的",
+      "explain": "very good, or very important"
+    },
+    "ship": {
+      "pos": "n.",
+      "phonetic": "/ʃɪp/",
+      "meaning": "船",
+      "explain": "a large boat for the sea"
+    },
+    "until": {
+      "pos": "prep.",
+      "phonetic": "/ənˈtɪl/",
+      "meaning": "直到",
+      "explain": "up to the time that"
+    },
+    "two": {
+      "pos": "num.",
+      "phonetic": "/tuː/",
+      "meaning": "二",
+      "explain": "the number 2"
+    },
+    "hours": {
+      "pos": "n.",
+      "phonetic": "/ˈaʊəz/",
+      "meaning": "小时（复数）",
+      "explain": "periods of sixty minutes"
+    },
+    "well": {
+      "pos": "adv.",
+      "phonetic": "/wel/",
+      "meaning": "好；很好地",
+      "explain": "in a good way"
+    },
+    "many": {
+      "pos": "det.",
+      "phonetic": "/ˈmeni/",
+      "meaning": "许多",
+      "explain": "a large number of"
+    },
+    "food": {
+      "pos": "n.",
+      "phonetic": "/fuːd/",
+      "meaning": "食物",
+      "explain": "what people and animals eat"
+    },
+    "broke": {
+      "pos": "v.",
+      "phonetic": "/brəʊk/",
+      "meaning": "打破（break 的过去式）",
+      "explain": "past tense of break"
+    },
+    "pulled": {
+      "pos": "v.",
+      "phonetic": "/pʊld/",
+      "meaning": "拉（pull 的过去式）",
+      "explain": "past tense of pull"
+    },
+    "would": {
+      "pos": "v.",
+      "phonetic": "/wʊd/",
+      "meaning": "将会；愿意",
+      "explain": "used for the future in the past or for polite offers"
+    },
+    "while": {
+      "pos": "conj.",
+      "phonetic": "/waɪl/",
+      "meaning": "当…时；然而",
+      "explain": "during the time that"
+    },
+    "paid": {
+      "pos": "v.",
+      "phonetic": "/peɪd/",
+      "meaning": "付钱（pay 的过去式）",
+      "explain": "past tense of pay"
+    },
+    "winter": {
+      "pos": "n.",
+      "phonetic": "/ˈwɪntə(r)/",
+      "meaning": "冬天",
+      "explain": "the coldest season of the year"
+    },
+    "because": {
+      "pos": "conj.",
+      "phonetic": "/bɪˈkɒz/",
+      "meaning": "因为",
+      "explain": "for the reason that"
+    },
+    "come": {
+      "pos": "v.",
+      "phonetic": "/kʌm/",
+      "meaning": "来",
+      "explain": "to move towards the speaker or a place"
+    },
+    "child": {
+      "pos": "n.",
+      "phonetic": "/tʃaɪld/",
+      "meaning": "孩子",
+      "explain": "a young person"
+    },
+    "showed": {
+      "pos": "v.",
+      "phonetic": "/ʃəʊd/",
+      "meaning": "展示（show 的过去式）",
+      "explain": "past tense of show"
+    },
+    "alone": {
+      "pos": "adj.",
+      "phonetic": "/əˈləʊn/",
+      "meaning": "独自的",
+      "explain": "without other people"
+    },
+    "girl": {
+      "pos": "n.",
+      "phonetic": "/ɡɜːl/",
+      "meaning": "女孩",
+      "explain": "a female child"
+    },
+    "than": {
+      "pos": "conj.",
+      "phonetic": "/ðən/",
+      "meaning": "比",
+      "explain": "used when comparing two things"
+    },
+    "green": {
+      "pos": "adj.",
+      "phonetic": "/ɡriːn/",
+      "meaning": "绿色的",
+      "explain": "the colour of grass"
+    },
+    "clothes": {
+      "pos": "n.",
+      "phonetic": "/kləʊðz/",
+      "meaning": "衣服",
+      "explain": "the things people wear"
+    },
+    "name": {
+      "pos": "n.",
+      "phonetic": "/neɪm/",
+      "meaning": "名字",
+      "explain": "what someone or something is called"
+    },
+    "woke": {
+      "pos": "v.",
+      "phonetic": "/wəʊk/",
+      "meaning": "醒来（wake 的过去式）",
+      "explain": "past tense of wake"
+    },
+    "boy": {
+      "pos": "n.",
+      "phonetic": "/bɔɪ/",
+      "meaning": "男孩",
+      "explain": "a male child"
+    },
+    "knew": {
+      "pos": "v.",
+      "phonetic": "/njuː/",
+      "meaning": "知道（know 的过去式）",
+      "explain": "past tense of know"
+    },
+    "us": {
+      "pos": "pron.",
+      "phonetic": "/əs/",
+      "meaning": "我们（宾格）",
+      "explain": "the object form of we"
+    },
+    "teacher": {
+      "pos": "n.",
+      "phonetic": "/ˈtiːtʃə(r)/",
+      "meaning": "老师",
+      "explain": "a person whose job is to teach"
+    },
+    "held": {
+      "pos": "v.",
+      "phonetic": "/held/",
+      "meaning": "握住（hold 的过去式）",
+      "explain": "past tense of hold"
+    },
+    "threw": {
+      "pos": "v.",
+      "phonetic": "/θruː/",
+      "meaning": "扔（throw 的过去式）",
+      "explain": "past tense of throw"
+    },
+    "wife": {
+      "pos": "n.",
+      "phonetic": "/waɪf/",
+      "meaning": "妻子",
+      "explain": "the woman a man is married to"
+    },
+    "stay": {
+      "pos": "v.",
+      "phonetic": "/steɪ/",
+      "meaning": "停留；待",
+      "explain": "to remain in a place"
+    },
+    "days": {
+      "pos": "n.",
+      "phonetic": "/deɪz/",
+      "meaning": "天（复数）",
+      "explain": "more than one day"
+    },
+    "gave": {
+      "pos": "v.",
+      "phonetic": "/ɡeɪv/",
+      "meaning": "给（give 的过去式）",
+      "explain": "past tense of give"
+    },
+    "grey": {
+      "pos": "adj.",
+      "phonetic": "/ɡreɪ/",
+      "meaning": "灰色的",
+      "explain": "the colour between black and white"
+    },
+    "shoes": {
+      "pos": "n.",
+      "phonetic": "/ʃuːz/",
+      "meaning": "鞋（复数）",
+      "explain": "the things you wear on your feet"
+    },
+    "city": {
+      "pos": "n.",
+      "phonetic": "/ˈsɪti/",
+      "meaning": "城市",
+      "explain": "a large town"
+    },
+    "lion": {
+      "pos": "n.",
+      "phonetic": "/ˈlaɪən/",
+      "meaning": "狮子",
+      "explain": "a large wild cat that lives in Africa"
+    },
+    "sea": {
+      "pos": "n.",
+      "phonetic": "/siː/",
+      "meaning": "海",
+      "explain": "the salt water that covers much of the earth"
+    },
+    "map": {
+      "pos": "n.",
+      "phonetic": "/mæp/",
+      "meaning": "地图",
+      "explain": "a drawing of an area showing roads, rivers or land"
+    },
+    "afternoon": {
+      "pos": "n.",
+      "phonetic": "/ˌɑːftəˈnuːn/",
+      "meaning": "下午",
+      "explain": "the time between midday and evening"
+    },
+    "interesting": {
+      "pos": "adj.",
+      "phonetic": "/ˈɪntrəstɪŋ/",
+      "meaning": "有趣的",
+      "explain": "making you want to know more"
+    },
+    "happened": {
+      "pos": "v.",
+      "phonetic": "/ˈhæpənd/",
+      "meaning": "发生（happen 的过去式）",
+      "explain": "past tense of happen"
+    },
+    "past": {
+      "pos": "n.",
+      "phonetic": "/pɑːst/",
+      "meaning": "过去",
+      "explain": "the time before now"
+    },
+    "watch": {
+      "pos": "v.",
+      "phonetic": "/wɒtʃ/",
+      "meaning": "观看；手表",
+      "explain": "to look at something for a time"
+    },
+    "think": {
+      "pos": "v.",
+      "phonetic": "/θɪŋk/",
+      "meaning": "想；认为",
+      "explain": "to use your mind, or to believe"
+    },
+    "look": {
+      "pos": "v.",
+      "phonetic": "/lʊk/",
+      "meaning": "看",
+      "explain": "to turn your eyes towards something"
+    },
+    "last": {
+      "pos": "adj.",
+      "phonetic": "/lɑːst/",
+      "meaning": "最后的；上一个",
+      "explain": "the final one, or the one before now"
+    },
+    "leaves": {
+      "pos": "n.",
+      "phonetic": "/liːvz/",
+      "meaning": "叶子（复数）",
+      "explain": "the flat green parts of a plant"
+    },
+    "around": {
+      "pos": "prep.",
+      "phonetic": "/əˈraʊnd/",
+      "meaning": "在…周围；大约",
+      "explain": "on all sides of, or roughly"
+    },
+    "full": {
+      "pos": "adj.",
+      "phonetic": "/fʊl/",
+      "meaning": "满的",
+      "explain": "holding as much as possible"
+    },
+    "garden": {
+      "pos": "n.",
+      "phonetic": "/ˈɡɑːdn/",
+      "meaning": "花园",
+      "explain": "a piece of land with flowers and plants"
+    },
+    "bright": {
+      "pos": "adj.",
+      "phonetic": "/braɪt/",
+      "meaning": "明亮的",
+      "explain": "full of light or strong in colour"
+    },
+    "cry": {
+      "pos": "v.",
+      "phonetic": "/kraɪ/",
+      "meaning": "哭；喊",
+      "explain": "to make tears, or to shout"
+    },
+    "bottle": {
+      "pos": "n.",
+      "phonetic": "/ˈbɒtl/",
+      "meaning": "瓶子",
+      "explain": "a container for liquid"
+    },
+    "paper": {
+      "pos": "n.",
+      "phonetic": "/ˈpeɪpə(r)/",
+      "meaning": "纸",
+      "explain": "thin material used for writing or wrapping"
+    },
+    "drink": {
+      "pos": "v.",
+      "phonetic": "/drɪŋk/",
+      "meaning": "喝",
+      "explain": "to take liquid into your mouth"
+    },
+    "letters": {
+      "pos": "n.",
+      "phonetic": "/ˈletəz/",
+      "meaning": "信；字母（复数）",
+      "explain": "written messages, or the signs of the alphabet"
+    },
+    "same": {
+      "pos": "adj.",
+      "phonetic": "/seɪm/",
+      "meaning": "相同的",
+      "explain": "not different"
+    },
+    "drank": {
+      "pos": "v.",
+      "phonetic": "/dræŋk/",
+      "meaning": "喝（drink 的过去式）",
+      "explain": "past tense of drink"
+    },
+    "soon": {
+      "pos": "adv.",
+      "phonetic": "/suːn/",
+      "meaning": "很快",
+      "explain": "in a short time"
+    },
+    "tall": {
+      "pos": "adj.",
+      "phonetic": "/tɔːl/",
+      "meaning": "高的",
+      "explain": "having a great height"
+    },
+    "leg": {
+      "pos": "n.",
+      "phonetic": "/leɡ/",
+      "meaning": "腿",
+      "explain": "the part of the body you stand on"
+    },
+    "almost": {
+      "pos": "adv.",
+      "phonetic": "/ˈɔːlməʊst/",
+      "meaning": "几乎",
+      "explain": "nearly but not completely"
+    },
+    "mouse": {
+      "pos": "n.",
+      "phonetic": "/maʊs/",
+      "meaning": "老鼠",
+      "explain": "a small animal with a long tail"
+    },
+    "animals": {
+      "pos": "n.",
+      "phonetic": "/ˈænɪmlz/",
+      "meaning": "动物（复数）",
+      "explain": "living creatures that are not plants"
+    },
+    "always": {
+      "pos": "adv.",
+      "phonetic": "/ˈɔːlweɪz/",
+      "meaning": "总是",
+      "explain": "at all times"
+    },
+    "don't": {
+      "pos": "v.",
+      "phonetic": "/dəʊnt/",
+      "meaning": "不（do not 的缩写）",
+      "explain": "the short form of do not"
+    },
+    "listened": {
+      "pos": "v.",
+      "phonetic": "/ˈlɪsnd/",
+      "meaning": "听（listen 的过去式）",
+      "explain": "past tense of listen"
+    },
+    "everybody": {
+      "pos": "pron.",
+      "phonetic": "/ˈevribɒdi/",
+      "meaning": "每个人",
+      "explain": "all people"
+    },
+    "talked": {
+      "pos": "v.",
+      "phonetic": "/tɔːkt/",
+      "meaning": "谈话（talk 的过去式）",
+      "explain": "past tense of talk"
+    },
+    "roses": {
+      "pos": "n.",
+      "phonetic": "/ˈrəʊzɪz/",
+      "meaning": "玫瑰（复数）",
+      "explain": "flowers with a sweet smell"
+    },
+    "if": {
+      "pos": "conj.",
+      "phonetic": "/ɪf/",
+      "meaning": "如果",
+      "explain": "used to say what may happen"
+    },
+    "off": {
+      "pos": "adv.",
+      "phonetic": "/ɒf/",
+      "meaning": "离开；关闭",
+      "explain": "away from a place, or not working"
+    },
+    "rose": {
+      "pos": "v.",
+      "phonetic": "/rəʊz/",
+      "meaning": "升起（rise 的过去式）",
+      "explain": "past tense of rise; also a flower"
+    },
+    "air": {
+      "pos": "n.",
+      "phonetic": "/eə(r)/",
+      "meaning": "空气",
+      "explain": "the gas around us that we breathe"
+    },
+    "strange": {
+      "pos": "adj.",
+      "phonetic": "/streɪndʒ/",
+      "meaning": "奇怪的",
+      "explain": "unusual and hard to explain"
+    },
+    "farm": {
+      "pos": "n.",
+      "phonetic": "/fɑːm/",
+      "meaning": "农场",
+      "explain": "land used for growing crops or keeping animals"
+    },
+    "quiet": {
+      "pos": "adj.",
+      "phonetic": "/ˈkwaɪət/",
+      "meaning": "安静的",
+      "explain": "making little or no noise"
+    },
+    "deal": {
+      "pos": "n.",
+      "phonetic": "/diːl/",
+      "meaning": "交易；大量",
+      "explain": "an agreement, or a large amount"
+    },
+    "hit": {
+      "pos": "v.",
+      "phonetic": "/hɪt/",
+      "meaning": "打；撞",
+      "explain": "to strike something"
+    },
+    "learn": {
+      "pos": "v.",
+      "phonetic": "/lɜːn/",
+      "meaning": "学习",
+      "explain": "to get knowledge or a skill"
+    },
+    "sold": {
+      "pos": "v.",
+      "phonetic": "/səʊld/",
+      "meaning": "卖（sell 的过去式）",
+      "explain": "past tense of sell"
+    },
+    "worked": {
+      "pos": "v.",
+      "phonetic": "/wɜːkt/",
+      "meaning": "工作（work 的过去式）",
+      "explain": "past tense of work"
+    },
+    "sleep": {
+      "pos": "v.",
+      "phonetic": "/sliːp/",
+      "meaning": "睡觉",
+      "explain": "to rest with your eyes closed"
+    },
+    "heavy": {
+      "pos": "adj.",
+      "phonetic": "/ˈhevi/",
+      "meaning": "重的",
+      "explain": "weighing a lot"
+    },
+    "watched": {
+      "pos": "v.",
+      "phonetic": "/wɒtʃt/",
+      "meaning": "观看（watch 的过去式）",
+      "explain": "past tense of watch"
+    },
+    "or": {
+      "pos": "conj.",
+      "phonetic": "/ɔː(r)/",
+      "meaning": "或者",
+      "explain": "used to give another possibility"
+    },
+    "spoke": {
+      "pos": "v.",
+      "phonetic": "/spəʊk/",
+      "meaning": "说话（speak 的过去式）",
+      "explain": "past tense of speak"
+    },
+    "after": {
+      "pos": "prep.",
+      "phonetic": "/ˈɑːftə(r)/",
+      "meaning": "在…之后",
+      "explain": "later than"
+    },
+    "this": {
+      "pos": "det.",
+      "phonetic": "/ðɪs/",
+      "meaning": "这个",
+      "explain": "the thing here or near you"
+    },
+    "how": {
+      "pos": "adv.",
+      "phonetic": "/haʊ/",
+      "meaning": "怎样；多么",
+      "explain": "in what way, or used before an adjective"
+    },
+    "river": {
+      "pos": "n.",
+      "phonetic": "/ˈrɪvə(r)/",
+      "meaning": "河",
+      "explain": "a long natural stream of water"
+    },
+    "jumped": {
+      "pos": "v.",
+      "phonetic": "/dʒʌmpt/",
+      "meaning": "跳（jump 的过去式）",
+      "explain": "past tense of jump"
+    },
+    "another": {
+      "pos": "det.",
+      "phonetic": "/əˈnʌðə(r)/",
+      "meaning": "另一个",
+      "explain": "one more of the same kind"
+    },
+    "centimetre": {
+      "pos": "n.",
+      "phonetic": "/ˈsentɪmiːtə(r)/",
+      "meaning": "厘米",
+      "explain": "a unit of length, one hundredth of a metre"
+    },
+    "wolves": {
+      "pos": "n.",
+      "phonetic": "/wʊlvz/",
+      "meaning": "狼（复数）",
+      "explain": "more than one wolf"
+    },
+    "running": {
+      "pos": "v.",
+      "phonetic": "/ˈrʌnɪŋ/",
+      "meaning": "跑（run 的现在分词）",
+      "explain": "the -ing form of run"
+    },
+    "forests": {
+      "pos": "n.",
+      "phonetic": "/ˈfɒrɪsts/",
+      "meaning": "森林（复数）",
+      "explain": "large areas covered with trees"
+    },
+    "side": {
+      "pos": "n.",
+      "phonetic": "/saɪd/",
+      "meaning": "边；侧面",
+      "explain": "one of the flat surfaces or edges of something"
+    },
+    "felt": {
+      "pos": "v.",
+      "phonetic": "/felt/",
+      "meaning": "感觉（feel 的过去式）",
+      "explain": "past tense of feel"
+    },
+    "something": {
+      "pos": "pron.",
+      "phonetic": "/ˈsʌmθɪŋ/",
+      "meaning": "某事；某物",
+      "explain": "a thing that is not named"
+    },
+    "body": {
+      "pos": "n.",
+      "phonetic": "/ˈbɒdi/",
+      "meaning": "身体",
+      "explain": "the whole physical part of a person or animal"
+    },
+    "happy": {
+      "pos": "adj.",
+      "phonetic": "/ˈhæpi/",
+      "meaning": "快乐的",
+      "explain": "feeling pleased and content"
+    },
+    "poor": {
+      "pos": "adj.",
+      "phonetic": "/pɔː(r)/",
+      "meaning": "贫穷的；可怜的",
+      "explain": "having little money"
+    },
+    "young": {
+      "pos": "adj.",
+      "phonetic": "/jʌŋ/",
+      "meaning": "年轻的",
+      "explain": "not old"
+    },
+    "laughing": {
+      "pos": "v.",
+      "phonetic": "/ˈlɑːfɪŋ/",
+      "meaning": "笑（laugh 的现在分词）",
+      "explain": "the -ing form of laugh"
+    },
+    "quietly": {
+      "pos": "adv.",
+      "phonetic": "/ˈkwaɪətli/",
+      "meaning": "安静地",
+      "explain": "making little noise"
+    },
+    "change": {
+      "pos": "v.",
+      "phonetic": "/tʃeɪndʒ/",
+      "meaning": "改变",
+      "explain": "to become or make different"
+    },
+    "black": {
+      "pos": "adj.",
+      "phonetic": "/blæk/",
+      "meaning": "黑色的",
+      "explain": "the darkest colour"
+    },
+    "written": {
+      "pos": "v.",
+      "phonetic": "/ˈrɪtn/",
+      "meaning": "写（write 的过去分词）",
+      "explain": "past participle of write"
+    },
+    "let": {
+      "pos": "v.",
+      "phonetic": "/let/",
+      "meaning": "让；允许",
+      "explain": "to allow someone to do something"
+    },
+    "sun": {
+      "pos": "n.",
+      "phonetic": "/sʌn/",
+      "meaning": "太阳",
+      "explain": "the star that gives us light and heat"
+    },
+    "shining": {
+      "pos": "v.",
+      "phonetic": "/ˈʃaɪnɪŋ/",
+      "meaning": "照耀（shine 的现在分词）",
+      "explain": "the -ing form of shine"
+    },
+    "stopped": {
+      "pos": "v.",
+      "phonetic": "/stɒpt/",
+      "meaning": "停止（stop 的过去式）",
+      "explain": "past tense of stop"
+    },
+    "street": {
+      "pos": "n.",
+      "phonetic": "/striːt/",
+      "meaning": "街道",
+      "explain": "a road in a town with buildings along it"
+    },
+    "buy": {
+      "pos": "v.",
+      "phonetic": "/baɪ/",
+      "meaning": "买",
+      "explain": "to get something by paying money"
+    },
+    "hall": {
+      "pos": "n.",
+      "phonetic": "/hɔːl/",
+      "meaning": "大厅；门厅",
+      "explain": "a large room inside a building"
+    },
+    "climbed": {
+      "pos": "v.",
+      "phonetic": "/klaɪmd/",
+      "meaning": "爬（climb 的过去式）",
+      "explain": "past tense of climb"
+    },
+    "stayed": {
+      "pos": "v.",
+      "phonetic": "/steɪd/",
+      "meaning": "停留（stay 的过去式）",
+      "explain": "past tense of stay"
+    },
+    "low": {
+      "pos": "adj.",
+      "phonetic": "/ləʊ/",
+      "meaning": "低的",
+      "explain": "not high"
+    },
+    "believe": {
+      "pos": "v.",
+      "phonetic": "/bɪˈliːv/",
+      "meaning": "相信",
+      "explain": "to think something is true"
+    },
+    "saved": {
+      "pos": "v.",
+      "phonetic": "/seɪvd/",
+      "meaning": "救；节省（save 的过去式）",
+      "explain": "past tense of save"
+    },
+    "marry": {
+      "pos": "v.",
+      "phonetic": "/ˈmæri/",
+      "meaning": "结婚",
+      "explain": "to become someone's husband or wife"
+    },
+    "true": {
+      "pos": "adj.",
+      "phonetic": "/truː/",
+      "meaning": "真的",
+      "explain": "correct and not false"
+    },
+    "outside": {
+      "pos": "adv.",
+      "phonetic": "/ˌaʊtˈsaɪd/",
+      "meaning": "在外面",
+      "explain": "not inside a building"
+    },
+    "few": {
+      "pos": "det.",
+      "phonetic": "/fjuː/",
+      "meaning": "少数",
+      "explain": "a small number of"
+    },
+    "sky": {
+      "pos": "n.",
+      "phonetic": "/skaɪ/",
+      "meaning": "天空",
+      "explain": "the space above the earth"
+    },
+    "turned": {
+      "pos": "v.",
+      "phonetic": "/tɜːnd/",
+      "meaning": "转；变成（turn 的过去式）",
+      "explain": "past tense of turn"
+    },
+    "either": {
+      "pos": "adv.",
+      "phonetic": "/ˈaɪðə(r)/",
+      "meaning": "也（用于否定）；任一",
+      "explain": "also, in negative sentences, or one of two"
+    },
+    "move": {
+      "pos": "v.",
+      "phonetic": "/muːv/",
+      "meaning": "移动",
+      "explain": "to change place or position"
+    },
+    "faster": {
+      "pos": "adv.",
+      "phonetic": "/ˈfɑːstə(r)/",
+      "meaning": "更快",
+      "explain": "at greater speed"
+    },
+    "everything": {
+      "pos": "pron.",
+      "phonetic": "/ˈevrɪθɪŋ/",
+      "meaning": "一切",
+      "explain": "all things"
+    },
+    "road": {
+      "pos": "n.",
+      "phonetic": "/rəʊd/",
+      "meaning": "路",
+      "explain": "a hard way for cars to travel on"
+    },
+    "west": {
+      "pos": "n.",
+      "phonetic": "/west/",
+      "meaning": "西方",
+      "explain": "the direction where the sun sets"
+    },
+    "carried": {
+      "pos": "v.",
+      "phonetic": "/ˈkærid/",
+      "meaning": "携带（carry 的过去式）",
+      "explain": "past tense of carry"
+    },
+    "what": {
+      "pos": "pron.",
+      "phonetic": "/wɒt/",
+      "meaning": "什么",
+      "explain": "used to ask about things"
+    },
+    "wonderful": {
+      "pos": "adj.",
+      "phonetic": "/ˈwʌndəfl/",
+      "meaning": "奇妙的；极好的",
+      "explain": "extremely good"
+    },
+    "can": {
+      "pos": "v.",
+      "phonetic": "/kæn/",
+      "meaning": "能；可以",
+      "explain": "to be able to"
+    },
+    "carry": {
+      "pos": "v.",
+      "phonetic": "/ˈkæri/",
+      "meaning": "携带",
+      "explain": "to hold something and take it somewhere"
+    },
+    "close": {
+      "pos": "adj.",
+      "phonetic": "/kləʊs/",
+      "meaning": "近的；关闭",
+      "explain": "near, or shut"
+    },
+    "say": {
+      "pos": "v.",
+      "phonetic": "/seɪ/",
+      "meaning": "说",
+      "explain": "to speak words"
+    },
+    "apple": {
+      "pos": "n.",
+      "phonetic": "/ˈæpl/",
+      "meaning": "苹果",
+      "explain": "a round red or green fruit"
+    },
+    "doctor": {
+      "pos": "n.",
+      "phonetic": "/ˈdɒktə(r)/",
+      "meaning": "医生",
+      "explain": "a person trained to treat sick people"
+    },
+    "hot": {
+      "pos": "adj.",
+      "phonetic": "/hɒt/",
+      "meaning": "热的",
+      "explain": "having a high temperature"
+    },
+    "beginning": {
+      "pos": "v.",
+      "phonetic": "/bɪˈɡɪnɪŋ/",
+      "meaning": "开始（begin 的现在分词）",
+      "explain": "the -ing form of begin"
+    },
+    "feel": {
+      "pos": "v.",
+      "phonetic": "/fiːl/",
+      "meaning": "感觉",
+      "explain": "to experience an emotion or physical feeling"
+    },
+    "suddenly": {
+      "pos": "adv.",
+      "phonetic": "/ˈsʌdənli/",
+      "meaning": "突然地",
+      "explain": "quickly and without warning"
+    },
+    "rabbit": {
+      "pos": "n.",
+      "phonetic": "/ˈræbɪt/",
+      "meaning": "兔子",
+      "explain": "a small animal with long ears"
+    },
+    "wearing": {
+      "pos": "v.",
+      "phonetic": "/ˈweərɪŋ/",
+      "meaning": "穿着（wear 的现在分词）",
+      "explain": "the -ing form of wear"
+    },
+    "coat": {
+      "pos": "n.",
+      "phonetic": "/kəʊt/",
+      "meaning": "外套",
+      "explain": "a piece of clothing worn over other clothes"
+    },
+    "holding": {
+      "pos": "v.",
+      "phonetic": "/ˈhəʊldɪŋ/",
+      "meaning": "拿着（hold 的现在分词）",
+      "explain": "the -ing form of hold"
+    },
+    "disappeared": {
+      "pos": "v.",
+      "phonetic": "/ˌdɪsəˈpɪəd/",
+      "meaning": "消失（disappear 的过去式）",
+      "explain": "past tense of disappear"
+    },
+    "stop": {
+      "pos": "v.",
+      "phonetic": "/stɒp/",
+      "meaning": "停止",
+      "explain": "to end movement or an action"
+    },
+    "walls": {
+      "pos": "n.",
+      "phonetic": "/wɔːlz/",
+      "meaning": "墙（复数）",
+      "explain": "the sides of a room or building"
+    },
+    "passed": {
+      "pos": "v.",
+      "phonetic": "/pɑːst/",
+      "meaning": "经过（pass 的过去式）",
+      "explain": "past tense of pass"
+    },
+    "bookshelves": {
+      "pos": "n.",
+      "phonetic": "/ˈbʊkʃelvz/",
+      "meaning": "书架（复数）",
+      "explain": "more than one bookshelf"
+    },
+    "maps": {
+      "pos": "n.",
+      "phonetic": "/mæps/",
+      "meaning": "地图（复数）",
+      "explain": "more than one map"
+    },
+    "hurt": {
+      "pos": "v.",
+      "phonetic": "/hɜːt/",
+      "meaning": "受伤；伤害",
+      "explain": "to cause pain or injury"
+    },
+    "doors": {
+      "pos": "n.",
+      "phonetic": "/dɔːz/",
+      "meaning": "门（复数）",
+      "explain": "more than one door"
+    },
+    "glass": {
+      "pos": "n.",
+      "phonetic": "/ɡlɑːs/",
+      "meaning": "玻璃；玻璃杯",
+      "explain": "the hard clear material used in windows"
+    },
+    "curtain": {
+      "pos": "n.",
+      "phonetic": "/ˈkɜːtn/",
+      "meaning": "帘子",
+      "explain": "a piece of cloth that covers a window"
+    },
+    "knelt": {
+      "pos": "v.",
+      "phonetic": "/nelt/",
+      "meaning": "跪下（kneel 的过去式）",
+      "explain": "past tense of kneel"
+    },
+    "loveliest": {
+      "pos": "adj.",
+      "phonetic": "/ˈlʌvliɪst/",
+      "meaning": "最可爱的",
+      "explain": "the most beautiful or pleasant"
+    },
+    "seen": {
+      "pos": "v.",
+      "phonetic": "/siːn/",
+      "meaning": "看见（see 的过去分词）",
+      "explain": "past participle of see"
+    },
+    "flowers": {
+      "pos": "n.",
+      "phonetic": "/ˈflaʊəz/",
+      "meaning": "花（复数）",
+      "explain": "the coloured parts of a plant"
+    },
+    "big": {
+      "pos": "adj.",
+      "phonetic": "/bɪɡ/",
+      "meaning": "大的",
+      "explain": "large in size"
+    },
+    "eye": {
+      "pos": "n.",
+      "phonetic": "/aɪ/",
+      "meaning": "眼睛",
+      "explain": "the part of the body you see with"
+    },
+    "words": {
+      "pos": "n.",
+      "phonetic": "/wɜːdz/",
+      "meaning": "词（复数）",
+      "explain": "units of language"
+    },
+    "tasted": {
+      "pos": "v.",
+      "phonetic": "/ˈteɪstɪd/",
+      "meaning": "尝起来（taste 的过去式）",
+      "explain": "past tense of taste"
+    },
+    "sweet": {
+      "pos": "adj.",
+      "phonetic": "/swiːt/",
+      "meaning": "甜的",
+      "explain": "tasting like sugar"
+    },
+    "above": {
+      "pos": "prep.",
+      "phonetic": "/əˈbʌv/",
+      "meaning": "在…上方",
+      "explain": "higher than something"
+    },
+    "climb": {
+      "pos": "v.",
+      "phonetic": "/klaɪm/",
+      "meaning": "爬",
+      "explain": "to go up something using your hands and feet"
+    },
+    "metre": {
+      "pos": "n.",
+      "phonetic": "/ˈmiːtə(r)/",
+      "meaning": "米",
+      "explain": "a unit of length, 100 centimetres"
+    },
+    "deep": {
+      "pos": "adj.",
+      "phonetic": "/diːp/",
+      "meaning": "深的",
+      "explain": "going a long way down"
+    },
+    "swam": {
+      "pos": "v.",
+      "phonetic": "/swæm/",
+      "meaning": "游泳（swim 的过去式）",
+      "explain": "past tense of swim"
+    },
+    "duck": {
+      "pos": "n.",
+      "phonetic": "/dʌk/",
+      "meaning": "鸭子",
+      "explain": "a bird that swims on water"
+    },
+    "several": {
+      "pos": "det.",
+      "phonetic": "/ˈsevrəl/",
+      "meaning": "几个",
+      "explain": "more than two but not many"
+    },
+    "wet": {
+      "pos": "adj.",
+      "phonetic": "/wet/",
+      "meaning": "湿的",
+      "explain": "covered with water"
+    },
+    "money": {
+      "pos": "n.",
+      "phonetic": "/ˈmʌni/",
+      "meaning": "钱",
+      "explain": "coins and paper notes used to buy things"
+    },
+    "house": {
+      "pos": "n.",
+      "phonetic": "/haʊs/",
+      "meaning": "房子",
+      "explain": "a building where people live"
+    },
+    "no": {
+      "pos": "adv.",
+      "phonetic": "/nəʊ/",
+      "meaning": "不；没有",
+      "explain": "used to give a negative answer"
+    },
+    "aunt": {
+      "pos": "n.",
+      "phonetic": "/ɑːnt/",
+      "meaning": "姑妈；姨妈；舅妈",
+      "explain": "the sister of your father or mother"
+    },
+    "witch": {
+      "pos": "n.",
+      "phonetic": "/wɪtʃ/",
+      "meaning": "女巫",
+      "explain": "a woman in stories who has magic powers"
+    },
+    "captain": {
+      "pos": "n.",
+      "phonetic": "/ˈkæptɪn/",
+      "meaning": "船长；上尉",
+      "explain": "the person in charge of a ship or a group"
+    },
+    "uncle": {
+      "pos": "n.",
+      "phonetic": "/ˈʌŋkl/",
+      "meaning": "叔叔；舅舅；姑父",
+      "explain": "the brother of your father or mother"
+    },
+    "wizard": {
+      "pos": "n.",
+      "phonetic": "/ˈwɪzəd/",
+      "meaning": "男巫；魔法师",
+      "explain": "a man in stories who has magic powers"
+    },
+    "queen": {
+      "pos": "n.",
+      "phonetic": "/kwiːn/",
+      "meaning": "女王；王后",
+      "explain": "a female ruler, or the wife of a king"
+    },
+    "island": {
+      "pos": "n.",
+      "phonetic": "/ˈaɪlənd/",
+      "meaning": "岛",
+      "explain": "a piece of land surrounded by water"
+    },
+    "woodman": {
+      "pos": "n.",
+      "phonetic": "/ˈwʊdmən/",
+      "meaning": "伐木工",
+      "explain": "a person whose job is to cut down trees"
+    },
+    "hatter": {
+      "pos": "n.",
+      "phonetic": "/ˈhætə(r)/",
+      "meaning": "帽匠",
+      "explain": "a person who makes hats"
+    },
+    "gentlemen": {
+      "pos": "n.",
+      "phonetic": "/ˈdʒentlmən/",
+      "meaning": "先生们（复数）",
+      "explain": "polite words for men"
+    },
+    "oh": {
+      "pos": "interj.",
+      "phonetic": "/əʊ/",
+      "meaning": "哦；啊",
+      "explain": "used to show surprise or emotion"
+    },
+    "second": {
+      "pos": "adj.",
+      "phonetic": "/ˈsekənd/",
+      "meaning": "第二的",
+      "explain": "coming after the first"
+    },
+    "third": {
+      "pos": "adj.",
+      "phonetic": "/θɜːd/",
+      "meaning": "第三的",
+      "explain": "coming after the second"
+    },
+    "already": {
+      "pos": "adv.",
+      "phonetic": "/ɔːlˈredi/",
+      "meaning": "已经",
+      "explain": "before now or before the expected time"
+    },
+    "story": {
+      "pos": "n.",
+      "phonetic": "/ˈstɔːri/",
+      "meaning": "故事",
+      "explain": "a description of events, real or imagined"
+    },
+    "make": {
+      "pos": "v.",
+      "phonetic": "/meɪk/",
+      "meaning": "制作；使",
+      "explain": "to create something, or to cause something"
+    },
+    "creatures": {
+      "pos": "n.",
+      "phonetic": "/ˈkriːtʃəz/",
+      "meaning": "生物（复数）",
+      "explain": "living animals"
+    },
+    "march": {
+      "pos": "n.",
+      "phonetic": "/mɑːtʃ/",
+      "meaning": "三月；行进",
+      "explain": "the third month, or a walk by soldiers"
+    },
+    "hare": {
+      "pos": "n.",
+      "phonetic": "/heə(r)/",
+      "meaning": "野兔",
+      "explain": "an animal like a large rabbit"
+    },
+    "dormouse": {
+      "pos": "n.",
+      "phonetic": "/ˈdɔːmaʊs/",
+      "meaning": "睡鼠",
+      "explain": "a small animal that sleeps a lot"
+    },
+    "tea": {
+      "pos": "n.",
+      "phonetic": "/tiː/",
+      "meaning": "茶",
+      "explain": "a hot drink made from dried leaves"
+    },
+    "cups": {
+      "pos": "n.",
+      "phonetic": "/kʌps/",
+      "meaning": "杯子（复数）",
+      "explain": "containers used for drinking"
+    },
+    "why": {
+      "pos": "adv.",
+      "phonetic": "/waɪ/",
+      "meaning": "为什么",
+      "explain": "for what reason"
+    },
+    "writing": {
+      "pos": "v.",
+      "phonetic": "/ˈraɪtɪŋ/",
+      "meaning": "书写（write 的现在分词）",
+      "explain": "the -ing form of write; also written work"
+    },
+    "desk": {
+      "pos": "n.",
+      "phonetic": "/desk/",
+      "meaning": "书桌；写字台",
+      "explain": "a table used for writing or working"
+    },
+    "neither": {
+      "pos": "adv.",
+      "phonetic": "/ˈnaɪðə(r)/",
+      "meaning": "也不",
+      "explain": "not one and not the other"
+    },
+    "tired": {
+      "pos": "adj.",
+      "phonetic": "/ˈtaɪəd/",
+      "meaning": "疲倦的",
+      "explain": "needing rest"
+    },
+    "painting": {
+      "pos": "v.",
+      "phonetic": "/ˈpeɪntɪŋ/",
+      "meaning": "涂漆（paint 的现在分词）",
+      "explain": "the -ing form of paint"
+    },
+    "ordered": {
+      "pos": "v.",
+      "phonetic": "/ˈɔːdəd/",
+      "meaning": "命令；订购（order 的过去式）",
+      "explain": "past tense of order"
+    },
+    "sees": {
+      "pos": "v.",
+      "phonetic": "/siːz/",
+      "meaning": "看见（see 的第三人称单数）",
+      "explain": "third person singular of see"
+    },
+    "cut": {
+      "pos": "v.",
+      "phonetic": "/kʌt/",
+      "meaning": "砍；切",
+      "explain": "to divide something with a knife"
+    },
+    "arrived": {
+      "pos": "v.",
+      "phonetic": "/əˈraɪvd/",
+      "meaning": "到达（arrive 的过去式）",
+      "explain": "past tense of arrive"
+    },
+    "everyone": {
+      "pos": "pron.",
+      "phonetic": "/ˈevriwʌn/",
+      "meaning": "每个人",
+      "explain": "all people"
+    },
+    "surprised": {
+      "pos": "adj.",
+      "phonetic": "/səˈpraɪzd/",
+      "meaning": "惊讶的",
+      "explain": "feeling that something is unexpected"
+    },
+    "speak": {
+      "pos": "v.",
+      "phonetic": "/spiːk/",
+      "meaning": "说",
+      "explain": "to say words"
+    },
+    "trial": {
+      "pos": "n.",
+      "phonetic": "/ˈtraɪəl/",
+      "meaning": "审判；试验",
+      "explain": "a legal process, or a test"
+    },
+    "knave": {
+      "pos": "n.",
+      "phonetic": "/neɪv/",
+      "meaning": "杰克（纸牌）；无赖",
+      "explain": "the jack in a pack of cards, or a dishonest man"
+    },
+    "hearts": {
+      "pos": "n.",
+      "phonetic": "/hɑːts/",
+      "meaning": "红桃（纸牌花色）",
+      "explain": "the suit of playing cards with red heart shapes"
+    },
+    "afterwards": {
+      "pos": "adv.",
+      "phonetic": "/ˈɑːftəwədz/",
+      "meaning": "之后",
+      "explain": "later, after something has happened"
+    },
+    "loudly": {
+      "pos": "adv.",
+      "phonetic": "/ˈlaʊdli/",
+      "meaning": "大声地",
+      "explain": "in a loud voice"
+    },
+    "cards": {
+      "pos": "n.",
+      "phonetic": "/kɑːdz/",
+      "meaning": "纸牌（复数）",
+      "explain": "pieces of stiff paper used for playing games"
+    },
+    "push": {
+      "pos": "v.",
+      "phonetic": "/pʊʃ/",
+      "meaning": "推",
+      "explain": "to move something using force"
+    },
+    "wake": {
+      "pos": "v.",
+      "phonetic": "/weɪk/",
+      "meaning": "醒来",
+      "explain": "to stop sleeping"
+    },
+    "asleep": {
+      "pos": "adj.",
+      "phonetic": "/əˈsliːp/",
+      "meaning": "睡着的",
+      "explain": "sleeping"
+    },
+    "lying": {
+      "pos": "v.",
+      "phonetic": "/ˈlaɪɪŋ/",
+      "meaning": "躺着（lie 的现在分词）",
+      "explain": "the -ing form of lie"
+    },
+    "moving": {
+      "pos": "v.",
+      "phonetic": "/ˈmuːvɪŋ/",
+      "meaning": "移动（move 的现在分词）",
+      "explain": "the -ing form of move"
+    },
+    "such": {
+      "pos": "det.",
+      "phonetic": "/sʌtʃ/",
+      "meaning": "如此的",
+      "explain": "of this kind"
+    },
+    "dream": {
+      "pos": "n.",
+      "phonetic": "/driːm/",
+      "meaning": "梦",
+      "explain": "pictures and events in your mind while you sleep"
+    },
+    "belonged": {
+      "pos": "v.",
+      "phonetic": "/bɪˈlɒŋd/",
+      "meaning": "属于（belong 的过去式）",
+      "explain": "past tense of belong"
+    },
+    "ruled": {
+      "pos": "v.",
+      "phonetic": "/ruːld/",
+      "meaning": "统治（rule 的过去式）",
+      "explain": "past tense of rule"
+    },
+    "sledges": {
+      "pos": "n.",
+      "phonetic": "/ˈsledʒɪz/",
+      "meaning": "雪橇（复数）",
+      "explain": "vehicles used on snow"
+    },
+    "worth": {
+      "pos": "adj.",
+      "phonetic": "/wɜːθ/",
+      "meaning": "值得；值…钱",
+      "explain": "having a particular value or use"
+    },
+    "gardener": {
+      "pos": "n.",
+      "phonetic": "/ˈɡɑːdnə(r)/",
+      "meaning": "园丁",
+      "explain": "a person who works in a garden"
+    },
+    "gambling": {
+      "pos": "n.",
+      "phonetic": "/ˈɡæmblɪŋ/",
+      "meaning": "赌博",
+      "explain": "the activity of risking money on games"
+    },
+    "evening": {
+      "pos": "n.",
+      "phonetic": "/ˈiːvnɪŋ/",
+      "meaning": "傍晚；晚上",
+      "explain": "the time between afternoon and night"
+    },
+    "train": {
+      "pos": "n.",
+      "phonetic": "/treɪn/",
+      "meaning": "火车",
+      "explain": "a line of carriages pulled by an engine"
+    },
+    "frightened": {
+      "pos": "adj.",
+      "phonetic": "/ˈfraɪtnd/",
+      "meaning": "害怕的",
+      "explain": "feeling afraid"
+    },
+    "stand": {
+      "pos": "v.",
+      "phonetic": "/stænd/",
+      "meaning": "站；忍受",
+      "explain": "to be on your feet"
+    },
+    "government": {
+      "pos": "n.",
+      "phonetic": "/ˈɡʌvənmənt/",
+      "meaning": "政府",
+      "explain": "the group of people who rule a country"
+    },
+    "treated": {
+      "pos": "v.",
+      "phonetic": "/ˈtriːtɪd/",
+      "meaning": "对待（treat 的过去式）",
+      "explain": "past tense of treat"
+    },
+    "fairly": {
+      "pos": "adv.",
+      "phonetic": "/ˈfeəli/",
+      "meaning": "相当；公平地",
+      "explain": "to a moderate degree, or in a fair way"
+    },
+    "snow": {
+      "pos": "n.",
+      "phonetic": "/snəʊ/",
+      "meaning": "雪",
+      "explain": "soft white pieces of frozen water"
+    },
+    "quickly": {
+      "pos": "adv.",
+      "phonetic": "/ˈkwɪkli/",
+      "meaning": "迅速地",
+      "explain": "fast"
+    },
+    "hated": {
+      "pos": "v.",
+      "phonetic": "/ˈheɪtɪd/",
+      "meaning": "恨（hate 的过去式）",
+      "explain": "past tense of hate"
+    },
+    "fought": {
+      "pos": "v.",
+      "phonetic": "/fɔːt/",
+      "meaning": "战斗（fight 的过去式）",
+      "explain": "past tense of fight"
+    },
+    "silence": {
+      "pos": "n.",
+      "phonetic": "/ˈsaɪləns/",
+      "meaning": "寂静",
+      "explain": "complete quiet"
+    },
+    "stronger": {
+      "pos": "adj.",
+      "phonetic": "/ˈstrɒŋɡə(r)/",
+      "meaning": "更强的",
+      "explain": "having more power than another"
+    },
+    "law": {
+      "pos": "n.",
+      "phonetic": "/lɔː/",
+      "meaning": "法律；法则",
+      "explain": "a rule made by a government or society"
+    },
+    "eat": {
+      "pos": "v.",
+      "phonetic": "/iːt/",
+      "meaning": "吃",
+      "explain": "to put food in your mouth and swallow it"
+    },
+    "eaten": {
+      "pos": "v.",
+      "phonetic": "/ˈiːtn/",
+      "meaning": "吃（eat 的过去分词）",
+      "explain": "past participle of eat"
+    },
+    "kill": {
+      "pos": "v.",
+      "phonetic": "/kɪl/",
+      "meaning": "杀死",
+      "explain": "to make someone or something die"
+    },
+    "killed": {
+      "pos": "v.",
+      "phonetic": "/kɪld/",
+      "meaning": "杀死（kill 的过去式）",
+      "explain": "past tense of kill"
+    },
+    "also": {
+      "pos": "adv.",
+      "phonetic": "/ˈɔːlsəʊ/",
+      "meaning": "也",
+      "explain": "in addition"
+    },
+    "fed": {
+      "pos": "v.",
+      "phonetic": "/fed/",
+      "meaning": "喂养（feed 的过去式）",
+      "explain": "past tense of feed"
+    },
+    "kindly": {
+      "pos": "adv.",
+      "phonetic": "/ˈkaɪndli/",
+      "meaning": "温和地",
+      "explain": "in a kind way"
+    },
+    "travel": {
+      "pos": "v.",
+      "phonetic": "/ˈtrævl/",
+      "meaning": "旅行",
+      "explain": "to go from one place to another"
+    },
+    "much": {
+      "pos": "adv.",
+      "phonetic": "/mʌtʃ/",
+      "meaning": "很多",
+      "explain": "a large amount"
+    },
+    "ice": {
+      "pos": "n.",
+      "phonetic": "/aɪs/",
+      "meaning": "冰",
+      "explain": "water that has frozen hard"
+    },
+    "rubbed": {
+      "pos": "v.",
+      "phonetic": "/rʌbd/",
+      "meaning": "揉搓（rub 的过去式）",
+      "explain": "past tense of rub"
+    },
+    "anything": {
+      "pos": "pron.",
+      "phonetic": "/ˈeniθɪŋ/",
+      "meaning": "任何事物",
+      "explain": "any thing"
+    },
+    "bar": {
+      "pos": "n.",
+      "phonetic": "/bɑː(r)/",
+      "meaning": "酒吧；条",
+      "explain": "a place where drinks are served"
+    },
+    "knocked": {
+      "pos": "v.",
+      "phonetic": "/nɒkt/",
+      "meaning": "敲；撞（knock 的过去式）",
+      "explain": "past tense of knock"
+    },
+    "loaded": {
+      "pos": "v.",
+      "phonetic": "/ˈləʊdɪd/",
+      "meaning": "装载（load 的过去式）",
+      "explain": "past tense of load"
+    },
+    "thousand": {
+      "pos": "num.",
+      "phonetic": "/ˈθaʊznd/",
+      "meaning": "一千",
+      "explain": "the number 1000"
+    },
+    "crowd": {
+      "pos": "n.",
+      "phonetic": "/kraʊd/",
+      "meaning": "人群",
+      "explain": "a large group of people"
+    },
+    "won": {
+      "pos": "v.",
+      "phonetic": "/wʌn/",
+      "meaning": "赢（win 的过去式）",
+      "explain": "past tense of win"
+    },
+    "evenings": {
+      "pos": "n.",
+      "phonetic": "/ˈiːvnɪŋz/",
+      "meaning": "晚上（复数）",
+      "explain": "more than one evening"
+    },
+    "together": {
+      "pos": "adv.",
+      "phonetic": "/təˈɡeðə(r)/",
+      "meaning": "一起",
+      "explain": "with each other"
+    },
+    "world": {
+      "pos": "n.",
+      "phonetic": "/wɜːld/",
+      "meaning": "世界",
+      "explain": "the earth and all the people on it"
+    },
+    "silent": {
+      "pos": "adj.",
+      "phonetic": "/ˈsaɪlənt/",
+      "meaning": "沉默的",
+      "explain": "making no sound"
+    },
+    "leader": {
+      "pos": "n.",
+      "phonetic": "/ˈliːdə(r)/",
+      "meaning": "首领",
+      "explain": "the person who leads a group"
+    },
+    "stories": {
+      "pos": "n.",
+      "phonetic": "/ˈstɔːriz/",
+      "meaning": "故事（复数）",
+      "explain": "more than one story"
+    },
+    "ahead": {
+      "pos": "adv.",
+      "phonetic": "/əˈhed/",
+      "meaning": "在前面",
+      "explain": "in front"
+    },
+    "anybody": {
+      "pos": "pron.",
+      "phonetic": "/ˈenibɒdi/",
+      "meaning": "任何人",
+      "explain": "any person"
+    },
+    "office": {
+      "pos": "n.",
+      "phonetic": "/ˈɒfɪs/",
+      "meaning": "办公室",
+      "explain": "a room where people work at desks"
+    },
+    "spend": {
+      "pos": "v.",
+      "phonetic": "/spend/",
+      "meaning": "花费",
+      "explain": "to use money or time"
+    },
+    "copied": {
+      "pos": "v.",
+      "phonetic": "/ˈkɒpid/",
+      "meaning": "抄写（copy 的过去式）",
+      "explain": "past tense of copy"
+    },
+    "eve": {
+      "pos": "n.",
+      "phonetic": "/iːv/",
+      "meaning": "前夕",
+      "explain": "the day or evening before an event"
+    },
+    "visit": {
+      "pos": "v.",
+      "phonetic": "/ˈvɪzɪt/",
+      "meaning": "拜访",
+      "explain": "to go to see a person or place"
+    },
+    "merry": {
+      "pos": "adj.",
+      "phonetic": "/ˈmeri/",
+      "meaning": "欢乐的",
+      "explain": "happy and cheerful"
+    },
+    "bah": {
+      "pos": "interj.",
+      "phonetic": "/bɑː/",
+      "meaning": "呸（表示轻蔑）",
+      "explain": "used to show that you think something is silly"
+    },
+    "answered": {
+      "pos": "v.",
+      "phonetic": "/ˈɑːnsəd/",
+      "meaning": "回答（answer 的过去式）",
+      "explain": "past tense of answer"
+    },
+    "waste": {
+      "pos": "n.",
+      "phonetic": "/weɪst/",
+      "meaning": "浪费；废物",
+      "explain": "using something badly, or rubbish"
+    },
+    "ask": {
+      "pos": "v.",
+      "phonetic": "/ɑːsk/",
+      "meaning": "问；请求",
+      "explain": "to say something in order to get information"
+    },
+    "refused": {
+      "pos": "v.",
+      "phonetic": "/rɪˈfjuːzd/",
+      "meaning": "拒绝（refuse 的过去式）",
+      "explain": "past tense of refuse"
+    },
+    "seven": {
+      "pos": "num.",
+      "phonetic": "/ˈsevn/",
+      "meaning": "七",
+      "explain": "the number 7"
+    },
+    "cash": {
+      "pos": "n.",
+      "phonetic": "/kæʃ/",
+      "meaning": "现金",
+      "explain": "money in coins and notes"
+    },
+    "boxes": {
+      "pos": "n.",
+      "phonetic": "/ˈbɒksɪz/",
+      "meaning": "盒子（复数）",
+      "explain": "containers with straight sides"
+    },
+    "cared": {
+      "pos": "v.",
+      "phonetic": "/keəd/",
+      "meaning": "关心（care 的过去式）",
+      "explain": "past tense of care"
+    },
+    "making": {
+      "pos": "v.",
+      "phonetic": "/ˈmeɪkɪŋ/",
+      "meaning": "制作（make 的现在分词）",
+      "explain": "the -ing form of make"
+    },
+    "longer": {
+      "pos": "adj.",
+      "phonetic": "/ˈlɒŋɡə(r)/",
+      "meaning": "更长的",
+      "explain": "measuring more than another"
+    },
+    "himself": {
+      "pos": "pron.",
+      "phonetic": "/hɪmˈself/",
+      "meaning": "他自己",
+      "explain": "the reflexive form of he"
+    },
+    "reading": {
+      "pos": "v.",
+      "phonetic": "/ˈriːdɪŋ/",
+      "meaning": "阅读（read 的现在分词）",
+      "explain": "the -ing form of read"
+    },
+    "dancing": {
+      "pos": "v.",
+      "phonetic": "/ˈdɑːnsɪŋ/",
+      "meaning": "跳舞（dance 的现在分词）",
+      "explain": "the -ing form of dance"
+    },
+    "singing": {
+      "pos": "v.",
+      "phonetic": "/ˈsɪŋɪŋ/",
+      "meaning": "唱歌（sing 的现在分词）",
+      "explain": "the -ing form of sing"
+    },
+    "youngest": {
+      "pos": "adj.",
+      "phonetic": "/ˈjʌŋɡɪst/",
+      "meaning": "最小的",
+      "explain": "the smallest in age"
+    },
+    "son": {
+      "pos": "n.",
+      "phonetic": "/sʌn/",
+      "meaning": "儿子",
+      "explain": "a male child of a parent"
+    },
+    "sick": {
+      "pos": "adj.",
+      "phonetic": "/sɪk/",
+      "meaning": "生病的",
+      "explain": "not healthy"
+    },
+    "chair": {
+      "pos": "n.",
+      "phonetic": "/tʃeə(r)/",
+      "meaning": "椅子",
+      "explain": "a seat with a back for one person"
+    },
+    "owner": {
+      "pos": "n.",
+      "phonetic": "/ˈəʊnə(r)/",
+      "meaning": "主人；所有者",
+      "explain": "the person who owns something"
+    },
+    "pointed": {
+      "pos": "v.",
+      "phonetic": "/ˈpɔɪntɪd/",
+      "meaning": "指（point 的过去式）",
+      "explain": "past tense of point"
+    },
+    "lay": {
+      "pos": "v.",
+      "phonetic": "/leɪ/",
+      "meaning": "躺；放置（lie 的过去式）",
+      "explain": "past tense of lie"
+    },
+    "selling": {
+      "pos": "v.",
+      "phonetic": "/ˈselɪŋ/",
+      "meaning": "卖（sell 的现在分词）",
+      "explain": "the -ing form of sell"
+    },
+    "given": {
+      "pos": "v.",
+      "phonetic": "/ˈɡɪvn/",
+      "meaning": "给（give 的过去分词）",
+      "explain": "past participle of give"
+    },
+    "chance": {
+      "pos": "n.",
+      "phonetic": "/tʃɑːns/",
+      "meaning": "机会",
+      "explain": "an opportunity"
+    },
+    "dinner": {
+      "pos": "n.",
+      "phonetic": "/ˈdɪnə(r)/",
+      "meaning": "正餐；晚宴",
+      "explain": "the main meal of the day"
+    },
+    "next": {
+      "pos": "adj.",
+      "phonetic": "/nekst/",
+      "meaning": "下一个的",
+      "explain": "coming immediately after"
+    },
+    "die": {
+      "pos": "v.",
+      "phonetic": "/daɪ/",
+      "meaning": "死",
+      "explain": "to stop living"
+    },
+    "keep": {
+      "pos": "v.",
+      "phonetic": "/kiːp/",
+      "meaning": "保持；保存",
+      "explain": "to continue to have or do something"
+    },
+    "may": {
+      "pos": "v.",
+      "phonetic": "/meɪ/",
+      "meaning": "可以；可能",
+      "explain": "used to show possibility or permission"
+    },
+    "born": {
+      "pos": "v.",
+      "phonetic": "/bɔːn/",
+      "meaning": "出生",
+      "explain": "brought into life"
+    },
+    "parents": {
+      "pos": "n.",
+      "phonetic": "/ˈpeərənts/",
+      "meaning": "父母",
+      "explain": "your mother and father"
+    },
+    "cousins": {
+      "pos": "n.",
+      "phonetic": "/ˈkʌznz/",
+      "meaning": "表兄弟姐妹（复数）",
+      "explain": "children of your aunt or uncle"
+    },
+    "fat": {
+      "pos": "adj.",
+      "phonetic": "/fæt/",
+      "meaning": "胖的",
+      "explain": "weighing too much"
+    },
+    "fourteen": {
+      "pos": "num.",
+      "phonetic": "/ˌfɔːˈtiːn/",
+      "meaning": "十四",
+      "explain": "the number 14"
+    },
+    "wicked": {
+      "pos": "adj.",
+      "phonetic": "/ˈwɪkɪd/",
+      "meaning": "邪恶的",
+      "explain": "morally bad"
+    },
+    "locked": {
+      "pos": "v.",
+      "phonetic": "/lɒkt/",
+      "meaning": "锁上（lock 的过去式）",
+      "explain": "past tense of lock"
+    },
+    "screamed": {
+      "pos": "v.",
+      "phonetic": "/skriːmd/",
+      "meaning": "尖叫（scream 的过去式）",
+      "explain": "past tense of scream"
+    },
+    "bad": {
+      "pos": "adj.",
+      "phonetic": "/bæd/",
+      "meaning": "坏的",
+      "explain": "not good"
+    },
+    "whose": {
+      "pos": "pron.",
+      "phonetic": "/huːz/",
+      "meaning": "谁的",
+      "explain": "belonging to whom"
+    },
+    "better": {
+      "pos": "adj.",
+      "phonetic": "/ˈbetə(r)/",
+      "meaning": "更好的",
+      "explain": "of higher quality"
+    },
+    "wrong": {
+      "pos": "adj.",
+      "phonetic": "/rɒŋ/",
+      "meaning": "错误的",
+      "explain": "not correct"
+    },
+    "understand": {
+      "pos": "v.",
+      "phonetic": "/ˌʌndəˈstænd/",
+      "meaning": "理解",
+      "explain": "to know what something means"
+    },
+    "spring": {
+      "pos": "n.",
+      "phonetic": "/sprɪŋ/",
+      "meaning": "春天",
+      "explain": "the season after winter"
+    },
+    "ill": {
+      "pos": "adj.",
+      "phonetic": "/ɪl/",
+      "meaning": "生病的",
+      "explain": "not well"
+    },
+    "taken": {
+      "pos": "v.",
+      "phonetic": "/ˈteɪkən/",
+      "meaning": "拿走（take 的过去分词）",
+      "explain": "past participle of take"
+    },
+    "eight": {
+      "pos": "num.",
+      "phonetic": "/eɪt/",
+      "meaning": "八",
+      "explain": "the number 8"
+    },
+    "unhappy": {
+      "pos": "adj.",
+      "phonetic": "/ʌnˈhæpi/",
+      "meaning": "不快乐的",
+      "explain": "sad"
+    },
+    "newspaper": {
+      "pos": "n.",
+      "phonetic": "/ˈnjuːzpeɪpə(r)/",
+      "meaning": "报纸",
+      "explain": "printed sheets with news"
+    },
+    "week": {
+      "pos": "n.",
+      "phonetic": "/wiːk/",
+      "meaning": "星期；周",
+      "explain": "a period of seven days"
+    },
+    "received": {
+      "pos": "v.",
+      "phonetic": "/rɪˈsiːvd/",
+      "meaning": "收到（receive 的过去式）",
+      "explain": "past tense of receive"
+    },
+    "french": {
+      "pos": "adj.",
+      "phonetic": "/frentʃ/",
+      "meaning": "法国的",
+      "explain": "of or from France"
+    },
+    "kind": {
+      "pos": "n.",
+      "phonetic": "/kaɪnd/",
+      "meaning": "种类",
+      "explain": "a type or sort"
+    },
+    "unpleasant": {
+      "pos": "adj.",
+      "phonetic": "/ʌnˈpleznt/",
+      "meaning": "令人不快的",
+      "explain": "not nice or enjoyable"
+    },
+    "master": {
+      "pos": "n.",
+      "phonetic": "/ˈmɑːstə(r)/",
+      "meaning": "主人；男教师",
+      "explain": "a man who owns or controls something"
+    },
+    "face": {
+      "pos": "n.",
+      "phonetic": "/feɪs/",
+      "meaning": "脸",
+      "explain": "the front of your head"
+    },
+    "smelled": {
+      "pos": "v.",
+      "phonetic": "/smeld/",
+      "meaning": "闻到（smell 的过去式）",
+      "explain": "past tense of smell"
+    },
+    "feelings": {
+      "pos": "n.",
+      "phonetic": "/ˈfiːlɪŋz/",
+      "meaning": "感情（复数）",
+      "explain": "emotions"
+    },
+    "plain": {
+      "pos": "adj.",
+      "phonetic": "/pleɪn/",
+      "meaning": "朴素的；平凡的",
+      "explain": "simple and not decorated"
+    },
+    "believed": {
+      "pos": "v.",
+      "phonetic": "/bɪˈliːvd/",
+      "meaning": "相信（believe 的过去式）",
+      "explain": "past tense of believe"
+    },
+    "church": {
+      "pos": "n.",
+      "phonetic": "/tʃɜːtʃ/",
+      "meaning": "教堂",
+      "explain": "a building where Christians worship"
+    },
+    "has": {
+      "pos": "v.",
+      "phonetic": "/hæz/",
+      "meaning": "有（have 的第三人称单数）",
+      "explain": "third person singular of have"
+    },
+    "dangerous": {
+      "pos": "adj.",
+      "phonetic": "/ˈdeɪndʒərəs/",
+      "meaning": "危险的",
+      "explain": "likely to cause harm"
+    },
+    "set": {
+      "pos": "v.",
+      "phonetic": "/set/",
+      "meaning": "放置；点燃",
+      "explain": "to put something in a place"
+    },
+    "tricked": {
+      "pos": "v.",
+      "phonetic": "/trɪkt/",
+      "meaning": "欺骗（trick 的过去式）",
+      "explain": "past tense of trick"
+    },
+    "mad": {
+      "pos": "adj.",
+      "phonetic": "/mæd/",
+      "meaning": "疯的",
+      "explain": "mentally ill, or very angry"
+    },
+    "plan": {
+      "pos": "n.",
+      "phonetic": "/plæn/",
+      "meaning": "计划",
+      "explain": "an idea about what you will do"
+    },
+    "village": {
+      "pos": "n.",
+      "phonetic": "/ˈvɪlɪdʒ/",
+      "meaning": "村庄",
+      "explain": "a very small town in the country"
+    },
+    "safe": {
+      "pos": "adj.",
+      "phonetic": "/seɪf/",
+      "meaning": "安全的",
+      "explain": "not in danger"
+    },
+    "worker": {
+      "pos": "n.",
+      "phonetic": "/ˈwɜːkə(r)/",
+      "meaning": "工人",
+      "explain": "a person who works"
+    },
+    "lost": {
+      "pos": "v.",
+      "phonetic": "/lɒst/",
+      "meaning": "失去（lose 的过去式）",
+      "explain": "past tense of lose"
+    },
+    "trying": {
+      "pos": "v.",
+      "phonetic": "/ˈtraɪɪŋ/",
+      "meaning": "尝试（try 的现在分词）",
+      "explain": "the -ing form of try"
+    },
+    "nearby": {
+      "pos": "adj.",
+      "phonetic": "/ˌnɪəˈbaɪ/",
+      "meaning": "附近的",
+      "explain": "not far away"
+    },
+    "yes": {
+      "pos": "adv.",
+      "phonetic": "/jes/",
+      "meaning": "是的",
+      "explain": "used to give a positive answer"
+    },
+    "sir": {
+      "pos": "n.",
+      "phonetic": "/sɜː(r)/",
+      "meaning": "先生",
+      "explain": "a polite way to speak to a man"
+    },
+    "married": {
+      "pos": "v.",
+      "phonetic": "/ˈmærid/",
+      "meaning": "结婚（marry 的过去式）",
+      "explain": "past tense of marry"
+    },
+    "farmer": {
+      "pos": "n.",
+      "phonetic": "/ˈfɑːmə(r)/",
+      "meaning": "农民",
+      "explain": "a person who owns or works on a farm"
+    },
+    "kitchen": {
+      "pos": "n.",
+      "phonetic": "/ˈkɪtʃɪn/",
+      "meaning": "厨房",
+      "explain": "the room where food is cooked"
+    },
+    "land": {
+      "pos": "n.",
+      "phonetic": "/lænd/",
+      "meaning": "土地",
+      "explain": "the solid part of the earth"
+    },
+    "blowing": {
+      "pos": "v.",
+      "phonetic": "/ˈbləʊɪŋ/",
+      "meaning": "吹（blow 的现在分词）",
+      "explain": "the -ing form of blow"
+    },
+    "slowly": {
+      "pos": "adv.",
+      "phonetic": "/ˈsləʊli/",
+      "meaning": "缓慢地",
+      "explain": "not quickly"
+    },
+    "slept": {
+      "pos": "v.",
+      "phonetic": "/slept/",
+      "meaning": "睡觉（sleep 的过去式）",
+      "explain": "past tense of sleep"
+    },
+    "grass": {
+      "pos": "n.",
+      "phonetic": "/ɡrɑːs/",
+      "meaning": "草",
+      "explain": "the green plant that covers fields"
+    },
+    "blue": {
+      "pos": "adj.",
+      "phonetic": "/bluː/",
+      "meaning": "蓝色的",
+      "explain": "the colour of a clear sky"
+    },
+    "walking": {
+      "pos": "v.",
+      "phonetic": "/ˈwɔːkɪŋ/",
+      "meaning": "走（walk 的现在分词）",
+      "explain": "the -ing form of walk"
+    },
+    "themselves": {
+      "pos": "pron.",
+      "phonetic": "/ðəmˈselvz/",
+      "meaning": "他们自己",
+      "explain": "the reflexive form of they"
+    },
+    "fallen": {
+      "pos": "v.",
+      "phonetic": "/ˈfɔːlən/",
+      "meaning": "落下（fall 的过去分词）",
+      "explain": "past participle of fall"
+    },
+    "east": {
+      "pos": "n.",
+      "phonetic": "/iːst/",
+      "meaning": "东方",
+      "explain": "the direction where the sun rises"
+    },
+    "dress": {
+      "pos": "n.",
+      "phonetic": "/dres/",
+      "meaning": "连衣裙；衣服",
+      "explain": "a piece of clothing worn by women"
+    },
+    "thank": {
+      "pos": "v.",
+      "phonetic": "/θæŋk/",
+      "meaning": "感谢",
+      "explain": "to say you are grateful"
+    },
+    "lives": {
+      "pos": "v.",
+      "phonetic": "/lɪvz/",
+      "meaning": "居住（live 的第三人称单数）",
+      "explain": "third person singular of live"
+    },
+    "yellow": {
+      "pos": "adj.",
+      "phonetic": "/ˈjeləʊ/",
+      "meaning": "黄色的",
+      "explain": "the colour of the sun"
+    },
+    "started": {
+      "pos": "v.",
+      "phonetic": "/ˈstɑːtɪd/",
+      "meaning": "开始（start 的过去式）",
+      "explain": "past tense of start"
+    },
+    "four": {
+      "pos": "num.",
+      "phonetic": "/fɔː(r)/",
+      "meaning": "四",
+      "explain": "the number 4"
+    },
+    "against": {
+      "pos": "prep.",
+      "phonetic": "/əˈɡenst/",
+      "meaning": "反对；靠着",
+      "explain": "opposing, or touching"
+    },
+    "survived": {
+      "pos": "v.",
+      "phonetic": "/səˈvaɪvd/",
+      "meaning": "幸存（survive 的过去式）",
+      "explain": "past tense of survive"
+    },
+    "flying": {
+      "pos": "v.",
+      "phonetic": "/ˈflaɪɪŋ/",
+      "meaning": "飞（fly 的现在分词）",
+      "explain": "the -ing form of fly"
+    },
+    "brown": {
+      "pos": "adj.",
+      "phonetic": "/braʊn/",
+      "meaning": "棕色的",
+      "explain": "the colour of wood or coffee"
+    },
+    "sugar": {
+      "pos": "n.",
+      "phonetic": "/ˈʃʊɡə(r)/",
+      "meaning": "糖",
+      "explain": "a sweet substance used in food"
+    },
+    "answer": {
+      "pos": "n.",
+      "phonetic": "/ˈɑːnsə(r)/",
+      "meaning": "回答；答案",
+      "explain": "what you say or write in reply"
+    },
+    "corner": {
+      "pos": "n.",
+      "phonetic": "/ˈkɔːnə(r)/",
+      "meaning": "角落",
+      "explain": "the place where two lines or edges meet"
+    },
+    "sad": {
+      "pos": "adj.",
+      "phonetic": "/sæd/",
+      "meaning": "悲伤的",
+      "explain": "unhappy"
+    },
+    "pins": {
+      "pos": "n.",
+      "phonetic": "/pɪnz/",
+      "meaning": "针（复数）",
+      "explain": "short thin pieces of metal"
+    },
+    "bran": {
+      "pos": "n.",
+      "phonetic": "/bræn/",
+      "meaning": "麸皮",
+      "explain": "the outer skin of grain"
+    },
+    "silk": {
+      "pos": "n.",
+      "phonetic": "/sɪlk/",
+      "meaning": "丝绸",
+      "explain": "a soft smooth cloth"
+    },
+    "things": {
+      "pos": "n.",
+      "phonetic": "/θɪŋz/",
+      "meaning": "东西（复数）",
+      "explain": "objects or matters"
+    },
+    "thing": {
+      "pos": "n.",
+      "phonetic": "/θɪŋ/",
+      "meaning": "东西；事情",
+      "explain": "an object or a matter"
+    },
+    "ropes": {
+      "pos": "n.",
+      "phonetic": "/rəʊps/",
+      "meaning": "绳子（复数）",
+      "explain": "strong thick strings"
+    },
+    "south": {
+      "pos": "n.",
+      "phonetic": "/saʊθ/",
+      "meaning": "南方",
+      "explain": "the direction opposite to north"
+    },
+    "anywhere": {
+      "pos": "adv.",
+      "phonetic": "/ˈeniweə(r)/",
+      "meaning": "任何地方",
+      "explain": "in or to any place"
+    },
+    "arms": {
+      "pos": "n.",
+      "phonetic": "/ɑːmz/",
+      "meaning": "手臂（复数）",
+      "explain": "the two upper limbs of the body"
+    },
+    "goodbye": {
+      "pos": "interj.",
+      "phonetic": "/ˌɡʊdˈbaɪ/",
+      "meaning": "再见",
+      "explain": "used when you leave someone"
+    },
+    "closed": {
+      "pos": "v.",
+      "phonetic": "/kləʊzd/",
+      "meaning": "关闭（close 的过去式）",
+      "explain": "past tense of close"
+    },
+    "blew": {
+      "pos": "v.",
+      "phonetic": "/bluː/",
+      "meaning": "吹（blow 的过去式）",
+      "explain": "past tense of blow"
+    },
+    "ears": {
+      "pos": "n.",
+      "phonetic": "/ɪəz/",
+      "meaning": "耳朵（复数）",
+      "explain": "the parts of the body used for hearing"
+    },
+    "country": {
+      "pos": "n.",
+      "phonetic": "/ˈkʌntri/",
+      "meaning": "国家；乡村",
+      "explain": "a nation, or land outside cities"
+    },
+    "kept": {
+      "pos": "v.",
+      "phonetic": "/kept/",
+      "meaning": "保持（keep 的过去式）",
+      "explain": "past tense of keep"
+    },
+    "across": {
+      "pos": "prep.",
+      "phonetic": "/əˈkrɒs/",
+      "meaning": "穿过",
+      "explain": "from one side to the other"
+    },
+    "sang": {
+      "pos": "v.",
+      "phonetic": "/sæŋ/",
+      "meaning": "唱（sing 的过去式）",
+      "explain": "past tense of sing"
+    },
+    "song": {
+      "pos": "n.",
+      "phonetic": "/sɒŋ/",
+      "meaning": "歌曲",
+      "explain": "a short piece of music with words"
+    },
+    "fifteen": {
+      "pos": "num.",
+      "phonetic": "/ˌfɪfˈtiːn/",
+      "meaning": "十五",
+      "explain": "the number 15"
+    },
+    "guests": {
+      "pos": "n.",
+      "phonetic": "/ɡests/",
+      "meaning": "客人（复数）",
+      "explain": "people invited to a place"
+    },
+    "blind": {
+      "pos": "adj.",
+      "phonetic": "/blaɪnd/",
+      "meaning": "瞎的",
+      "explain": "not able to see"
+    },
+    "pressed": {
+      "pos": "v.",
+      "phonetic": "/prest/",
+      "meaning": "按；塞（press 的过去式）",
+      "explain": "past tense of press"
+    },
+    "read": {
+      "pos": "v.",
+      "phonetic": "/riːd/",
+      "meaning": "阅读",
+      "explain": "to look at words and understand them"
+    },
+    "pay": {
+      "pos": "v.",
+      "phonetic": "/peɪ/",
+      "meaning": "付钱",
+      "explain": "to give money for something"
+    },
+    "inside": {
+      "pos": "prep.",
+      "phonetic": "/ɪnˈsaɪd/",
+      "meaning": "在…里面",
+      "explain": "in something"
+    },
+    "wrapped": {
+      "pos": "v.",
+      "phonetic": "/ræpt/",
+      "meaning": "包裹（wrap 的过去式）",
+      "explain": "past tense of wrap"
+    },
+    "hill": {
+      "pos": "n.",
+      "phonetic": "/hɪl/",
+      "meaning": "小山",
+      "explain": "a raised area of land, smaller than a mountain"
+    },
+    "marked": {
+      "pos": "v.",
+      "phonetic": "/mɑːkt/",
+      "meaning": "标记（mark 的过去式）",
+      "explain": "past tense of mark"
+    },
+    "crosses": {
+      "pos": "n.",
+      "phonetic": "/ˈkrɒsɪz/",
+      "meaning": "十字记号（复数）",
+      "explain": "marks made with two lines"
+    },
+    "beside": {
+      "pos": "prep.",
+      "phonetic": "/bɪˈsaɪd/",
+      "meaning": "在…旁边",
+      "explain": "next to"
+    },
+    "cross": {
+      "pos": "n.",
+      "phonetic": "/krɒs/",
+      "meaning": "十字；叉",
+      "explain": "a mark or shape made of two lines"
+    },
+    "someone": {
+      "pos": "pron.",
+      "phonetic": "/ˈsʌmwʌn/",
+      "meaning": "某人",
+      "explain": "a person not named"
+    },
+    "bulk": {
+      "pos": "n.",
+      "phonetic": "/bʌlk/",
+      "meaning": "大部分；大量",
+      "explain": "the main part of something"
+    },
+    "excited": {
+      "pos": "adj.",
+      "phonetic": "/ɪkˈsaɪtɪd/",
+      "meaning": "兴奋的",
+      "explain": "feeling happy and eager"
+    },
+    "cabin": {
+      "pos": "n.",
+      "phonetic": "/ˈkæbɪn/",
+      "meaning": "船舱；小屋",
+      "explain": "a small room on a ship, or a small house"
+    },
+    "hired": {
+      "pos": "v.",
+      "phonetic": "/ˈhaɪəd/",
+      "meaning": "雇用（hire 的过去式）",
+      "explain": "past tense of hire"
+    },
+    "right": {
+      "pos": "adj.",
+      "phonetic": "/raɪt/",
+      "meaning": "正确的；右边的",
+      "explain": "correct, or on the east side"
+    },
+    "liked": {
+      "pos": "v.",
+      "phonetic": "/laɪkt/",
+      "meaning": "喜欢（like 的过去式）",
+      "explain": "past tense of like"
+    },
+    "get": {
+      "pos": "v.",
+      "phonetic": "/ɡet/",
+      "meaning": "得到",
+      "explain": "to obtain something"
+    },
+    "voices": {
+      "pos": "n.",
+      "phonetic": "/ˈvɔɪsɪz/",
+      "meaning": "声音（复数）",
+      "explain": "sounds made when people speak"
+    },
+    "talking": {
+      "pos": "v.",
+      "phonetic": "/ˈtɔːkɪŋ/",
+      "meaning": "谈话（talk 的现在分词）",
+      "explain": "the -ing form of talk"
+    },
+    "find": {
+      "pos": "v.",
+      "phonetic": "/faɪnd/",
+      "meaning": "找到",
+      "explain": "to discover something"
+    },
+    "enemies": {
+      "pos": "n.",
+      "phonetic": "/ˈenəmiz/",
+      "meaning": "敌人（复数）",
+      "explain": "people who hate or oppose you"
+    },
+    "ready": {
+      "pos": "adj.",
+      "phonetic": "/ˈredi/",
+      "meaning": "准备好的",
+      "explain": "prepared for something"
+    },
+    "reached": {
+      "pos": "v.",
+      "phonetic": "/riːtʃt/",
+      "meaning": "到达（reach 的过去式）",
+      "explain": "past tense of reach"
+    },
+    "most": {
+      "pos": "det.",
+      "phonetic": "/məʊst/",
+      "meaning": "大多数",
+      "explain": "the largest number or amount"
+    },
+    "slipped": {
+      "pos": "v.",
+      "phonetic": "/slɪpt/",
+      "meaning": "溜走（slip 的过去式）",
+      "explain": "past tense of slip"
+    },
+    "woods": {
+      "pos": "n.",
+      "phonetic": "/wʊdz/",
+      "meaning": "树林",
+      "explain": "a small forest"
+    },
+    "buried": {
+      "pos": "v.",
+      "phonetic": "/ˈberid/",
+      "meaning": "埋藏（bury 的过去式）",
+      "explain": "past tense of bury"
+    },
+    "moved": {
+      "pos": "v.",
+      "phonetic": "/muːvd/",
+      "meaning": "移动（move 的过去式）",
+      "explain": "past tense of move"
+    },
+    "pirates": {
+      "pos": "n.",
+      "phonetic": "/ˈpaɪrəts/",
+      "meaning": "海盗（复数）",
+      "explain": "people who attack ships"
+    },
+    "empty": {
+      "pos": "adj.",
+      "phonetic": "/ˈempti/",
+      "meaning": "空的",
+      "explain": "having nothing inside"
+    },
+    "moment": {
+      "pos": "n.",
+      "phonetic": "/ˈməʊmənt/",
+      "meaning": "片刻",
+      "explain": "a very short time"
+    },
+    "fired": {
+      "pos": "v.",
+      "phonetic": "/ˈfaɪəd/",
+      "meaning": "开枪（fire 的过去式）",
+      "explain": "past tense of fire"
+    },
+    "trees": {
+      "pos": "n.",
+      "phonetic": "/triːz/",
+      "meaning": "树（复数）",
+      "explain": "more than one tree"
+    },
+    "fight": {
+      "pos": "n.",
+      "phonetic": "/faɪt/",
+      "meaning": "打斗",
+      "explain": "an act of fighting"
+    },
+    "onto": {
+      "pos": "prep.",
+      "phonetic": "/ˈɒntə/",
+      "meaning": "到…上",
+      "explain": "to a position on something"
+    },
+    "escaped": {
+      "pos": "v.",
+      "phonetic": "/ɪˈskeɪpt/",
+      "meaning": "逃脱（escape 的过去式）",
+      "explain": "past tense of escape"
+    },
+    "bag": {
+      "pos": "n.",
+      "phonetic": "/bæɡ/",
+      "meaning": "袋子",
+      "explain": "a container made of soft material"
+    },
+    "sailed": {
+      "pos": "v.",
+      "phonetic": "/seɪld/",
+      "meaning": "航行（sail 的过去式）",
+      "explain": "past tense of sail"
+    },
+    "gone": {
+      "pos": "v.",
+      "phonetic": "/ɡɒn/",
+      "meaning": "去（go 的过去分词）",
+      "explain": "past participle of go"
+    },
+    "alice": {
+      "pos": "n.",
+      "phonetic": "/ˈælɪs/",
+      "meaning": "爱丽丝（人名）",
+      "explain": "Alice, a girl's name; the main character of Alice's Adventures in Wonderland"
+    },
+    "buck": {
+      "pos": "n.",
+      "phonetic": "/bʌk/",
+      "meaning": "巴克（狗名）",
+      "explain": "Buck, the dog in The Call of the Wild"
+    },
+    "scrooge": {
+      "pos": "n.",
+      "phonetic": "/skruːdʒ/",
+      "meaning": "斯克鲁奇（人名）",
+      "explain": "Scrooge, the old businessman in A Christmas Carol"
+    },
+    "dorothy": {
+      "pos": "n.",
+      "phonetic": "/ˈdɒrəθi/",
+      "meaning": "多萝西（人名）",
+      "explain": "Dorothy, a girl's name; the main character in The Wizard of Oz"
+    },
+    "thornton": {
+      "pos": "n.",
+      "phonetic": "/ˈθɔːntən/",
+      "meaning": "桑顿（人名）",
+      "explain": "Thornton, John Thornton, the man who rescues Buck"
+    },
+    "rochester": {
+      "pos": "n.",
+      "phonetic": "/ˈrɒtʃestə(r)/",
+      "meaning": "罗切斯特（人名）",
+      "explain": "Rochester, Mr Rochester, the master of Thornfield Hall"
+    },
+    "jane": {
+      "pos": "n.",
+      "phonetic": "/dʒeɪn/",
+      "meaning": "简（人名）",
+      "explain": "Jane, a girl's name; the narrator of Jane Eyre"
+    },
+    "bob": {
+      "pos": "n.",
+      "phonetic": "/bɒb/",
+      "meaning": "鲍勃（人名）",
+      "explain": "Bob, short for Robert; Bob Cratchit in A Christmas Carol"
+    },
+    "tim": {
+      "pos": "n.",
+      "phonetic": "/tɪm/",
+      "meaning": "蒂姆（人名）",
+      "explain": "Tim, short for Timothy; Tiny Tim in A Christmas Carol"
+    },
+    "timmy": {
+      "pos": "n.",
+      "phonetic": "/ˈtɪmi/",
+      "meaning": "蒂米（人名）",
+      "explain": "Timmy, a friendly short form of Timothy"
+    },
+    "john": {
+      "pos": "n.",
+      "phonetic": "/dʒɒn/",
+      "meaning": "约翰（人名）",
+      "explain": "John, a very common English name"
+    },
+    "helen": {
+      "pos": "n.",
+      "phonetic": "/ˈhelən/",
+      "meaning": "海伦（人名）",
+      "explain": "Helen, a girl's name; Helen Burns in Jane Eyre"
+    },
+    "em": {
+      "pos": "n.",
+      "phonetic": "/em/",
+      "meaning": "埃姆（人名）",
+      "explain": "Em, short for Emily; Aunt Em in The Wizard of Oz"
+    },
+    "henry": {
+      "pos": "n.",
+      "phonetic": "/ˈhenri/",
+      "meaning": "亨利（人名）",
+      "explain": "Henry, a boy's name; Uncle Henry in The Wizard of Oz"
+    },
+    "silver": {
+      "pos": "n.",
+      "phonetic": "/ˈsɪlvə(r)/",
+      "meaning": "西尔弗（人名）；银",
+      "explain": "Silver, Long John Silver in Treasure Island; also a grey metal"
+    },
+    "ben": {
+      "pos": "n.",
+      "phonetic": "/ben/",
+      "meaning": "本（人名）",
+      "explain": "Ben, short for Benjamin; Ben Gunn in Treasure Island"
+    },
+    "flint": {
+      "pos": "n.",
+      "phonetic": "/flɪnt/",
+      "meaning": "弗林特（人名）；燧石",
+      "explain": "Flint, Captain Flint, a pirate in Treasure Island"
+    },
+    "gunn": {
+      "pos": "n.",
+      "phonetic": "/ɡʌn/",
+      "meaning": "冈恩（姓氏）",
+      "explain": "Gunn, Ben Gunn in Treasure Island"
+    },
+    "spitz": {
+      "pos": "n.",
+      "phonetic": "/spɪts/",
+      "meaning": "斯皮茨（狗名）",
+      "explain": "Spitz, the lead dog in The Call of the Wild"
+    },
+    "cratchit": {
+      "pos": "n.",
+      "phonetic": "/ˈkrætʃɪt/",
+      "meaning": "克拉奇特（姓氏）",
+      "explain": "Cratchit, Bob Cratchit's family name in A Christmas Carol"
+    },
+    "marley": {
+      "pos": "n.",
+      "phonetic": "/ˈmɑːli/",
+      "meaning": "马利（人名）",
+      "explain": "Marley, Scrooge's dead partner in A Christmas Carol"
+    },
+    "fairfax": {
+      "pos": "n.",
+      "phonetic": "/ˈfeəfæks/",
+      "meaning": "费尔法克斯（姓氏）",
+      "explain": "Fairfax, Mrs Fairfax the housekeeper in Jane Eyre"
+    },
+    "thornfield": {
+      "pos": "n.",
+      "phonetic": "/ˈθɔːnfiːld/",
+      "meaning": "桑菲尔德（庄园名）",
+      "explain": "Thornfield, the house where Jane is a governess"
+    },
+    "lowood": {
+      "pos": "n.",
+      "phonetic": "/ˈləʊwʊd/",
+      "meaning": "洛伍德（学校名）",
+      "explain": "Lowood, the charity school in Jane Eyre"
+    },
+    "kansas": {
+      "pos": "n.",
+      "phonetic": "/ˈkænzəs/",
+      "meaning": "堪萨斯（美国州名）",
+      "explain": "Kansas, a state in the US where Dorothy lives"
+    },
+    "california": {
+      "pos": "n.",
+      "phonetic": "/ˌkælɪˈfɔːniə/",
+      "meaning": "加利福尼亚（美国州名）",
+      "explain": "California, a state on the west coast of the US"
+    },
+    "hispaniola": {
+      "pos": "n.",
+      "phonetic": "/ˌhɪspəˈnjəʊlə/",
+      "meaning": "西班牙号（船名）",
+      "explain": "the Hispaniola, the ship in Treasure Island"
+    },
+    "smollett": {
+      "pos": "n.",
+      "phonetic": "/ˈsmɒlət/",
+      "meaning": "斯莫利特（人名）",
+      "explain": "Smollett, the captain in Treasure Island"
+    },
+    "trelawney": {
+      "pos": "n.",
+      "phonetic": "/trɪˈlɔːni/",
+      "meaning": "特里劳尼（姓氏）",
+      "explain": "Trelawney, the squire in Treasure Island"
+    },
+    "livesey": {
+      "pos": "n.",
+      "phonetic": "/ˈlɪvzi/",
+      "meaning": "李弗西（姓氏）",
+      "explain": "Livesey, Dr Livesey in Treasure Island"
+    },
+    "perrault": {
+      "pos": "n.",
+      "phonetic": "/peˈrəʊ/",
+      "meaning": "佩罗（人名）",
+      "explain": "Perrault, a dog driver in The Call of the Wild"
+    },
+    "francois": {
+      "pos": "n.",
+      "phonetic": "/frænˈswɑː/",
+      "meaning": "弗朗索瓦（人名）",
+      "explain": "Francois, Perrault's partner in The Call of the Wild"
+    },
+    "miller": {
+      "pos": "n.",
+      "phonetic": "/ˈmɪlə(r)/",
+      "meaning": "米勒（姓氏）",
+      "explain": "Miller, Judge Miller in The Call of the Wild"
+    },
+    "munchkins": {
+      "pos": "n.",
+      "phonetic": "/ˈmʌntʃkɪnz/",
+      "meaning": "芒奇金人（《绿野仙踪》）",
+      "explain": "the Munchkins, the small people in The Wizard of Oz"
+    },
+    "toto": {
+      "pos": "n.",
+      "phonetic": "/ˈtəʊtəʊ/",
+      "meaning": "托托（狗名）",
+      "explain": "Toto, Dorothy's little dog"
+    },
+    "glinda": {
+      "pos": "n.",
+      "phonetic": "/ˈɡlɪndə/",
+      "meaning": "格林达（女巫名）",
+      "explain": "Glinda, the Good Witch of the South"
+    },
+    "oz": {
+      "pos": "n.",
+      "phonetic": "/ɒz/",
+      "meaning": "奥兹（国名）",
+      "explain": "Oz, the magical land in The Wizard of Oz"
+    },
+    "gateshead": {
+      "pos": "n.",
+      "phonetic": "/ˈɡeɪtshed/",
+      "meaning": "盖茨海德（庄园名）",
+      "explain": "Gateshead, the house where Jane grows up"
+    },
+    "ebenezer": {
+      "pos": "n.",
+      "phonetic": "/ˌebɪˈniːzə(r)/",
+      "meaning": "埃比尼泽（人名）",
+      "explain": "Ebenezer, Scrooge's first name"
+    },
+    "yeehat": {
+      "pos": "n.",
+      "phonetic": "/ˈjiːhæt/",
+      "meaning": "耶哈特（部族名）",
+      "explain": "the Yeehat, a Native American people in The Call of the Wild"
+    },
+    "indians": {
+      "pos": "n.",
+      "phonetic": "/ˈɪndiənz/",
+      "meaning": "印第安人（复数）",
+      "explain": "Native Americans, in older writing called Indians"
+    },
+    "christmas": {
+      "pos": "n.",
+      "phonetic": "/ˈkrɪsməs/",
+      "meaning": "圣诞节",
+      "explain": "the Christian festival on 25 December"
+    },
+    "mr": {
+      "pos": "n.",
+      "phonetic": "/ˈmɪstə(r)/",
+      "meaning": "先生（Mr 缩写）",
+      "explain": "a title used before a man's family name"
+    },
+    "mrs": {
+      "pos": "n.",
+      "phonetic": "/ˈmɪsɪz/",
+      "meaning": "夫人（Mrs 缩写）",
+      "explain": "a title used before a married woman's family name"
+    },
+    "dr": {
+      "pos": "n.",
+      "phonetic": "/ˈdɒktə(r)/",
+      "meaning": "博士；医生（Dr 缩写）",
+      "explain": "a title used before a doctor's name"
+    },
+    "st": {
+      "pos": "n.",
+      "phonetic": "/sənt/",
+      "meaning": "圣（Saint 缩写）",
+      "explain": "the written short form of Saint"
+    },
+    "am": {
+      "pos": "v.",
+      "phonetic": "/æm/",
+      "meaning": "是（be 的第一人称单数）",
+      "explain": "present tense of be with I"
+    },
+    "twenty-five": {
+      "pos": "num.",
+      "phonetic": "/ˌtwenti ˈfaɪv/",
+      "meaning": "二十五",
+      "explain": "the number 25"
+    },
+    "tea-time": {
+      "pos": "n.",
+      "phonetic": "/ˈtiː taɪm/",
+      "meaning": "喝茶时间",
+      "explain": "the time in the afternoon when people have tea"
+    },
+    "centimetres": {
+      "pos": "n.",
+      "phonetic": "/ˈsentɪmiːtəz/",
+      "meaning": "厘米（复数）",
+      "explain": "more than one centimetre"
+    },
+    "workhouses": {
+      "pos": "n.",
+      "phonetic": "/ˈwɜːkhaʊzɪz/",
+      "meaning": "济贫院（复数）",
+      "explain": "places where very poor people were given food and work"
+    },
+    "stupidest": {
+      "pos": "adj.",
+      "phonetic": "/ˈstjuːpɪdɪst/",
+      "meaning": "最愚蠢的",
+      "explain": "the most stupid"
+    },
+    "admiral": {
+      "pos": "n.",
+      "phonetic": "/ˈædmərəl/",
+      "meaning": "海军上将",
+      "explain": "a very senior officer in the navy"
+    },
+    "benbow": {
+      "pos": "n.",
+      "phonetic": "/ˈbenbəʊ/",
+      "meaning": "本鲍（人名）",
+      "explain": "Benbow, part of the inn name in Treasure Island"
+    },
+    "spy-glass": {
+      "pos": "n.",
+      "phonetic": "/ˈspaɪ ɡlɑːs/",
+      "meaning": "望远镜",
+      "explain": "a small telescope, used at sea; a hill in Treasure Island"
+    },
+    "yo-ho-ho": {
+      "pos": "interj.",
+      "phonetic": "/ˌjəʊ həʊ ˈhəʊ/",
+      "meaning": "哟嗬嗬（水手号子）",
+      "explain": "a sailors' shout in a sea song"
+    },
+    "i'll": {
+      "pos": "v.",
+      "phonetic": "/aɪl/",
+      "meaning": "我将（I will 的缩写）",
+      "explain": "the short form of I will"
+    },
+    "canadian": {
+      "pos": "adj.",
+      "phonetic": "/kəˈneɪdiən/",
+      "meaning": "加拿大的",
+      "explain": "of or from Canada"
+    },
+    "french-canadians": {
+      "pos": "n.",
+      "phonetic": "/ˌfrentʃ kəˈneɪdiənz/",
+      "meaning": "法裔加拿大人",
+      "explain": "Canadians whose first language is French"
+    },
+    "tonight": {
+      "pos": "adv.",
+      "phonetic": "/təˈnaɪt/",
+      "meaning": "今晚",
+      "explain": "on the evening of today"
+    },
+    "reed": {
+      "pos": "n.",
+      "phonetic": "/riːd/",
+      "meaning": "里德（姓氏）",
+      "explain": "Reed, the family name of Jane Eyre's uncle"
+    },
+    "eliza": {
+      "pos": "n.",
+      "phonetic": "/ɪˈlaɪzə/",
+      "meaning": "伊丽莎（人名）",
+      "explain": "Eliza, Jane's cousin in Jane Eyre"
+    },
+    "georgiana": {
+      "pos": "n.",
+      "phonetic": "/ˌdʒɔːdʒiˈɑːnə/",
+      "meaning": "乔治娜（人名）",
+      "explain": "Georgiana, Jane's cousin in Jane Eyre"
+    },
+    "burns": {
+      "pos": "n.",
+      "phonetic": "/bɜːnz/",
+      "meaning": "伯恩斯（姓氏）",
+      "explain": "Burns, Helen Burns in Jane Eyre"
+    },
+    "adele": {
+      "pos": "n.",
+      "phonetic": "/əˈdel/",
+      "meaning": "阿黛勒（人名）",
+      "explain": "Adele, Jane's pupil in Jane Eyre"
+    },
+    "grace": {
+      "pos": "n.",
+      "phonetic": "/ɡreɪs/",
+      "meaning": "格蕾丝（人名）",
+      "explain": "Grace, Grace Poole in Jane Eyre"
+    },
+    "poole": {
+      "pos": "n.",
+      "phonetic": "/puːl/",
+      "meaning": "普尔（姓氏）",
+      "explain": "Poole, Grace Poole in Jane Eyre"
+    },
+    "flames": {
+      "pos": "n.",
+      "phonetic": "/fleɪmz/",
+      "meaning": "火焰（复数）",
+      "explain": "the hot bright parts of a fire"
+    },
+    "oilcloth": {
+      "pos": "n.",
+      "phonetic": "/ˈɔɪlklɒθ/",
+      "meaning": "油布",
+      "explain": "cloth treated with oil so that water cannot pass through"
+    },
+    "jim": {
+      "pos": "n.",
+      "phonetic": "/dʒɪm/",
+      "meaning": "吉姆（人名）",
+      "explain": "Jim, short for James; the boy in Treasure Island"
+    },
+    "bristol": {
+      "pos": "n.",
+      "phonetic": "/ˈbrɪstl/",
+      "meaning": "布里斯托尔（英国城市）",
+      "explain": "Bristol, a city and port in England"
+    },
+    "one-legged": {
+      "pos": "adj.",
+      "phonetic": "/ˌwʌn ˈleɡd/",
+      "meaning": "独腿的",
+      "explain": "having only one leg"
+    },
+    "shoulder": {
+      "pos": "n.",
+      "phonetic": "/ˈʃəʊldə(r)/",
+      "meaning": "肩膀",
+      "explain": "the part of the body between the neck and the arm"
+    },
+    "is": {
+      "pos": "v.",
+      "phonetic": "/ɪz/",
+      "meaning": "是（be 的第三人称单数）",
+      "explain": "third person singular of be"
+    },
+    "open": {
+      "pos": "v.",
+      "phonetic": "/ˈəʊpən/",
+      "meaning": "打开；开放的",
+      "explain": "to move something so it is not closed"
+    },
+    "forest": {
+      "pos": "n.",
+      "phonetic": "/ˈfɒrɪst/",
+      "meaning": "森林",
+      "explain": "a large area covered with trees"
+    },
+    "listen": {
+      "pos": "v.",
+      "phonetic": "/ˈlɪsn/",
+      "meaning": "听",
+      "explain": "to pay attention to a sound"
+    },
+    "book": {
+      "pos": "n.",
+      "phonetic": "/bʊk/",
+      "meaning": "书",
+      "explain": "a set of printed pages held together"
+    },
+    "friend": {
+      "pos": "n.",
+      "phonetic": "/frend/",
+      "meaning": "朋友",
+      "explain": "a person you like and know well"
+    },
+    "letter": {
+      "pos": "n.",
+      "phonetic": "/ˈletə(r)/",
+      "meaning": "信；字母",
+      "explain": "a written message, or a sign of the alphabet"
+    },
+    "laugh": {
+      "pos": "v.",
+      "phonetic": "/lɑːf/",
+      "meaning": "笑",
+      "explain": "to make sounds that show you are amused"
+    },
+    "india": {
+      "pos": "n.",
+      "phonetic": "/ˈɪndiə/",
+      "meaning": "印度",
+      "explain": "a large country in South Asia"
+    },
+    "save": {
+      "pos": "v.",
+      "phonetic": "/seɪv/",
+      "meaning": "救；节省",
+      "explain": "to make someone safe, or to keep money"
+    },
+    "walk": {
+      "pos": "v.",
+      "phonetic": "/wɔːk/",
+      "meaning": "走；散步",
+      "explain": "to move forward on your feet"
+    },
+    "wall": {
+      "pos": "n.",
+      "phonetic": "/wɔːl/",
+      "meaning": "墙",
+      "explain": "a side of a room or building"
+    },
+    "sail": {
+      "pos": "v.",
+      "phonetic": "/seɪl/",
+      "meaning": "航行",
+      "explain": "to travel on water in a ship"
+    },
+    "smile": {
+      "pos": "v.",
+      "phonetic": "/smaɪl/",
+      "meaning": "微笑",
+      "explain": "to make a happy expression with your mouth"
+    },
+    "some": {
+      "pos": "det.",
+      "phonetic": "/sʌm/",
+      "meaning": "一些",
+      "explain": "a number or amount that is not stated"
+    }
+  }
+}

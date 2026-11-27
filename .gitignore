@@ -1,0 +1,28 @@
+# 构建产物
+/src-tauri/target/
+/src-tauri/gen/
+/dist/
+*.zip
+
+# 本地数据：含凭据、词库与学习记录，绝不入版本库
+/data/*
+!/data/books/
+/data/books/*
+!/data/books/*.json
+
+# 凭据与缓存
+*.bin
+*.bak
+*.bak-*
+credentials.bin
+session.json
+auth_fail.json
+location.json
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store

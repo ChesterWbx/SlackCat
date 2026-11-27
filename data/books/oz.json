@@ -1,0 +1,174 @@
+{
+  "id": "oz",
+  "title": "The Wizard of Oz",
+  "titleZh": "绿野仙踪",
+  "stage": "Stage 1",
+  "level": "A1–A2",
+  "wordCount": 620,
+  "source": "L. Frank Baum, The Wonderful Wizard of Oz (1900, public domain)",
+  "adaptation": "自编简化改写 · 参照 Oxford Bookworms Library Stage 1 难度与篇幅",
+  "chapters": [
+    {
+      "title": "Chapter 1 The Cyclone",
+      "titleZh": "第一章 龙卷风",
+      "paragraphs": [
+        {
+          "en": "Dorothy lived in a small house on the Kansas prairie. Her uncle Henry was a farmer, and her aunt Em worked all day in the kitchen. The land was grey and the sky was grey, and the wind never stopped blowing.",
+          "zh": "多萝西住在堪萨斯草原上的一间小房子里。叔叔亨利是个农夫，婶婶埃姆整天在厨房忙活。土地是灰色的，天空是灰色的，风从不停歇地吹着。"
+        },
+        {
+          "en": "One afternoon the sky turned dark. A strange noise came across the prairie, low and long. Uncle Henry looked up and shouted, \"Cyclone! Go to the cellar!\"",
+          "zh": "一天下午，天色暗了下来。一阵奇怪的声响掠过草原，低沉而绵长。亨利叔叔抬头一看，喊道：“龙卷风！快到地窖去！”"
+        },
+        {
+          "en": "Aunt Em ran to the door, but the wind was too strong. Dorothy could not reach the cellar either. She fell on her bed, and the whole house began to move. Slowly at first, then faster and faster, the house rose into the air.",
+          "zh": "埃姆婶婶冲向门口，但风太大了。多萝西也到不了地窖。她倒在床上，整栋房子开始移动。起初很慢，接着越来越快，房子升到了空中。"
+        },
+        {
+          "en": "Dorothy was not afraid. The house flew for hours, and she slept. When she woke up, everything was quiet. The house stood in a field of bright green grass, and small people in blue clothes were walking towards her.",
+          "zh": "多萝西并不害怕。房子飞了好几个小时，她睡着了。醒来时，四周静悄悄的。房子停在一片鲜绿的草地上，一些穿蓝衣服的小个子正朝她走来。"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 2 The Yellow Brick Road",
+      "titleZh": "第二章 黄砖路",
+      "paragraphs": [
+        {
+          "en": "The small people called themselves the Munchkins. They told Dorothy that her house had fallen on the Wicked Witch of the East and killed her. Now the Munchkins were free.",
+          "zh": "这些小个子自称芒奇金人。他们告诉多萝西，她的房子压死了东方恶女巫。现在芒奇金人自由了。"
+        },
+        {
+          "en": "An old woman in a white dress came to thank her. \"I am the Good Witch of the North,\" she said. \"Take these silver shoes. They have magic power.\"",
+          "zh": "一位穿白裙的老妇人前来道谢。“我是北方好女巫，”她说，“收下这双银鞋吧，它们有魔力。”"
+        },
+        {
+          "en": "\"I want to go home to Kansas,\" said Dorothy. \"Then you must go to the Emerald City,\" said the Good Witch. \"The Wizard of Oz lives there. Follow the yellow brick road.\"",
+          "zh": "“我想回堪萨斯的家，”多萝西说。“那你必须去翡翠城，”好女巫说，“奥兹国的魔法师住在那里。沿着黄砖路走。”"
+        },
+        {
+          "en": "Dorothy put on the silver shoes and started to walk. Soon she met a Scarecrow on a pole. He wanted a brain, so he came with her. Then they met a Tin Woodman who wanted a heart, and a Lion who wanted courage.",
+          "zh": "多萝西穿上银鞋出发了。不久她遇到一个插在杆子上的稻草人。他想要一个脑子，于是跟她一起走。接着他们遇到想要一颗心的铁皮伐木工，和想要勇气的狮子。"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 3 The Emerald City",
+      "titleZh": "第三章 翡翠城",
+      "paragraphs": [
+        {
+          "en": "The road was long. The four friends walked for many days. They crossed a deep river and a field of sleep. At last they saw the Emerald City shining in the sun. Every wall and tower was green.",
+          "zh": "路很长。四个朋友走了许多天。他们渡过一条深河，穿过一片令人昏睡的花田。终于，他们看见翡翠城在阳光下闪耀。每一堵墙、每一座塔都是绿色的。"
+        },
+        {
+          "en": "The Wizard did not see them at once. He spoke from behind a curtain in a voice like thunder. \"I will help you,\" he said, \"but first you must kill the Wicked Witch of the West.\"",
+          "zh": "魔法师没有立刻见他们。他在帘子后面用一种像雷一样的声音说话。“我会帮你们，”他说，“但首先你们必须杀死西方恶女巫。”"
+        },
+        {
+          "en": "The friends were afraid, but they went west. The Witch sent wolves, crows and bees against them, and every time the friends survived. Then she sent her flying monkeys.",
+          "zh": "朋友们很害怕，但还是往西去了。女巫派出狼、乌鸦和蜜蜂对付他们，每次朋友们都活了下来。然后她派出了飞猴。"
+        },
+        {
+          "en": "The monkeys broke the Scarecrow and the Tin Woodman and carried Dorothy to the Witch. But the Witch was afraid of water. When Dorothy threw a bucket of water over her, she melted away like brown sugar.",
+          "zh": "飞猴拆散了稻草人和铁皮伐木工，把多萝西带到女巫面前。但女巫怕水。当多萝西把一桶水泼到她身上时，她像红糖一样化掉了。"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 4 The Man Behind the Curtain",
+      "titleZh": "第四章 帘子后面的人",
+      "paragraphs": [
+        {
+          "en": "The friends went back to the Emerald City. They told the Wizard what had happened. For a long time there was no answer. Then Toto, the little dog, ran to the corner of the room and pulled back a curtain.",
+          "zh": "朋友们回到翡翠城，把发生的事告诉了魔法师。很久没有回应。然后，小狗托托跑到房间角落，拉开了一道帘子。"
+        },
+        {
+          "en": "Behind it stood a small old man with a bald head. \"I am the Wizard,\" he said. \"I am not a great magician. I came here in a balloon, and the people thought I was wonderful, so I let them believe it.\"",
+          "zh": "帘子后面站着一个秃头的小老头。“我就是魔法师，”他说，“我不是什么伟大的魔法师。我坐气球来到这里，人们以为我很了不起，我就让他们这么以为了。”"
+        },
+        {
+          "en": "The friends were angry, then sad. But the old man gave the Scarecrow a head full of pins and bran, and told him he had a brain. He gave the Tin Woodman a silk heart, and the Lion a drink of courage.",
+          "zh": "朋友们先是生气，然后难过。但老人给了稻草人一个装满针和麸皮的脑袋，告诉他他有脑子了。他给铁皮伐木工一颗丝绸的心，给狮子喝下一杯勇气。"
+        },
+        {
+          "en": "\"You had these things all the time,\" he said. \"You only needed to believe it.\" The Scarecrow was clever, the Woodman was kind, and the Lion was brave. Dorothy smiled, because it was true.",
+          "zh": "“你们一直都有这些东西，”他说，“你们只需要相信自己。”稻草人很聪明，伐木工很善良，狮子很勇敢。多萝西笑了，因为这是真的。"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 5 Home",
+      "titleZh": "第五章 回家",
+      "paragraphs": [
+        {
+          "en": "There was only one thing left. Dorothy still wanted to go home. The Wizard said he would take her in a balloon, but the ropes broke and the balloon flew away without her.",
+          "zh": "只剩一件事了。多萝西还是想回家。魔法师说要用气球带她走，但绳子断了，气球独自飞走了。"
+        },
+        {
+          "en": "Then Glinda, the Good Witch of the South, came to help. \"Your silver shoes can carry you anywhere,\" she said. \"You only have to close your eyes and say where you want to go.\"",
+          "zh": "这时南方好女巫格林达来帮忙。“你的银鞋能带你去任何地方，”她说，“你只要闭上眼睛，说出你想去的地方。”"
+        },
+        {
+          "en": "Dorothy held Toto in her arms and said goodbye to her friends. She closed her eyes and said, \"Take me home to Aunt Em.\" The wind blew past her ears, and then everything was still.",
+          "zh": "多萝西抱起托托，向朋友们告别。她闭上眼睛说：“带我回家，回到埃姆婶婶身边。”风从耳边吹过，然后一切都静止了。"
+        },
+        {
+          "en": "She opened her eyes. She was sitting on the floor of the little grey house. Aunt Em was running towards her. \"Dorothy! Where have you been? We were so worried!\"",
+          "zh": "她睁开眼。她坐在那间灰色小房子的地板上。埃姆婶婶正朝她跑来。“多萝西！你去哪儿了？我们担心死了！”"
+        },
+        {
+          "en": "Dorothy laughed. \"I have been to a wonderful country,\" she said. \"But there is no place like home.\"",
+          "zh": "多萝西笑了。“我去了一个奇妙的国家，”她说，“但没有哪里比得上家。”"
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "prairie": {"pos": "n.", "phonetic": "/ˈpreəri/", "meaning": "大草原", "explain": "a large open area of flat grassland, especially in North America"},
+    "cyclone": {"pos": "n.", "phonetic": "/ˈsaɪkləʊn/", "meaning": "龙卷风；气旋", "explain": "a violent storm with strong winds that move in a circle"},
+    "cellar": {"pos": "n.", "phonetic": "/ˈselə(r)/", "meaning": "地窖；地下室", "explain": "a room under a house, used for storing things"},
+    "strange": {"pos": "adj.", "phonetic": "/streɪndʒ/", "meaning": "奇怪的；陌生的", "explain": "unusual or surprising, and hard to explain"},
+    "noise": {"pos": "n.", "phonetic": "/nɔɪz/", "meaning": "声响；噪音", "explain": "a sound, especially a loud or unpleasant one"},
+    "across": {"pos": "prep.", "phonetic": "/əˈkrɒs/", "meaning": "穿过；横过", "explain": "from one side of something to the other"},
+    "shout": {"pos": "v.", "phonetic": "/ʃaʊt/", "meaning": "喊叫", "explain": "to say something very loudly"},
+    "reach": {"pos": "v.", "phonetic": "/riːtʃ/", "meaning": "到达；够到", "explain": "to arrive at a place, or to stretch out to touch something"},
+    "rise": {"pos": "v.", "phonetic": "/raɪz/", "meaning": "升起；上升", "explain": "to go up; past tense is rose"},
+    "field": {"pos": "n.", "phonetic": "/fiːld/", "meaning": "田野；场地", "explain": "an area of land used for growing crops or keeping animals"},
+    "bright": {"pos": "adj.", "phonetic": "/braɪt/", "meaning": "明亮的；鲜艳的", "explain": "full of light, or strong in colour"},
+    "towards": {"pos": "prep.", "phonetic": "/təˈwɔːdz/", "meaning": "朝向；向", "explain": "in the direction of someone or something"},
+    "wicked": {"pos": "adj.", "phonetic": "/ˈwɪkɪd/", "meaning": "邪恶的", "explain": "morally bad; evil"},
+    "kill": {"pos": "v.", "phonetic": "/kɪl/", "meaning": "杀死", "explain": "to make someone or something die"},
+    "free": {"pos": "adj.", "phonetic": "/friː/", "meaning": "自由的", "explain": "not controlled or held by anyone"},
+    "magic": {"pos": "adj.", "phonetic": "/ˈmædʒɪk/", "meaning": "有魔力的；魔术的", "explain": "having special powers that seem impossible"},
+    "power": {"pos": "n.", "phonetic": "/ˈpaʊə(r)/", "meaning": "力量；能力", "explain": "the ability to do something or to control people"},
+    "emerald": {"pos": "n./adj.", "phonetic": "/ˈemərəld/", "meaning": "翡翠；翠绿色的", "explain": "a bright green precious stone"},
+    "follow": {"pos": "v.", "phonetic": "/ˈfɒləʊ/", "meaning": "跟随；沿着", "explain": "to go after someone or to go along a path"},
+    "brick": {"pos": "n.", "phonetic": "/brɪk/", "meaning": "砖", "explain": "a hard block used for building walls"},
+    "scarecrow": {"pos": "n.", "phonetic": "/ˈskeəkrəʊ/", "meaning": "稻草人", "explain": "a figure made of sticks and old clothes, put in fields to frighten birds"},
+    "pole": {"pos": "n.", "phonetic": "/pəʊl/", "meaning": "杆；柱", "explain": "a long thin piece of wood or metal"},
+    "brain": {"pos": "n.", "phonetic": "/breɪn/", "meaning": "大脑；头脑", "explain": "the organ inside your head that controls thinking"},
+    "tin": {"pos": "n.", "phonetic": "/tɪn/", "meaning": "锡；罐头", "explain": "a soft silver metal, or a metal container for food"},
+    "heart": {"pos": "n.", "phonetic": "/hɑːt/", "meaning": "心；心脏", "explain": "the organ that pumps blood, also used for feelings"},
+    "courage": {"pos": "n.", "phonetic": "/ˈkʌrɪdʒ/", "meaning": "勇气", "explain": "the ability to do something dangerous or difficult without fear"},
+    "cross": {"pos": "v.", "phonetic": "/krɒs/", "meaning": "穿过；越过", "explain": "to go from one side of something to the other"},
+    "deep": {"pos": "adj.", "phonetic": "/diːp/", "meaning": "深的", "explain": "going a long way down from the top"},
+    "tower": {"pos": "n.", "phonetic": "/ˈtaʊə(r)/", "meaning": "塔；塔楼", "explain": "a tall narrow building or part of a building"},
+    "curtain": {"pos": "n.", "phonetic": "/ˈkɜːtn/", "meaning": "帘子；幕布", "explain": "a piece of cloth that covers a window or a stage"},
+    "thunder": {"pos": "n.", "phonetic": "/ˈθʌndə(r)/", "meaning": "雷；雷声", "explain": "the loud noise that follows lightning in a storm"},
+    "wolf": {"pos": "n.", "phonetic": "/wʊlf/", "meaning": "狼", "explain": "a wild animal like a large dog that hunts in groups"},
+    "crow": {"pos": "n.", "phonetic": "/krəʊ/", "meaning": "乌鸦", "explain": "a large black bird with a loud call"},
+    "survive": {"pos": "v.", "phonetic": "/səˈvaɪv/", "meaning": "幸存；活下来", "explain": "to continue to live after something dangerous"},
+    "monkey": {"pos": "n.", "phonetic": "/ˈmʌŋki/", "meaning": "猴子", "explain": "an animal with a long tail that climbs trees"},
+    "bucket": {"pos": "n.", "phonetic": "/ˈbʌkɪt/", "meaning": "水桶", "explain": "an open container with a handle, used for carrying water"},
+    "melt": {"pos": "v.", "phonetic": "/melt/", "meaning": "融化", "explain": "to become liquid because of heat"},
+    "bald": {"pos": "adj.", "phonetic": "/bɔːld/", "meaning": "秃头的", "explain": "having little or no hair on the head"},
+    "magician": {"pos": "n.", "phonetic": "/məˈdʒɪʃn/", "meaning": "魔法师；魔术师", "explain": "a person who performs magic tricks"},
+    "balloon": {"pos": "n.", "phonetic": "/bəˈluːn/", "meaning": "气球", "explain": "a large bag filled with gas that can carry people through the air"},
+    "believe": {"pos": "v.", "phonetic": "/bɪˈliːv/", "meaning": "相信", "explain": "to think that something is true"},
+    "rope": {"pos": "n.", "phonetic": "/rəʊp/", "meaning": "绳子", "explain": "very strong thick string, used for pulling or tying"},
+    "clever": {"pos": "adj.", "phonetic": "/ˈklevə(r)/", "meaning": "聪明的", "explain": "quick at learning and understanding things"},
+    "kind": {"pos": "adj.", "phonetic": "/kaɪnd/", "meaning": "善良的", "explain": "caring about other people and wanting to help them"},
+    "brave": {"pos": "adj.", "phonetic": "/breɪv/", "meaning": "勇敢的", "explain": "not afraid of danger or pain"},
+    "worried": {"pos": "adj.", "phonetic": "/ˈwʌrid/", "meaning": "担心的", "explain": "unhappy because you think something bad may happen"}
+  }
+}

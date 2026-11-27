@@ -1,0 +1,166 @@
+{
+  "id": "jane",
+  "title": "Jane Eyre",
+  "titleZh": "简·爱",
+  "stage": "Stage 5",
+  "level": "B2",
+  "wordCount": 1020,
+  "source": "Charlotte Brontë, Jane Eyre (1847, public domain)",
+  "adaptation": "自编简化改写 · 参照 Oxford Bookworms Library Stage 5 难度与篇幅",
+  "chapters": [
+    {
+      "title": "Chapter 1 Gateshead",
+      "titleZh": "第一章 盖茨海德",
+      "paragraphs": [
+        {
+          "en": "I was born in 1820 and my parents died when I was very young. My uncle Reed took me into his house, Gateshead Hall, but he died too, and my aunt did not want me.",
+          "zh": "我生于 1820 年，父母在我很小的时候就去世了。里德舅舅把我接到他家盖茨海德庄园，可他也去世了，舅妈并不想要我。"
+        },
+        {
+          "en": "My cousins John, Eliza and Georgiana were cruel to me. John was a fat boy of fourteen who hit me when he was angry. My aunt said I was a wicked child and locked me in the red room.",
+          "zh": "我的表兄妹约翰、伊丽莎和乔治娜对我很残忍。约翰是个十四岁的胖男孩，一发脾气就打我。舅妈说我是个坏孩子，把我关在红房子里。"
+        },
+        {
+          "en": "The red room was where my uncle died. I screamed and cried until I fainted. After that day, I knew that I could never love my aunt, and I told her so.",
+          "zh": "红房子是舅舅去世的地方。我尖叫哭喊，直到昏了过去。从那天起，我知道我永远不会爱舅妈，我也这样对她说了。"
+        },
+        {
+          "en": "My aunt sent me to Lowood School. The headmaster was a cold, hard man, and the food was bad. But I made a friend there whose name was Helen Burns.",
+          "zh": "舅妈把我送进了洛伍德学校。校长是个冷酷刻薄的人，伙食也很差。但我在那里交到一个朋友，她叫海伦·伯恩斯。"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 2 Lowood",
+      "titleZh": "第二章 洛伍德",
+      "paragraphs": [
+        {
+          "en": "Helen was patient and gentle. When a teacher punished her, she did not complain. \"It is better to suffer than to do wrong,\" she told me. I could not understand her, but I loved her.",
+          "zh": "海伦耐心又温柔。老师罚她时，她从不抱怨。“受罚比做错事好，”她对我说。我不懂她，但我爱她。"
+        },
+        {
+          "en": "In the spring a fever came to the school. Many girls became ill and died. Helen was taken to a room alone. One night I climbed into her bed and held her hand.",
+          "zh": "春天，学校里流行起热病。许多女孩病倒、死去。海伦被单独送到一个房间。一天夜里，我爬上她的床，握着她的手。"
+        },
+        {
+          "en": "In the morning she was dead. I stayed at Lowood for eight more years, first as a pupil and then as a teacher. I was not unhappy, but I wanted more of life.",
+          "zh": "第二天早上，她死了。我在洛伍德又待了八年，先当学生，后来当老师。我并不不快乐，但我想要更多的生活。"
+        },
+        {
+          "en": "I put an advertisement in a newspaper. A week later I received a letter from a place called Thornfield Hall. They needed a governess for a little girl.",
+          "zh": "我在报纸上登了一则广告。一周后，我收到一封来自一个叫桑菲尔德庄园的地方的信。他们需要一位小女孩的家庭教师。"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 3 Thornfield",
+      "titleZh": "第三章 桑菲尔德",
+      "paragraphs": [
+        {
+          "en": "Thornfield was a large, dark house. My pupil was a French girl called Adele, and the housekeeper, Mrs Fairfax, was kind. But there was something strange about the house.",
+          "zh": "桑菲尔德是一座又大又暗的房子。我的学生是个法国女孩，叫阿黛勒；管家费尔法克斯太太很和善。但这房子有些古怪。"
+        },
+        {
+          "en": "One night I heard a woman laughing in the corridor. It was a low, unpleasant laugh. Mrs Fairfax said it was a servant named Grace Poole, but I did not believe her.",
+          "zh": "一天夜里，我听见走廊里有个女人在笑。那笑声低沉而令人不适。费尔法克斯太太说那是一个叫格蕾丝·普尔的仆人，但我不信。"
+        },
+        {
+          "en": "The master of the house, Mr Rochester, came home in the winter. He was not handsome, but his face was strong and interesting. We talked for hours by the fire.",
+          "zh": "房主罗切斯特先生冬天回来了。他并不英俊，但他的面容坚毅而有趣。我们围着火炉谈了好几个小时。"
+        },
+        {
+          "en": "One night I woke up and smelled smoke. Mr Rochester's bed was on fire. I threw water over him and saved his life. He held my hand and said, \"You have saved me, Jane.\"",
+          "zh": "一天夜里我醒来，闻到烟味。罗切斯特先生的床着火了。我把水泼在他身上，救了他的命。他握着我手说：“你救了我，简。”"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 4 The Wedding",
+      "titleZh": "第四章 婚礼",
+      "paragraphs": [
+        {
+          "en": "Mr Rochester asked me to marry him. I could not believe it. \"Do you think I am a machine without feelings?\" I asked. \"I am poor and plain, but I have a soul.\" He said he loved me, and I believed him.",
+          "zh": "罗切斯特先生向我求婚。我无法相信。“你以为我是一台没有感情的机器吗？”我问，“我贫穷、平凡，但我有灵魂。”他说他爱我，我相信了他。"
+        },
+        {
+          "en": "On the morning of the wedding, a stranger stood up in the church. \"This marriage cannot take place,\" he said. \"Mr Rochester already has a wife.\"",
+          "zh": "婚礼那天早上，一个陌生人在教堂里站了起来。“这场婚礼不能举行，”他说，“罗切斯特先生已经有妻子了。”"
+        },
+        {
+          "en": "It was true. Mr Rochester took us up to the third floor and opened a door. A woman was there, wild and dangerous. She was the one who laughed in the corridor, and the one who set the fire.",
+          "zh": "是真的。罗切斯特先生把我们带到三楼，打开一扇门。那里有个女人，疯狂而危险。她就是走廊里笑的那个人，也是放火的人。"
+        },
+        {
+          "en": "\"I was tricked into that marriage,\" he said. \"She is mad. I cannot divorce her. But Jane, you must stay with me.\"",
+          "zh": "“那桩婚事是我被骗的，”他说，“她疯了。我不能离婚。但简，你必须留在我身边。”"
+        },
+        {
+          "en": "\"I love you,\" I said, \"but I cannot stay. I would be your mistress, and I will not be that.\" I left Thornfield before morning, with very little money and no plan.",
+          "zh": "“我爱你，”我说，“但我不能留下。那样我就成了你的情妇，我不愿如此。”天没亮我就离开了桑菲尔德，身上钱很少，也没有打算。"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 5 Return",
+      "titleZh": "第五章 归来",
+      "paragraphs": [
+        {
+          "en": "I walked for days. A clergyman named St John Rivers and his sisters took me in. They gave me work as a teacher in a village school. I was safe, but I was not happy.",
+          "zh": "我走了好几天。一位叫圣约翰·里弗斯的牧师和他的姐妹收留了我。他们让我在乡村学校当老师。我安全了，但并不快乐。"
+        },
+        {
+          "en": "St John asked me to marry him and go with him to India as a missionary. He did not love me. He wanted a good worker. \"You are made for work, not for love,\" he said.",
+          "zh": "圣约翰要我和他结婚，一起去印度传教。他并不爱我。他需要一个好帮手。“你是为工作而生的，不是为爱。”他说。"
+        },
+        {
+          "en": "One night I heard a voice call my name. It was Mr Rochester's voice, far away. \"Jane! Jane! Jane!\" I ran outside and listened, but there was nothing.",
+          "zh": "一天夜里，我听见有个声音在叫我的名字。那是罗切斯特先生的声音，很远。“简！简！简！”我跑到外面听，但什么也没有。"
+        },
+        {
+          "en": "I went back to Thornfield. The house was a black ruin. A fire had destroyed it. Mrs Fairfax told me that Mr Rochester had lost his sight and one hand while trying to save his wife from the flames.",
+          "zh": "我回到桑菲尔德。房子成了一片黑色的废墟。一场大火烧毁了它。费尔法克斯太太告诉我，罗切斯特先生为救妻子离开火海，失去了视力和一只手。"
+        },
+        {
+          "en": "I found him at a small house nearby. He could not see me, but he knew my voice. \"Jane, is that you?\" he asked. \"Yes, sir,\" I said. \"I have come back.\"",
+          "zh": "我在附近一处小屋里找到他。他看不见我，但他认得我的声音。“简，是你吗？”他问。“是我，先生，”我说，“我回来了。”"
+        },
+        {
+          "en": "We were married three days later. He could not see our first child, but in a few years he could see a little. And I was never a mistress. I was his wife.",
+          "zh": "三天后我们结了婚。他看不见我们的第一个孩子，但几年后他能看见一点了。我从来不是情妇。我是他的妻子。"
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "cruel": {"pos": "adj.", "phonetic": "/ˈkruːəl/", "meaning": "残忍的", "explain": "willing to hurt other people's feelings"},
+    "faint": {"pos": "v.", "phonetic": "/feɪnt/", "meaning": "昏倒", "explain": "to become unconscious for a short time"},
+    "headmaster": {"pos": "n.", "phonetic": "/ˌhedˈmɑːstə(r)/", "meaning": "校长", "explain": "the man in charge of a school"},
+    "patient": {"pos": "adj.", "phonetic": "/ˈpeɪʃnt/", "meaning": "有耐心的", "explain": "able to wait calmly without becoming annoyed"},
+    "gentle": {"pos": "adj.", "phonetic": "/ˈdʒentl/", "meaning": "温和的", "explain": "kind and careful not to hurt or damage anything"},
+    "punish": {"pos": "v.", "phonetic": "/ˈpʌnɪʃ/", "meaning": "惩罚", "explain": "to make someone suffer because they did something wrong"},
+    "complain": {"pos": "v.", "phonetic": "/kəmˈpleɪn/", "meaning": "抱怨", "explain": "to say that you are annoyed about something"},
+    "suffer": {"pos": "v.", "phonetic": "/ˈsʌfə(r)/", "meaning": "受苦；遭受", "explain": "to experience pain or something unpleasant"},
+    "fever": {"pos": "n.", "phonetic": "/ˈfiːvə(r)/", "meaning": "发烧；热病", "explain": "a body temperature that is higher than normal, or a disease causing it"},
+    "pupil": {"pos": "n.", "phonetic": "/ˈpjuːpl/", "meaning": "学生", "explain": "a child who is being taught in a school"},
+    "advertisement": {"pos": "n.", "phonetic": "/ədˈvɜːtɪsmənt/", "meaning": "广告", "explain": "a notice that tells people about a job or something for sale"},
+    "governess": {"pos": "n.", "phonetic": "/ˈɡʌvənəs/", "meaning": "家庭女教师", "explain": "a woman who teaches children in their own home"},
+    "housekeeper": {"pos": "n.", "phonetic": "/ˈhaʊskiːpə(r)/", "meaning": "管家", "explain": "a person employed to look after a house"},
+    "corridor": {"pos": "n.", "phonetic": "/ˈkɒrɪdɔː(r)/", "meaning": "走廊", "explain": "a long narrow passage inside a building"},
+    "servant": {"pos": "n.", "phonetic": "/ˈsɜːvənt/", "meaning": "仆人", "explain": "a person who works in another person's house"},
+    "handsome": {"pos": "adj.", "phonetic": "/ˈhænsəm/", "meaning": "英俊的", "explain": "good-looking, usually about a man"},
+    "smoke": {"pos": "n.", "phonetic": "/sməʊk/", "meaning": "烟", "explain": "grey or black gas produced when something burns"},
+    "machine": {"pos": "n.", "phonetic": "/məˈʃiːn/", "meaning": "机器", "explain": "a piece of equipment with moving parts that does work"},
+    "soul": {"pos": "n.", "phonetic": "/səʊl/", "meaning": "灵魂", "explain": "the part of a person that is not physical"},
+    "wedding": {"pos": "n.", "phonetic": "/ˈwedɪŋ/", "meaning": "婚礼", "explain": "a marriage ceremony"},
+    "stranger": {"pos": "n.", "phonetic": "/ˈstreɪndʒə(r)/", "meaning": "陌生人", "explain": "a person you do not know"},
+    "marriage": {"pos": "n.", "phonetic": "/ˈmærɪdʒ/", "meaning": "婚姻；婚礼", "explain": "the state of being husband and wife"},
+    "divorce": {"pos": "v.", "phonetic": "/dɪˈvɔːs/", "meaning": "离婚", "explain": "to officially end a marriage"},
+    "mistress": {"pos": "n.", "phonetic": "/ˈmɪstrəs/", "meaning": "情妇", "explain": "a woman who has a sexual relationship with a man, without being his wife"},
+    "clergyman": {"pos": "n.", "phonetic": "/ˈklɜːdʒimən/", "meaning": "牧师；神职人员", "explain": "a man who works for the church"},
+    "missionary": {"pos": "n.", "phonetic": "/ˈmɪʃənri/", "meaning": "传教士", "explain": "a person sent to another country to teach religion"},
+    "ruin": {"pos": "n.", "phonetic": "/ˈruːɪn/", "meaning": "废墟", "explain": "the broken remains of a building that has been destroyed"},
+    "destroy": {"pos": "v.", "phonetic": "/dɪˈstrɔɪ/", "meaning": "摧毁", "explain": "to damage something so badly that it no longer exists"},
+    "sight": {"pos": "n.", "phonetic": "/saɪt/", "meaning": "视力", "explain": "the ability to see"},
+    "flame": {"pos": "n.", "phonetic": "/fleɪm/", "meaning": "火焰", "explain": "hot bright burning gas that comes from a fire"}
+  }
+}

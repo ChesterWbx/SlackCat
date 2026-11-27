@@ -1,0 +1,137 @@
+{
+  "id": "treasure",
+  "title": "Treasure Island",
+  "titleZh": "金银岛",
+  "stage": "Stage 3",
+  "level": "B1",
+  "wordCount": 880,
+  "source": "Robert Louis Stevenson, Treasure Island (1883, public domain)",
+  "adaptation": "自编简化改写 · 参照 Oxford Bookworms Library Stage 3 难度与篇幅",
+  "chapters": [
+    {
+      "title": "Chapter 1 The Old Sailor",
+      "titleZh": "第一章 老水手",
+      "paragraphs": [
+        {
+          "en": "My father kept an inn called the Admiral Benbow, close to the sea. One winter morning an old sailor came to the door. He had a long scar across one cheek and carried a heavy sea chest.",
+          "zh": "我父亲经营着一家叫“本鲍将军”的客栈，离海很近。一个冬天的早晨，一位老水手来到门口。他一边脸颊上有一道长长的疤，带着一只沉重的航海箱。"
+        },
+        {
+          "en": "\"I'll stay here a while,\" he said. \"Call me Captain. And watch out for a man with one leg.\" He threw a few coins on the table and asked for rum.",
+          "zh": "“我要在这儿住一阵，”他说，“叫我船长。还有，小心一个只有一条腿的人。”他把几枚硬币扔在桌上，要了朗姆酒。"
+        },
+        {
+          "en": "Every day the Captain drank and sang the same song: \"Fifteen men on the dead man's chest — Yo-ho-ho, and a bottle of rum!\" He frightened the other guests, but he paid well, so my father said nothing.",
+          "zh": "船长每天都喝酒，唱同一首歌：“十五个人爬上死人的箱子——哟嗬嗬，一瓶朗姆酒！”他把别的客人都吓跑了，但他付钱爽快，所以我父亲什么也没说。"
+        },
+        {
+          "en": "Then a blind beggar came to the inn. He pressed a paper into the Captain's hand. The old sailor read it, stood up, and fell down dead on the floor.",
+          "zh": "后来一个瞎眼的乞丐来到客栈。他把一张纸塞进船长手里。老水手读完后站起身，随即倒地而死。"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 2 The Map",
+      "titleZh": "第二章 地图",
+      "paragraphs": [
+        {
+          "en": "The Captain had no money to pay for his room, so we opened his sea chest. Inside were clothes, a compass, and a packet wrapped in oilcloth.",
+          "zh": "船长没钱付房钱，于是我们打开了他的航海箱。里面有衣服、一只指南针，还有一个用油布包着的小包。"
+        },
+        {
+          "en": "In the packet was a map of an island. It showed a hill marked \"Spy-glass\", and three crosses in red ink. Beside one cross someone had written: \"Bulk of treasure here.\"",
+          "zh": "包里是一张岛屿地图。图上有一座标着“望远镜山”的山丘，还有三个红墨水画的叉。其中一个叉旁写着：“大部分宝藏在此。”"
+        },
+        {
+          "en": "I took the map to Squire Trelawney and Dr Livesey. They were excited. \"We shall buy a ship,\" said the Squire, \"and sail to the island. Jim, you will come with us as cabin boy.\"",
+          "zh": "我把地图拿给特里劳尼乡绅和李弗西医生。他们非常兴奋。“我们买一条船，”乡绅说，“驶向那座岛。吉姆，你来当船舱服务生。”"
+        },
+        {
+          "en": "In Bristol the Squire hired a ship called the Hispaniola and a crew. The captain, Smollett, did not like the men. \"I don't trust them,\" he said quietly. He was right.",
+          "zh": "在布里斯托尔，乡绅租下一条叫“西班牙号”的船，还雇了船员。船长斯莫利特不喜欢这些人。“我不信任他们，”他低声说。他是对的。"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 3 The Apple Barrel",
+      "titleZh": "第三章 苹果桶",
+      "paragraphs": [
+        {
+          "en": "The cook was a one-legged man called Long John Silver. He had a parrot on his shoulder and a smile for everybody. I liked him at first.",
+          "zh": "船上的厨子是个只有一条腿的人，叫高个约翰·西尔弗。他肩上蹲着一只鹦鹉，见到谁都笑。起初我很喜欢他。"
+        },
+        {
+          "en": "One night I climbed into the apple barrel to get an apple. I heard voices outside and stayed still. Silver was talking to the crew. He was not a cook. He had been a pirate with Captain Flint.",
+          "zh": "一天夜里，我爬进苹果桶去拿苹果，听见外面有人说话，就一动不动。西尔弗正在和船员说话。他不是厨子。他曾是弗林特船长的海盗。"
+        },
+        {
+          "en": "\"When we find the treasure,\" said Silver, \"we will deal with the captain and the gentlemen.\" The men laughed. I was so frightened that I could not move for a long time.",
+          "zh": "“等我们找到宝藏，”西尔弗说，“再收拾船长和那几位先生。”那些人笑了。我害怕得很久都动不了。"
+        },
+        {
+          "en": "I told the captain and the doctor what I had heard. \"Now we know our enemies,\" said Smollett. \"Say nothing, and be ready.\"",
+          "zh": "我把听到的告诉了船长和医生。“现在我们知道敌人是谁了，”斯莫利特说，“什么都别说，做好准备。”"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 4 The Treasure",
+      "titleZh": "第四章 宝藏",
+      "paragraphs": [
+        {
+          "en": "We reached the island. Silver took most of the men ashore, and I slipped away from them. In the woods I met a wild man named Ben Gunn. He had been marooned there for three years.",
+          "zh": "我们到了岛上。西尔弗带大部分人上岸，我趁机溜走了。在树林里我遇到一个叫本·冈恩的野人。他已经被流放在这里三年了。"
+        },
+        {
+          "en": "\"I know where Flint buried the treasure,\" Ben said. \"But I cannot carry it alone. Help me, and you can have a share.\" He had already moved the gold to a cave.",
+          "zh": "“我知道弗林特把宝藏埋在哪儿，”本说，“但我一个人搬不动。帮我，你能分到一份。”他早已把金子搬到一个山洞里。"
+        },
+        {
+          "en": "The pirates found the place on the map, but the hole was empty. They turned on Silver. In that moment the doctor and his men fired from the trees, and the fight was over.",
+          "zh": "海盗们找到了地图上的地点，但坑是空的。他们转而攻击西尔弗。就在那一刻，医生和他的人从树丛里开火，战斗结束了。"
+        },
+        {
+          "en": "We loaded the gold onto the Hispaniola. Silver escaped with a bag of coins, and nobody saw him again. As we sailed home, I thought about the island and the men who died for gold.",
+          "zh": "我们把金子装上了“西班牙号”。西尔弗带着一袋金币逃走了，再没人见过他。返航时，我想着这座岛，和那些为金子而死的人。"
+        },
+        {
+          "en": "\"Some of the treasure is still there,\" Ben Gunn told me. \"But I shall never go back.\" I have never gone back either.",
+          "zh": "“还有一部分宝藏在那儿，”本·冈恩告诉我，“但我永远不回去了。”我也再没有回去过。"
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "inn": {"pos": "n.", "phonetic": "/ɪn/", "meaning": "客栈；小旅馆", "explain": "a small hotel, usually in the country, where you can eat and sleep"},
+    "sailor": {"pos": "n.", "phonetic": "/ˈseɪlə(r)/", "meaning": "水手；船员", "explain": "a person who works on a ship"},
+    "scar": {"pos": "n.", "phonetic": "/skɑː(r)/", "meaning": "伤疤", "explain": "a mark left on the skin after a wound has healed"},
+    "cheek": {"pos": "n.", "phonetic": "/tʃiːk/", "meaning": "面颊", "explain": "the soft part on each side of your face"},
+    "chest": {"pos": "n.", "phonetic": "/tʃest/", "meaning": "箱子；胸部", "explain": "a large strong box for storing things, or the front of your body"},
+    "coin": {"pos": "n.", "phonetic": "/kɔɪn/", "meaning": "硬币", "explain": "a piece of metal money"},
+    "rum": {"pos": "n.", "phonetic": "/rʌm/", "meaning": "朗姆酒", "explain": "a strong alcoholic drink made from sugar"},
+    "frighten": {"pos": "v.", "phonetic": "/ˈfraɪtn/", "meaning": "使害怕", "explain": "to make someone feel afraid"},
+    "beggar": {"pos": "n.", "phonetic": "/ˈbeɡə(r)/", "meaning": "乞丐", "explain": "a person who lives by asking others for money"},
+    "compass": {"pos": "n.", "phonetic": "/ˈkʌmpəs/", "meaning": "指南针", "explain": "an instrument that shows the direction of north"},
+    "packet": {"pos": "n.", "phonetic": "/ˈpækɪt/", "meaning": "小包", "explain": "a small package wrapped in paper or cloth"},
+    "wrap": {"pos": "v.", "phonetic": "/ræp/", "meaning": "包裹", "explain": "to cover something with paper or cloth"},
+    "squire": {"pos": "n.", "phonetic": "/ˈskwaɪə(r)/", "meaning": "乡绅", "explain": "a man of high social position who owns land in the country"},
+    "ink": {"pos": "n.", "phonetic": "/ɪŋk/", "meaning": "墨水", "explain": "coloured liquid used for writing and printing"},
+    "treasure": {"pos": "n.", "phonetic": "/ˈtreʒə(r)/", "meaning": "宝藏；财富", "explain": "valuable things such as gold and jewels"},
+    "hire": {"pos": "v.", "phonetic": "/ˈhaɪə(r)/", "meaning": "雇用；租用", "explain": "to pay someone to work for you, or to pay to use something"},
+    "crew": {"pos": "n.", "phonetic": "/kruː/", "meaning": "全体船员", "explain": "all the people who work on a ship"},
+    "trust": {"pos": "v.", "phonetic": "/trʌst/", "meaning": "信任", "explain": "to believe that someone is honest and will not harm you"},
+    "cook": {"pos": "n.", "phonetic": "/kʊk/", "meaning": "厨子；厨师", "explain": "a person who prepares food"},
+    "parrot": {"pos": "n.", "phonetic": "/ˈpærət/", "meaning": "鹦鹉", "explain": "a brightly coloured bird that can copy human speech"},
+    "barrel": {"pos": "n.", "phonetic": "/ˈbærəl/", "meaning": "桶", "explain": "a large round container made of wood or metal"},
+    "pirate": {"pos": "n.", "phonetic": "/ˈpaɪrət/", "meaning": "海盗", "explain": "a person who attacks and steals from ships at sea"},
+    "ashore": {"pos": "adv.", "phonetic": "/əˈʃɔː(r)/", "meaning": "在岸上；上岸", "explain": "on or towards the land from the sea"},
+    "slip": {"pos": "v.", "phonetic": "/slɪp/", "meaning": "悄悄溜走；滑倒", "explain": "to move quietly without being noticed, or to slide by accident"},
+    "maroon": {"pos": "v.", "phonetic": "/məˈruːn/", "meaning": "将…流放到荒岛", "explain": "to leave someone alone on a desert island as a punishment"},
+    "bury": {"pos": "v.", "phonetic": "/ˈberi/", "meaning": "埋葬；埋藏", "explain": "to put something in the ground and cover it"},
+    "share": {"pos": "n.", "phonetic": "/ʃeə(r)/", "meaning": "一份；份额", "explain": "a part of something that is divided between people"},
+    "cave": {"pos": "n.", "phonetic": "/keɪv/", "meaning": "洞穴", "explain": "a large hole in the side of a hill or under the ground"},
+    "fire": {"pos": "v.", "phonetic": "/ˈfaɪə(r)/", "meaning": "开枪；开火", "explain": "to shoot a gun"},
+    "escape": {"pos": "v.", "phonetic": "/ɪˈskeɪp/", "meaning": "逃脱", "explain": "to get away from a place where you are being held"},
+    "load": {"pos": "v.", "phonetic": "/ləʊd/", "meaning": "装载", "explain": "to put goods onto a ship or into a vehicle"}
+  }
+}

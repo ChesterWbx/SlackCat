@@ -1,0 +1,152 @@
+{
+  "id": "alice",
+  "title": "Alice's Adventures in Wonderland",
+  "titleZh": "爱丽丝梦游仙境",
+  "stage": "Stage 2",
+  "level": "A2–B1",
+  "wordCount": 760,
+  "source": "Lewis Carroll, Alice's Adventures in Wonderland (1865, public domain)",
+  "adaptation": "自编简化改写 · 参照 Oxford Bookworms Library Stage 2 难度与篇幅",
+  "chapters": [
+    {
+      "title": "Chapter 1 Down the Rabbit Hole",
+      "titleZh": "第一章 掉进兔子洞",
+      "paragraphs": [
+        {
+          "en": "Alice was sitting under a tree with her sister. It was a hot afternoon, and she was beginning to feel sleepy. Nothing interesting ever happened to her.",
+          "zh": "爱丽丝和姐姐坐在一棵树下。那是个炎热的下午，她开始感到困倦。从来没有什么有趣的事发生在她身上。"
+        },
+        {
+          "en": "Suddenly a white rabbit ran past her. It was wearing a coat and holding a watch. \"Oh dear! Oh dear! I shall be late!\" it said, and it disappeared into a hole under a hedge.",
+          "zh": "忽然，一只白兔从她身边跑过。它穿着外套，手里拿着一只怀表。“哎呀！哎呀！我要迟到了！”它说着，钻进树篱下的一个洞里不见了。"
+        },
+        {
+          "en": "Alice stood up and followed it. She did not stop to think. The hole went down and down, and she fell for a very long time. She had time to look at the walls as she passed them. There were cupboards and bookshelves and maps.",
+          "zh": "爱丽丝站起来跟了过去。她没有停下来思考。洞一直往下延伸，她掉了很久。下落时她还有时间打量两侧的墙壁。那里有碗柜、书架和地图。"
+        },
+        {
+          "en": "At last she landed on a pile of dry leaves. She was not hurt. She stood up and looked around. She was in a long hall full of doors, and every door was locked. On a small glass table there was a tiny golden key.",
+          "zh": "终于，她落在一堆干叶子上。她没有受伤。她站起来环顾四周。她在一间满是门的长厅里，每扇门都锁着。一张小玻璃桌上放着一把小小的金钥匙。"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 2 A Very Strange Drink",
+      "titleZh": "第二章 奇怪的饮料",
+      "paragraphs": [
+        {
+          "en": "The key opened a small door behind a curtain. Alice knelt down and looked through it. She saw the loveliest garden she had ever seen, with bright flowers and a fountain.",
+          "zh": "钥匙打开了帘子后面的一扇小门。爱丽丝跪下身，从门里望出去。她看见了她见过的最美的花园，有鲜艳的花朵和一眼喷泉。"
+        },
+        {
+          "en": "But she was far too big to go through. She could only put one eye through the doorway. She sat down and began to cry.",
+          "zh": "但她太大了，过不去。她只能把一只眼睛凑到门口。她坐下来，开始哭。"
+        },
+        {
+          "en": "Then she saw a little bottle on the table. It had a paper label with the words DRINK ME in large letters. Alice tasted it. It was sweet and sour at the same time, and she drank it all.",
+          "zh": "这时她看见桌上有一个小瓶子。纸上标签用大字写着“喝我”。爱丽丝尝了尝。它又甜又酸，她一口气喝完了。"
+        },
+        {
+          "en": "She began to shrink. Soon she was only twenty-five centimetres tall. Now she could go through the door, but the key was still on the table, far above her head. She tried to climb the table leg and fell down.",
+          "zh": "她开始缩小。很快她只有二十五厘米高。现在她能穿过那扇门了，但钥匙还在桌上，远在她头顶之上。她试着爬上桌腿，却摔了下来。"
+        },
+        {
+          "en": "She sat on the floor and cried again. Her tears made a pool almost a metre deep. \"I shall drown in my own tears!\" she thought.",
+          "zh": "她坐在地上又哭了起来。她的眼泪汇成了一个将近一米深的水池。“我要淹死在自己的眼泪里了！”她想。"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 3 The Tea Party",
+      "titleZh": "第三章 茶会",
+      "paragraphs": [
+        {
+          "en": "Alice swam out of the pool and met a mouse, a duck and several other animals. They were all wet and cold. The mouse told them a long, dry story to make them warm, but it did not work.",
+          "zh": "爱丽丝游出水池，遇到一只老鼠、一只鸭子和另外几只动物。它们都又湿又冷。老鼠给它们讲了一个又长又枯燥的故事想让它们暖和起来，但没有用。"
+        },
+        {
+          "en": "Later she came to a house and found a table under a tree. Three creatures were sitting at it: a Hatter, a March Hare and a Dormouse. There was always tea-time here, so the table was very dirty with cups.",
+          "zh": "后来她来到一座房子前，看见树下有一张桌子。三个家伙正坐在那里：帽匠、三月兔和睡鼠。这里永远是喝茶的时间，所以桌上堆满了脏茶杯。"
+        },
+        {
+          "en": "\"No room! No room!\" they shouted when they saw her. \"There is plenty of room,\" said Alice, and she sat down.",
+          "zh": "“没位置！没位置！”他们看到她时喊道。“位置多得很，”爱丽丝说着就坐了下来。"
+        },
+        {
+          "en": "The Hatter asked her a riddle: \"Why is a raven like a writing desk?\" Alice thought and thought. \"I don't know,\" she said. \"Neither do I,\" said the Hatter, and he laughed.",
+          "zh": "帽匠问她一个谜语：“为什么乌鸦像写字台？”爱丽丝想了又想。“我不知道，”她说。“我也不知道，”帽匠说完就笑了。"
+        },
+        {
+          "en": "The party was rude and confusing. Nobody listened and everybody talked at once. Alice became tired and angry, and she walked away. \"That was the stupidest tea party I ever was at!\" she said.",
+          "zh": "这场茶会粗鲁又混乱。没人听别人说话，大家都在同时讲话。爱丽丝又累又气，起身走开了。“这是我参加过最愚蠢的茶会！”她说。"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 4 The Queen's Trial",
+      "titleZh": "第四章 王后的审判",
+      "paragraphs": [
+        {
+          "en": "In the garden Alice met three gardeners who were painting white roses red. \"The Queen ordered red roses,\" one of them whispered. \"If she sees white, she will cut off our heads.\"",
+          "zh": "在花园里，爱丽丝遇到三个正在把白玫瑰涂红的园丁。“王后要的是红玫瑰，”其中一个低声说，“如果她看见白色，就会砍掉我们的脑袋。”"
+        },
+        {
+          "en": "Then the Queen arrived. She was tall and angry, and she shouted \"Off with her head!\" at almost everyone. Alice was not afraid of her. \"Nonsense,\" she said, and the Queen was too surprised to speak.",
+          "zh": "接着王后来了。她又高又怒气冲冲，几乎对每个人都喊“砍掉她的脑袋！”。爱丽丝并不怕她。“胡说，”她说，王后惊讶得说不出话来。"
+        },
+        {
+          "en": "At the trial of the Knave of Hearts, the Queen wanted a verdict before the evidence. \"Sentence first, verdict afterwards,\" she said. Alice stood up. \"That is nonsense,\" she said loudly. \"You are nothing but a pack of cards!\"",
+          "zh": "在审判红心杰克时，王后想在证据之前就下判决。“先判刑，后裁决，”她说。爱丽丝站起来大声说：“这是胡说。你们不过是一副纸牌！”"
+        },
+        {
+          "en": "The whole pack rose in the air and flew at her. Alice screamed and tried to push them away. Then she heard her sister's voice. \"Wake up, Alice dear! You have been asleep for a long time.\"",
+          "zh": "整副纸牌飞了起来，朝她扑去。爱丽丝尖叫着想要推开它们。然后她听到姐姐的声音：“醒醒，亲爱的爱丽丝！你睡了很久了。”"
+        },
+        {
+          "en": "Alice opened her eyes. She was lying under the tree with her head in her sister's lap. The leaves were moving in the wind. \"I have had such a strange dream,\" she said.",
+          "zh": "爱丽丝睁开眼。她躺在树下，头枕在姐姐腿上。树叶在风中摇动。“我做了一个好奇怪的梦，”她说。"
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "sleepy": {"pos": "adj.", "phonetic": "/ˈsliːpi/", "meaning": "困倦的", "explain": "tired and ready to sleep"},
+    "hedge": {"pos": "n.", "phonetic": "/hedʒ/", "meaning": "树篱", "explain": "a line of small trees or bushes growing close together"},
+    "cupboard": {"pos": "n.", "phonetic": "/ˈkʌbəd/", "meaning": "碗柜；橱柜", "explain": "a piece of furniture with doors and shelves for storing things"},
+    "bookshelf": {"pos": "n.", "phonetic": "/ˈbʊkʃelf/", "meaning": "书架", "explain": "a shelf on which books are kept"},
+    "land": {"pos": "v.", "phonetic": "/lænd/", "meaning": "着陆；落地", "explain": "to come down to the ground after falling or flying"},
+    "pile": {"pos": "n.", "phonetic": "/paɪl/", "meaning": "一堆", "explain": "a number of things placed on top of one another"},
+    "hall": {"pos": "n.", "phonetic": "/hɔːl/", "meaning": "大厅；门厅", "explain": "a large room or space just inside the front door of a building"},
+    "locked": {"pos": "adj.", "phonetic": "/lɒkt/", "meaning": "锁着的", "explain": "fastened with a key so that it cannot be opened"},
+    "golden": {"pos": "adj.", "phonetic": "/ˈɡəʊldən/", "meaning": "金色的；金制的", "explain": "made of gold, or having the colour of gold"},
+    "kneel": {"pos": "v.", "phonetic": "/niːl/", "meaning": "跪下", "explain": "to go down onto your knees"},
+    "fountain": {"pos": "n.", "phonetic": "/ˈfaʊntn/", "meaning": "喷泉", "explain": "a structure that sends water up into the air"},
+    "doorway": {"pos": "n.", "phonetic": "/ˈdɔːweɪ/", "meaning": "门口", "explain": "the space where a door opens into a room"},
+    "label": {"pos": "n.", "phonetic": "/ˈleɪbl/", "meaning": "标签", "explain": "a small piece of paper on something that gives information about it"},
+    "sour": {"pos": "adj.", "phonetic": "/ˈsaʊə(r)/", "meaning": "酸的", "explain": "having a sharp taste, like a lemon"},
+    "shrink": {"pos": "v.", "phonetic": "/ʃrɪŋk/", "meaning": "缩小", "explain": "to become smaller; past tense is shrank"},
+    "centimetre": {"pos": "n.", "phonetic": "/ˈsentɪmiːtə(r)/", "meaning": "厘米", "explain": "a unit of length; 100 centimetres make one metre"},
+    "tear": {"pos": "n.", "phonetic": "/tɪə(r)/", "meaning": "眼泪", "explain": "a drop of salty water that comes from your eye when you cry"},
+    "pool": {"pos": "n.", "phonetic": "/puːl/", "meaning": "水坑；水池", "explain": "a small area of water on the ground"},
+    "drown": {"pos": "v.", "phonetic": "/draʊn/", "meaning": "淹死；溺水", "explain": "to die under water because you cannot breathe"},
+    "swim": {"pos": "v.", "phonetic": "/swɪm/", "meaning": "游泳", "explain": "to move through water using your arms and legs"},
+    "dry": {"pos": "adj.", "phonetic": "/draɪ/", "meaning": "干燥的；枯燥的", "explain": "not wet; also used about boring speech or writing"},
+    "creature": {"pos": "n.", "phonetic": "/ˈkriːtʃə(r)/", "meaning": "生物；动物", "explain": "any living animal"},
+    "dirty": {"pos": "adj.", "phonetic": "/ˈdɜːti/", "meaning": "脏的", "explain": "not clean"},
+    "plenty": {"pos": "n./det.", "phonetic": "/ˈplenti/", "meaning": "大量；充足", "explain": "a large amount that is enough"},
+    "riddle": {"pos": "n.", "phonetic": "/ˈrɪdl/", "meaning": "谜语", "explain": "a question that is difficult to answer, often with a funny or clever answer"},
+    "raven": {"pos": "n.", "phonetic": "/ˈreɪvn/", "meaning": "渡鸦", "explain": "a large black bird that makes a deep sound"},
+    "rude": {"pos": "adj.", "phonetic": "/ruːd/", "meaning": "无礼的；粗鲁的", "explain": "not polite"},
+    "confusing": {"pos": "adj.", "phonetic": "/kənˈfjuːzɪŋ/", "meaning": "令人困惑的", "explain": "difficult to understand"},
+    "stupid": {"pos": "adj.", "phonetic": "/ˈstjuːpɪd/", "meaning": "愚蠢的", "explain": "silly; not clever"},
+    "gardener": {"pos": "n.", "phonetic": "/ˈɡɑːdnə(r)/", "meaning": "园丁", "explain": "a person whose job is to work in a garden"},
+    "whisper": {"pos": "v.", "phonetic": "/ˈwɪspə(r)/", "meaning": "低语；耳语", "explain": "to speak very quietly"},
+    "nonsense": {"pos": "n.", "phonetic": "/ˈnɒnsns/", "meaning": "胡说；废话", "explain": "ideas or words that are not true or sensible"},
+    "verdict": {"pos": "n.", "phonetic": "/ˈvɜːdɪkt/", "meaning": "裁决", "explain": "an official decision made in a court"},
+    "sentence": {"pos": "n.", "phonetic": "/ˈsentəns/", "meaning": "判决；句子", "explain": "a punishment given by a judge, or a group of words"},
+    "evidence": {"pos": "n.", "phonetic": "/ˈevɪdəns/", "meaning": "证据", "explain": "facts that show whether something is true"},
+    "pack": {"pos": "n.", "phonetic": "/pæk/", "meaning": "一包；一副（牌）", "explain": "a set of cards, or a group of animals"},
+    "scream": {"pos": "v.", "phonetic": "/skriːm/", "meaning": "尖叫", "explain": "to make a loud high cry because you are afraid or in pain"},
+    "lap": {"pos": "n.", "phonetic": "/læp/", "meaning": "大腿部", "explain": "the flat part of your legs when you are sitting down"}
+  }
+}

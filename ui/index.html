@@ -1,0 +1,3574 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SlackCat 阅读器</title>
+<script>
+  (function () {
+    try {
+      var theme = localStorage.getItem("slackcat.theme");
+      if (theme && theme !== "white") document.documentElement.setAttribute("data-theme", theme);
+
+      var font = localStorage.getItem("slackcat.font");
+      if (font && font !== "yahei") document.documentElement.setAttribute("data-font", font);
+    } catch (error) {
+      // 忽略
+    }
+  })();
+</script>
+<style>
+  :root {
+    --paper: #fbfbf9;
+    --ink: #2a2a28;
+    --ink-muted: #6b6b66;
+    --rule: #e6e5df;
+    --selection: #efeee8;
+    --code-bg: #f2f1ec;
+    --font-body: "Microsoft YaHei", "微软雅黑", "PingFang SC", sans-serif;
+    --font-print: "Iowan Old Style", "Palatino Linotype", Georgia, Cambria,
+      "Times New Roman", "Source Han Serif SC", "Noto Serif CJK SC",
+      "Songti SC", SimSun, serif;
+  }
+
+  html[data-theme="pure"] {
+    --paper: #ffffff;
+    --rule: #e8e8e8;
+    --selection: #f0f0f0;
+    --code-bg: #f5f5f5;
+  }
+
+  html[data-theme="beige"] {
+    --paper: #f7f4ec;
+    --rule: #e0dacd;
+    --selection: #e8dfc9;
+    --code-bg: #efeade;
+  }
+
+  html[data-theme="gray"] {
+    --paper: #f4f4f2;
+    --rule: #e2e2df;
+    --selection: #eaeae6;
+    --code-bg: #eeeeea;
+  }
+
+  html[data-theme="green"] {
+    --paper: #f1f5f1;
+    --rule: #e0e5dd;
+    --selection: #e6ece3;
+    --code-bg: #ebf0e8;
+  }
+
+  html[data-font="heiti"] {
+    --font-body: "SimHei", "黑体", "Microsoft YaHei", sans-serif;
+  }
+
+  html[data-font="dengxian"] {
+    --font-body: "DengXian", "等线", "Microsoft YaHei", sans-serif;
+  }
+
+  html[data-font="sourcehan"] {
+    --font-body: "Source Han Sans SC", "Noto Sans CJK SC", "Noto Sans SC",
+      "Microsoft YaHei", sans-serif;
+  }
+
+  html[data-font="songti"] {
+    --font-body: "Iowan Old Style", "Palatino Linotype", Georgia, Cambria,
+      "Times New Roman", "Source Han Serif SC", "Noto Serif CJK SC",
+      "Songti SC", SimSun, serif;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    overflow: hidden;
+    background-color: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 19px;
+    line-height: 1.9;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: var(--selection);
+  }
+
+  .reader {
+    max-width: 34em;
+    margin: 0 auto;
+    padding: 40px 32px 96px;
+  }
+
+  .sidebar {
+    display: flex;
+    flex-direction: column;
+    flex: none;
+    width: 116px;
+    padding: 14px 0 10px;
+    border-right: 1px solid var(--rule);
+    user-select: none;
+  }
+
+  .brand {
+    flex: none;
+    padding: 0 18px;
+    font-size: 0.78em;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+  }
+
+  .nav {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin-top: 28px;
+  }
+
+  .nav-item {
+    position: relative;
+    height: 36px;
+    padding: 0 18px;
+    border: none;
+    background: none;
+    color: var(--ink-muted);
+    font-family: inherit;
+    font-size: 0.8em;
+    letter-spacing: 0.06em;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .nav-item:hover {
+    color: var(--ink);
+  }
+
+  .nav-item.is-active {
+    color: var(--ink);
+  }
+
+  .nav-item.is-active::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 2px;
+    height: 14px;
+    transform: translateY(-50%);
+    background-color: var(--ink);
+  }
+
+  .shell {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+  }
+
+  .topbar {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    height: 44px;
+    padding: 0 24px;
+    border-bottom: 1px solid var(--rule);
+    user-select: none;
+  }
+
+  .window-actions {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    display: flex;
+    gap: 2px;
+    transform: translateY(-50%);
+  }
+
+  .bar-btn {
+    width: 28px;
+    height: 26px;
+    padding: 0;
+    border: none;
+    border-radius: 2px;
+    background: none;
+    color: var(--ink-muted);
+    font-family: inherit;
+    font-size: 0.82em;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .bar-btn:hover {
+    background-color: var(--selection);
+    color: var(--ink);
+  }
+
+  .pages {
+    flex: 1;
+    min-height: 0;
+  }
+
+  .page {
+    height: 100%;
+    overflow-y: auto;
+  }
+
+  .page[hidden] {
+    display: none;
+  }
+
+  .page-inner {
+    max-width: 40em;
+    margin: 0 auto;
+    padding: 38px 32px 96px;
+  }
+
+  .page-inner--wide {
+    max-width: 56em;
+  }
+
+  .page-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .page-title {
+    margin: 0;
+    font-size: 1.3em;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: 0.01em;
+  }
+
+  .page-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    margin: 5px 0 0;
+    color: var(--ink-muted);
+    font-size: 0.68em;
+    line-height: 1.6;
+    text-indent: 0;
+  }
+
+  .page-meta:empty {
+    display: none;
+  }
+
+  .page-actions {
+    display: flex;
+    flex: none;
+    gap: 4px;
+    margin-top: -4px;
+  }
+
+  .icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    border: 1px solid transparent;
+    border-radius: 2px;
+    background: none;
+    color: var(--ink-muted);
+    cursor: pointer;
+  }
+
+  .icon-btn:hover:not(:disabled) {
+    border-color: var(--rule);
+    color: var(--ink);
+  }
+
+  .icon-btn:disabled {
+    opacity: 0.45;
+    cursor: default;
+  }
+
+  .icon-btn[hidden] {
+    display: none;
+  }
+
+  .icon-btn svg {
+    display: block;
+    width: 16px;
+    height: 16px;
+  }
+
+  .menu-status {
+    margin: 10px 0 0;
+    color: var(--ink-muted);
+    font-size: 0.72em;
+    text-indent: 0;
+  }
+
+  .menu-status:empty {
+    display: none;
+  }
+
+  .menu-status.is-error {
+    color: #a4463c;
+  }
+
+  .menu-images {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 20px;
+  }
+
+  .menu-images img {
+    width: 100%;
+    height: auto;
+    background-color: #fff;
+  }
+
+
+  .story-chat {
+    flex: 1;
+    min-height: 0;
+    margin-top: 12px;
+    padding-right: 4px;
+    overflow-y: auto;
+  }
+
+  .story-hint {
+    margin: 0;
+    color: var(--ink-muted);
+    font-size: 0.8em;
+    text-indent: 0;
+  }
+
+  .story-msg {
+    margin-bottom: 10px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-size: 0.84em;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+
+  .story-user {
+    margin-left: 12%;
+    background-color: var(--selection);
+  }
+
+  .story-assistant {
+    margin-right: 4%;
+    background-color: #f2eee2;
+  }
+
+  .story-assistant.is-pending {
+    color: var(--ink-muted);
+  }
+
+  .story-random {
+    margin-top: 40px;
+    padding-top: 16px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .story-random-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .story-random-label {
+    color: var(--ink-muted);
+    font-size: 0.86em;
+    letter-spacing: 0.04em;
+  }
+
+  .story-link-row {
+    margin: 22px 0 0;
+    margin-top: auto;
+    padding-top: 26px;
+    text-indent: 0;
+  }
+
+  .story-link {
+    padding: 0;
+    border: none;
+    border-bottom: 1px dotted #b3a994;
+    background: none;
+    color: var(--ink-muted);
+    font-family: inherit;
+    font-size: 0.78em;
+    line-height: 1.8;
+    cursor: pointer;
+  }
+
+  .story-link:hover {
+    color: var(--ink);
+    border-bottom-color: var(--ink-muted);
+  }
+
+  .story-input {
+    margin-top: 14px;
+  }
+
+  .story-input textarea {
+    width: 100%;
+    resize: vertical;
+  }
+
+  .situation-form {
+    margin-top: 22px;
+  }
+
+  #page-words {
+    overflow: hidden;
+  }
+
+  #page-words[hidden] {
+    display: none;
+  }
+
+  .words-shell {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+
+  .words-tabs {
+    display: flex;
+    flex: none;
+    gap: 2px;
+    padding: 0 30px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .words-tab {
+    position: relative;
+    height: 46px;
+    padding: 0 12px;
+    border: none;
+    background: none;
+    color: var(--ink-muted);
+    font-family: inherit;
+    font-size: 0.76em;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+  }
+
+  .words-tab:hover {
+    color: var(--ink);
+  }
+
+  .words-tab.is-active {
+    color: var(--ink);
+  }
+
+  .words-tab.is-active::after {
+    content: "";
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: -1px;
+    height: 1px;
+    background-color: var(--ink);
+  }
+
+  .words-body {
+    flex: 1;
+    min-height: 0;
+    padding: 28px 32px 80px;
+    overflow-y: auto;
+  }
+
+  .words-pane {
+    max-width: 46em;
+    margin: 0 auto;
+  }
+
+  .words-pane[hidden] {
+    display: none;
+  }
+
+  .pane-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  /* flex 会盖掉 hidden 属性，测验时需要单独兜一层。 */
+  .pane-head[hidden] {
+    display: none;
+  }
+
+  .pane-title {
+    margin: 0;
+    font-size: 1.18em;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  .pane-actions {
+    display: flex;
+    flex: none;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: -2px;
+  }
+
+  .library-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+    color: var(--ink-muted);
+    font-size: 0.72em;
+  }
+
+  #dailyBookSelect {
+    max-width: 16em;
+    padding: 4px 8px;
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    background-color: #fff;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 1em;
+  }
+
+  .library-hint {
+    font-size: 0.92em;
+  }
+
+  .book-create {
+    display: flex;
+    gap: 8px;
+    margin-top: 14px;
+  }
+
+  .book-create[hidden] {
+    display: none;
+  }
+
+  #bookTitleInput {
+    flex: 1;
+    min-width: 0;
+    padding: 6px 0;
+    border: none;
+    border-bottom: 1px solid var(--rule);
+    border-radius: 0;
+    background: none;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 0.8em;
+  }
+
+  #bookTitleInput:focus {
+    outline: none;
+    border-bottom-color: var(--ink-muted);
+  }
+
+  .word-import {
+    margin-top: 16px;
+    padding: 14px 16px;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    background-color: #fff;
+  }
+
+  .word-import[hidden] {
+    display: none;
+  }
+
+  .word-import-info {
+    margin: 0 0 6px;
+    font-size: 0.8em;
+    line-height: 1.8;
+    text-indent: 0;
+    white-space: pre-line;
+  }
+
+  .word-replace {
+    display: block;
+    margin: 8px 0 2px;
+    color: var(--ink-muted);
+    font-size: 0.72em;
+  }
+
+  .template-panel {
+    margin-top: 16px;
+  }
+
+  .template-panel[hidden] {
+    display: none;
+  }
+
+  .template-text {
+    max-height: 340px;
+    margin: 0 0 10px;
+    padding: 14px 16px;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    background-color: #fff;
+    color: var(--ink);
+    font-family: "Cascadia Mono", Consolas, monospace;
+    font-size: 0.72em;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    overflow: auto;
+  }
+
+  .book-list {
+    margin-top: 6px;
+  }
+
+  .book-row {
+    padding: 16px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .book-head {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+
+  .book-title {
+    font-size: 0.9em;
+    font-weight: 600;
+  }
+
+  .book-progress {
+    color: var(--ink-muted);
+    font-size: 0.7em;
+  }
+
+  .chapter-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 7px 0 0 16px;
+  }
+
+  .chapter-btn {
+    flex: 1;
+    min-width: 0;
+    padding: 4px 0;
+    border: none;
+    background: none;
+    color: var(--ink-muted);
+    font-family: inherit;
+    font-size: 0.76em;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .chapter-btn:hover {
+    color: var(--ink);
+  }
+
+  .chapter-meta {
+    flex: none;
+    color: var(--ink-muted);
+    font-size: 0.68em;
+  }
+
+  .chapter-words {
+    margin-top: 20px;
+    padding-top: 14px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .chapter-words[hidden] {
+    display: none;
+  }
+
+  .chapter-words-title {
+    margin: 0 0 6px;
+    color: var(--ink);
+    font-size: 0.82em;
+    font-weight: 600;
+  }
+
+  .words-pane--wide {
+    max-width: 40em;
+  }
+
+  /* ---------- 阅读 ---------- */
+
+  #pane-reading {
+    max-width: none;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 0;
+  }
+
+  #pane-reading[hidden] {
+    display: none;
+  }
+
+  .words-body.is-reading {
+    padding-bottom: 20px;
+    overflow: hidden;
+  }
+
+  .reading-article {
+    max-width: 38em;
+    margin: 0 auto;
+    font-family: var(--font-print);
+    font-size: 1.02em;
+    line-height: 1.85;
+    text-align: justify;
+    hyphens: auto;
+  }
+
+  .reading-article p {
+    margin: 0 0 1.05em;
+    text-indent: 0;
+  }
+
+  /* 可点击的单词 */
+  .reading-word {
+    cursor: pointer;
+    border-radius: 2px;
+    transition: background-color 0.12s ease;
+  }
+
+  .reading-word:hover {
+    background-color: var(--selection);
+  }
+
+  /* 双栏：左文章右题目，宽度平滑过渡 */
+  .reading-split {
+    display: flex;
+    flex: 1;
+    min-height: 0;
+    gap: 0;
+  }
+
+  .reading-col {
+    min-width: 0;
+    min-height: 0;
+    overflow-y: auto;
+  }
+
+  .reading-col--passage {
+    flex: 1 1 auto;
+    padding-right: 0;
+    transition: padding-right 360ms cubic-bezier(0.22, 0.61, 0.36, 1);
+  }
+
+  .reading-split.is-open .reading-col--passage {
+    padding-right: 26px;
+  }
+
+  .reading-col--questions {
+    flex: 0 0 0;
+    opacity: 0;
+    overflow: hidden;
+    padding-left: 0;
+    border-left: 1px solid transparent;
+    transition: flex-basis 360ms cubic-bezier(0.22, 0.61, 0.36, 1),
+      opacity 240ms ease, padding-left 360ms cubic-bezier(0.22, 0.61, 0.36, 1),
+      border-color 360ms ease;
+  }
+
+  .reading-split.is-open .reading-col--questions {
+    flex-basis: 46%;
+    opacity: 1;
+    padding-left: 26px;
+    border-left-color: var(--rule);
+  }
+
+  .reading-split.is-open .reading-article {
+    max-width: none;
+    margin: 0;
+    font-size: 0.95em;
+    line-height: 1.78;
+  }
+
+  /* 题目面板 */
+  .reading-q-head {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+    padding: 6px 0 8px;
+    border-bottom: 1px solid var(--rule);
+    background-color: var(--paper);
+  }
+
+  .reading-q-score {
+    color: var(--ink-muted);
+    font-size: 0.74em;
+  }
+
+  .reading-q-score.is-pass {
+    color: #2f7d4f;
+  }
+
+  .reading-q-score.is-fail {
+    color: #b8433c;
+  }
+
+  .reading-q-list {
+    font-family: var(--font-body);
+    font-size: 0.78em;
+    line-height: 1.7;
+  }
+
+  .reading-q-section + .reading-q-section {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px dashed var(--rule);
+  }
+
+  .reading-q-range {
+    margin: 0 0 3px;
+    font-family: var(--font-print);
+    font-size: 1.1em;
+    font-weight: 700;
+  }
+
+  .reading-q-instruction {
+    margin: 0 0 2px;
+    text-indent: 0;
+  }
+
+  .reading-q-hint {
+    margin: 0 0 6px;
+    color: var(--ink-muted);
+    text-indent: 0;
+  }
+
+  .reading-q-ref {
+    margin: 0 0 2px;
+    color: var(--ink-muted);
+    font-size: 0.95em;
+    text-indent: 0;
+  }
+
+  .reading-q-notes {
+    margin: 8px 0 10px;
+  }
+
+  .reading-q-notes p {
+    margin: 0;
+    text-indent: 0;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+
+  .reading-q-item {
+    margin: 0 0 10px;
+    padding: 4px 6px 4px 4px;
+    border-radius: 5px;
+  }
+
+  .reading-q-item.is-right {
+    background-color: rgba(47, 125, 79, 0.13);
+  }
+
+  .reading-q-item.is-wrong {
+    background-color: rgba(184, 67, 60, 0.11);
+  }
+
+  .reading-q-stem {
+    display: flex;
+    gap: 7px;
+    margin: 0;
+    text-indent: 0;
+  }
+
+  .reading-q-no {
+    flex: 0 0 auto;
+    min-width: 1.5em;
+    color: var(--ink-muted);
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+  }
+
+  .reading-q-item.is-right .reading-q-no {
+    color: #2f7d4f;
+    font-weight: 700;
+  }
+
+  .reading-q-item.is-wrong .reading-q-no {
+    color: #b8433c;
+    font-weight: 700;
+  }
+
+  .reading-q-option {
+    display: flex;
+    gap: 7px;
+    width: 100%;
+    margin: 3px 0 0 2em;
+    padding: 3px 7px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    background-color: transparent;
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 0.98em;
+    line-height: 1.55;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.12s ease, border-color 0.12s ease;
+  }
+
+  .reading-q-option:hover {
+    background-color: var(--selection);
+  }
+
+  .reading-q-option.is-selected {
+    border-color: var(--ink-muted);
+    background-color: rgba(0, 0, 0, 0.05);
+  }
+
+  .reading-q-option.is-answer {
+    border-color: #2f7d4f;
+    border-style: dashed;
+  }
+
+  .reading-q-option-letter {
+    flex: 0 0 auto;
+    color: var(--ink-muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .reading-q-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin: 4px 0 0 2em;
+  }
+
+  .reading-q-chip {
+    padding: 2px 9px;
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    background-color: transparent;
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 0.94em;
+    cursor: pointer;
+    transition: background-color 0.12s ease, border-color 0.12s ease;
+  }
+
+  .reading-q-chip:hover {
+    background-color: var(--selection);
+  }
+
+  .reading-q-chip.is-selected {
+    border-color: var(--ink);
+    background-color: var(--ink);
+    color: var(--paper);
+  }
+
+  .reading-q-chip.is-answer {
+    border-color: #2f7d4f;
+    border-style: dashed;
+    color: #2f7d4f;
+  }
+
+  .reading-q-input {
+    width: 10em;
+    padding: 2px 7px;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    background-color: transparent;
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 0.98em;
+  }
+
+  .reading-q-input:focus {
+    outline: none;
+    border-color: var(--ink-muted);
+  }
+
+  .reading-q-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin: 8px 0 0;
+    padding-top: 8px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .reading-q-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 2px 4px;
+    border-radius: 4px;
+  }
+
+  .reading-q-row.is-right {
+    background-color: rgba(47, 125, 79, 0.13);
+  }
+
+  .reading-q-row.is-wrong {
+    background-color: rgba(184, 67, 60, 0.11);
+  }
+
+  .reading-q-endings {
+    margin-top: 8px;
+    padding: 8px 10px;
+    border-left: 2px solid var(--rule);
+    color: var(--ink-muted);
+    font-size: 0.95em;
+  }
+
+  .reading-q-endings p {
+    margin: 0;
+    text-indent: 0;
+  }
+
+  .reading-q-feedback {
+    font-size: 0.92em;
+    color: var(--ink-muted);
+  }
+
+  .reading-q-item.is-right .reading-q-feedback,
+  .reading-q-row.is-right .reading-q-feedback {
+    color: #2f7d4f;
+  }
+
+  .reading-q-item.is-wrong .reading-q-feedback,
+  .reading-q-row.is-wrong .reading-q-feedback {
+    color: #b8433c;
+  }
+
+  /* 点词浮窗 */
+  .reading-pop {
+    position: fixed;
+    z-index: 60;
+    width: 300px;
+    max-height: 46vh;
+    overflow-y: auto;
+    padding: 14px 16px;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    background-color: var(--paper);
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.13);
+    font-family: var(--font-body);
+    font-size: 0.76em;
+    line-height: 1.65;
+  }
+
+  .reading-pop[hidden] {
+    display: none;
+  }
+
+  .reading-pop-head {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+
+  .reading-pop-word {
+    font-family: var(--font-print);
+    font-size: 1.32em;
+    font-weight: 700;
+  }
+
+  .reading-pop-phonetic {
+    color: var(--ink-muted);
+    font-size: 0.92em;
+  }
+
+  .reading-pop-ref {
+    margin: 4px 0 0;
+    color: var(--ink-muted);
+    font-size: 0.9em;
+    text-indent: 0;
+  }
+
+  .reading-pop-pos {
+    margin: 8px 0 2px;
+    color: var(--ink-muted);
+    font-size: 0.88em;
+  }
+
+  .reading-pop-meaning {
+    margin: 0 0 8px;
+    text-indent: 0;
+  }
+
+  .reading-pop-example {
+    margin: 6px 0 0;
+    padding-left: 9px;
+    border-left: 2px solid var(--rule);
+    color: var(--ink-muted);
+    font-size: 0.95em;
+    text-indent: 0;
+  }
+
+  .reading-pop-example-zh {
+    display: block;
+    margin-top: 2px;
+    opacity: 0.85;
+  }
+
+  .reading-pop-empty {
+    margin: 0;
+    color: var(--ink-muted);
+    text-indent: 0;
+  }
+
+  .pane-head--sub {
+    margin-top: 19px;
+    padding-bottom: 10px;
+  }
+
+  .pane-title--sub {
+    font-size: 0.92em;
+  }
+
+  .seg {
+    display: inline-flex;
+    flex: none;
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    overflow: hidden;
+  }
+
+  .seg[hidden] {
+    display: none;
+  }
+
+  .seg-btn {
+    padding: 4px 10px;
+    border: none;
+    background: none;
+    color: var(--ink-muted);
+    font-family: inherit;
+    font-size: 0.68em;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+  }
+
+  .seg-btn + .seg-btn {
+    border-left: 1px solid var(--rule);
+  }
+
+  .seg-btn:hover {
+    color: var(--ink);
+  }
+
+  .seg-btn.is-active {
+    background-color: var(--selection);
+    color: var(--ink);
+  }
+
+  .book-shelf {
+    margin-top: 8px;
+  }
+
+  .shelf-item {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    width: 100%;
+    padding: 13px 2px;
+    border: none;
+    border-bottom: 1px solid var(--rule);
+    background: none;
+    color: var(--ink);
+    font-family: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .shelf-item:hover .shelf-title {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .shelf-stage {
+    flex: none;
+    min-width: 4.6em;
+    color: var(--ink-muted);
+    font-size: 0.72em;
+    letter-spacing: 0.04em;
+  }
+
+  .shelf-main {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .shelf-title {
+    display: block;
+    font-size: 0.9em;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  .shelf-sub {
+    display: block;
+    color: var(--ink-muted);
+    font-size: 0.76em;
+    line-height: 1.6;
+  }
+
+  .shelf-meta {
+    flex: none;
+    color: var(--ink-muted);
+    font-size: 0.72em;
+    text-align: right;
+  }
+
+  .story-reader {
+    margin-top: 20px;
+  }
+
+  .story-reader[hidden] {
+    display: none;
+  }
+
+  .reader-head {
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .reader-title {
+    margin: 0;
+    font-size: 1em;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  .reader-sub {
+    display: block;
+    margin-top: 3px;
+    color: var(--ink-muted);
+    font-size: 0.7em;
+  }
+
+  .reader-note {
+    margin: 10px 0 0;
+    color: var(--ink-muted);
+    font-size: 0.66em;
+    line-height: 1.7;
+    text-indent: 0;
+  }
+
+  .reader-chapter {
+    margin-top: 26px;
+  }
+
+  .reader-chapter-title {
+    margin: 0 0 4px;
+    font-size: 0.86em;
+    font-weight: 600;
+  }
+
+  .reader-chapter-sub {
+    margin: 0 0 10px;
+    color: var(--ink-muted);
+    font-size: 0.7em;
+  }
+
+  .reader-para {
+    margin: 0 0 13px;
+    font-family: "Cambria", "Palatino Linotype", "Georgia", "Times New Roman",
+      "Liberation Serif", "Source Serif Pro", "Noto Serif SC", serif;
+    font-size: 0.9em;
+    line-height: 2;
+    text-align: justify;
+    hyphens: auto;
+    text-indent: 0;
+  }
+
+  .reader-zh {
+    margin: -6px 0 16px;
+    color: var(--ink-muted);
+    font-size: 0.78em;
+    line-height: 1.9;
+    text-indent: 0;
+  }
+
+  .reader-zh[hidden] {
+    display: none;
+  }
+
+  .story-word {
+    cursor: pointer;
+    border-radius: 2px;
+  }
+
+  .story-word:hover {
+    background-color: var(--selection);
+  }
+
+  .story-word.is-saved {
+    border-bottom: 1px solid var(--ink-muted);
+  }
+
+  .word-pop {
+    position: fixed;
+    z-index: 40;
+    width: 260px;
+    max-width: calc(100vw - 24px);
+    padding: 12px 14px 10px;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 10px 28px rgba(40, 38, 32, 0.13);
+    font-size: 0.72em;
+    line-height: 1.7;
+  }
+
+  .word-pop[hidden] {
+    display: none;
+  }
+
+  .word-pop::after {
+    content: "";
+    position: absolute;
+    left: var(--arrow-left, 18px);
+    bottom: -5px;
+    width: 8px;
+    height: 8px;
+    border-right: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    background-color: #fff;
+    transform: rotate(45deg);
+  }
+
+  .word-pop.is-below::after {
+    top: -5px;
+    bottom: auto;
+    border: none;
+    border-left: 1px solid var(--rule);
+    border-top: 1px solid var(--rule);
+  }
+
+  .pop-head {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+
+  .pop-word {
+    font-size: 1.12em;
+    font-weight: 600;
+  }
+
+  .pop-phon {
+    color: var(--ink-muted);
+    font-size: 0.92em;
+  }
+
+  .pop-star {
+    margin-left: auto;
+    padding: 0 2px;
+    border: none;
+    background: none;
+    color: #cdc4b2;
+    font-size: 1.1em;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .pop-star.is-on {
+    color: #a4463c;
+  }
+
+  .pop-line {
+    margin: 4px 0 0;
+    text-indent: 0;
+  }
+
+  .pop-pos {
+    margin-right: 6px;
+    color: var(--ink-muted);
+  }
+
+  .pop-explain {
+    margin: 6px 0 0;
+    color: var(--ink-muted);
+    font-size: 0.94em;
+    text-indent: 0;
+  }
+
+  .pop-empty {
+    margin: 4px 0 0;
+    color: var(--ink-muted);
+    text-indent: 0;
+  }
+
+  .word-list {
+    margin-top: 4px;
+  }
+
+  .word-item {
+    border-bottom: 1px solid #ece6d8;
+  }
+
+  .word-item summary {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    padding: 11px 2px;
+    list-style: none;
+    cursor: pointer;
+  }
+
+  .word-item summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .word-name {
+    font-size: 0.9em;
+    font-weight: 600;
+  }
+
+  .word-phon {
+    color: var(--ink-muted);
+    font-size: 0.72em;
+  }
+
+  .word-brief {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    color: var(--ink-muted);
+    font-size: 0.74em;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .word-status {
+    flex: none;
+    font-size: 0.64em;
+    letter-spacing: 0.04em;
+  }
+
+  .word-status[data-status="known"] {
+    color: #5c7a5c;
+  }
+
+  .word-status[data-status="fuzzy"] {
+    color: #a4803c;
+  }
+
+  .word-status[data-status="unknown"] {
+    color: #a4463c;
+  }
+
+  .favorite-btn {
+    flex: none;
+    padding: 0 2px;
+    border: none;
+    background: none;
+    color: #cdc4b2;
+    font-size: 0.9em;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .favorite-btn.is-on {
+    color: #a4463c;
+  }
+
+  .word-detail {
+    padding: 4px 2px 14px;
+    font-size: 0.8em;
+    line-height: 1.9;
+  }
+
+  .word-detail p {
+    margin: 0 0 4px;
+    text-indent: 0;
+    text-align: left;
+  }
+
+  .word-pos {
+    color: var(--ink-muted);
+  }
+
+  .word-example-en {
+    margin-top: 6px !important;
+  }
+
+  .word-inline-example {
+    margin: 0;
+    padding: 0 2px 11px;
+    color: var(--ink-muted);
+    font-family: "Cambria", "Palatino Linotype", "Georgia", "Times New Roman", serif;
+    font-size: 0.74em;
+    line-height: 1.8;
+    text-indent: 0;
+    text-align: left;
+  }
+
+  .word-example-zh {
+    color: var(--ink-muted);
+  }
+
+  .word-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .word-actions button.is-on {
+    border-color: var(--ink-muted);
+    color: var(--ink);
+  }
+
+  .stat-grid {
+    display: flex;
+    gap: 42px;
+    margin-top: 24px;
+  }
+
+  .stat {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .stat strong {
+    font-family: var(--font-print);
+    font-size: 1.6em;
+    font-weight: 600;
+  }
+
+  .stat span {
+    color: var(--ink-muted);
+    font-size: 0.68em;
+    letter-spacing: 0.06em;
+  }
+
+  .stat-heading {
+    margin: 30px 0 8px;
+    font-size: 0.8em;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+  }
+
+  #calendarView[hidden],
+  #statsOverview[hidden],
+  #masteredView[hidden] {
+    display: none;
+  }
+
+  .cal-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin: 26px 0 18px;
+  }
+
+  .cal-nav {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    border: 1px solid var(--rule);
+    border-radius: 50%;
+    background: none;
+    color: var(--ink-muted);
+    cursor: pointer;
+    transition: color 0.15s ease, border-color 0.15s ease;
+  }
+
+  .cal-nav:hover {
+    color: var(--ink);
+    border-color: var(--ink-muted);
+  }
+
+  .cal-month {
+    min-width: 7em;
+    font-size: 0.86em;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-align: center;
+  }
+
+  .cal-weekdays,
+  .cal-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 2px;
+  }
+
+  .cal-weekdays {
+    margin-bottom: 6px;
+  }
+
+  .cal-weekdays span {
+    color: var(--ink-muted);
+    font-size: 0.66em;
+    text-align: center;
+  }
+
+  .cal-cell {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    min-height: 54px;
+    padding: 4px 0;
+    border: none;
+    background: none;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 0.68em;
+    line-height: 1.2;
+    cursor: default;
+    border-radius: 4px;
+  }
+
+  .cal-cell.is-day {
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+  }
+
+  .cal-cell.is-day:hover {
+    background-color: rgba(0, 0, 0, 0.04);
+  }
+
+  .cal-cell.is-selected {
+    background-color: rgba(0, 0, 0, 0.06);
+  }
+
+  .cal-cell.is-blank {
+    visibility: hidden;
+  }
+
+  .cal-cell.is-today {
+    box-shadow: inset 0 0 0 1px var(--ink-muted);
+  }
+
+  .cal-day {
+    color: var(--ink-muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* 有学习 = 实心点；没有 = 浅灰小点。 */
+  .cal-dot {
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background-color: #e2dbcc;
+  }
+
+  .cal-dot.is-active {
+    background-color: #6b5a45;
+  }
+
+  .cal-summary {
+    margin: 18px 0 0;
+    color: var(--ink-muted);
+    font-size: 0.7em;
+    text-indent: 0;
+  }
+
+  .cal-detail {
+    display: flex;
+    gap: 28px;
+    margin-top: 16px;
+    padding: 14px 16px;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+  }
+
+  .cal-detail[hidden] {
+    display: none;
+  }
+
+  .cal-detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .cal-detail-item strong {
+    font-size: 1.02em;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .cal-detail-item span {
+    color: var(--ink-muted);
+    font-size: 0.66em;
+  }
+
+  .cal-detail-date {
+    margin-left: auto;
+    align-self: center;
+    color: var(--ink-muted);
+    font-size: 0.68em;
+  }
+
+  .stat--link {
+    cursor: pointer;
+  }
+
+  .stat--link strong,
+  .stat--link span {
+    transition: color 0.15s ease;
+  }
+
+  .stat--link:hover strong,
+  .stat--link:hover span {
+    color: #a4463c;
+  }
+
+  .stat--link:focus-visible {
+    outline: 1px solid var(--ink-muted);
+    outline-offset: 4px;
+  }
+
+  .mastered-item {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    padding: 10px 2px;
+    border-bottom: 1px solid #ece6d8;
+  }
+
+  .mastered-word {
+    flex: none;
+    min-width: 8em;
+    font-size: 0.86em;
+    font-weight: 600;
+  }
+
+  .mastered-phon {
+    flex: none;
+    color: var(--ink-muted);
+    font-size: 0.7em;
+  }
+
+  .mastered-brief {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    color: var(--ink-muted);
+    font-size: 0.74em;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .mastered-badge {
+    flex: none;
+    color: var(--ink-muted);
+    font-size: 0.62em;
+    letter-spacing: 0.03em;
+  }
+
+  .mastered-remove {
+    flex: none;
+    padding: 2px 8px;
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    background: none;
+    color: var(--ink-muted);
+    font-family: inherit;
+    font-size: 0.64em;
+    cursor: pointer;
+  }
+
+  .mastered-remove:hover {
+    border-color: #a4463c;
+    color: #a4463c;
+  }
+
+  .stat-book {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 9px 0;
+    border-bottom: 1px solid #ece6d8;
+    font-size: 0.78em;
+  }
+
+  .stat-book-name {
+    flex: none;
+    width: 12em;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .stat-bar {
+    flex: 1;
+    height: 4px;
+    background-color: var(--selection);
+  }
+
+  .stat-bar span {
+    display: block;
+    height: 100%;
+    background-color: var(--ink-muted);
+  }
+
+  .stat-book-num {
+    flex: none;
+    color: var(--ink-muted);
+    font-size: 0.9em;
+  }
+
+  .stat-day {
+    display: flex;
+    justify-content: space-between;
+    padding: 7px 0;
+    border-bottom: 1px solid #ece6d8;
+    color: var(--ink-muted);
+    font-size: 0.76em;
+  }
+
+  .stat-empty {
+    color: var(--ink-muted);
+    font-size: 0.76em;
+  }
+
+  .flash {
+    padding-top: 6px;
+  }
+
+  .flash[hidden],
+  .flash-actions[hidden] {
+    display: none;
+  }
+
+  .flash-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+
+  .flash-progress {
+    color: var(--ink-muted);
+    font-size: 0.72em;
+    letter-spacing: 0.06em;
+  }
+
+  .flash-stage {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .flash-stage[hidden] {
+    display: none;
+  }
+
+  .flash-nav {
+    flex: none;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    color: var(--ink-muted);
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.16s ease, color 0.16s ease, opacity 0.16s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .flash-nav:hover:not(:disabled) {
+    background: var(--selection);
+    color: var(--ink);
+  }
+
+  .flash-nav:active:not(:disabled) {
+    background: var(--rule);
+  }
+
+  .flash-nav:disabled {
+    opacity: 0.25;
+    cursor: default;
+  }
+
+  .flash-nav svg {
+    display: block;
+  }
+
+  .flash-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    min-height: 300px;
+    flex: 1;
+    min-width: 0;
+    padding: 30px 26px;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    background-color: #fff;
+    cursor: pointer;
+  }
+
+  .flash-front {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .flash-word {
+    font-family: var(--font-print);
+    font-size: 2.1em;
+    line-height: 1.3;
+  }
+
+  .flash-phonetic {
+    margin-top: 6px;
+    color: var(--ink-muted);
+    font-size: 0.9em;
+  }
+
+  .flash-tip {
+    margin-top: 28px;
+    color: var(--ink-muted);
+    font-size: 0.66em;
+    letter-spacing: 0.04em;
+  }
+
+  .flash-back {
+    position: relative;
+    width: 100%;
+  }
+
+  .flash-star {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    padding: 2px 4px;
+    border: none;
+    background: none;
+    color: #cdc4b2;
+    font-size: 1.1em;
+    line-height: 1;
+    cursor: pointer;
+    transition: color 0.15s ease;
+  }
+
+  .flash-star:hover {
+    color: #b0a691;
+  }
+
+  .flash-star.is-on {
+    color: #d9a441;
+  }
+
+  .flash-close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: none;
+    color: var(--ink-muted);
+    cursor: pointer;
+    transition: color 0.15s ease, background-color 0.15s ease;
+  }
+
+  .flash-close:hover {
+    color: var(--ink);
+    background-color: rgba(0, 0, 0, 0.05);
+  }
+
+  .flash-star:hover {
+    color: #a4463c;
+  }
+
+  .flash-star.is-on {
+    color: #a4463c;
+  }
+
+  .flash-back p {
+    text-indent: 0;
+    text-align: left;
+  }
+
+  .flash-back .word-example-en {
+    margin-top: 10px;
+  }
+
+  .flash-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 18px;
+  }
+
+  .flash-actions button {
+    min-width: 100px;
+    justify-content: center;
+  }
+
+  .flash-done {
+    padding: 34px 0 24px;
+    text-align: center;
+  }
+
+  .flash-done-title {
+    margin: 0 0 6px;
+    font-size: 0.92em;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+
+  .flash-done-sub {
+    margin: 0 0 22px;
+    color: var(--ink-muted);
+    font-size: 0.72em;
+    text-indent: 0;
+  }
+
+  .flash-stats {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    margin-bottom: 26px;
+  }
+
+  .flash-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 3.2em;
+  }
+
+  .flash-stat strong {
+    font-size: 1.16em;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.1;
+  }
+
+  .flash-stat span {
+    color: var(--ink-muted);
+    font-size: 0.66em;
+    letter-spacing: 0.04em;
+  }
+
+  /* 三档全掌握、半熟、陌生，用深浅区分而不是刺眼的红绿。 */
+  .flash-stat--known strong {
+    color: #4a7c59;
+  }
+
+  .flash-stat--fuzzy strong {
+    color: #b8892f;
+  }
+
+  .flash-stat--unknown strong {
+    color: #9c5a54;
+  }
+
+  /* 完成页的三个动作按钮居中。 */
+  .flash-done .story-actions {
+    justify-content: center;
+  }
+
+  .flash-done p {
+    text-align: center;
+    text-indent: 0;
+    font-size: 0.9em;
+  }
+
+  .quiz {
+    padding-top: 6px;
+  }
+
+  .quiz[hidden] {
+    display: none;
+  }
+
+  .quiz-card {
+    padding: 30px 0 22px;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    text-align: center;
+  }
+
+  .quiz-word {
+    display: block;
+    font-family: "Cambria", "Palatino Linotype", "Georgia", "Times New Roman", serif;
+    font-size: 1.5em;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+  }
+
+  .quiz-phonetic {
+    display: block;
+    margin-top: 6px;
+    color: var(--ink-muted);
+    font-size: 0.76em;
+  }
+
+  .quiz-options {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 20px;
+  }
+
+  .quiz-option {
+    padding: 11px 14px;
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    background: none;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 0.78em;
+    line-height: 1.6;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.12s ease, border-color 0.12s ease;
+  }
+
+  .quiz-option:hover:not(:disabled) {
+    border-color: var(--ink-muted);
+  }
+
+  .quiz-option.is-right {
+    border-color: #5c7a5c;
+    color: #3d5c3d;
+    background-color: #f1f5f0;
+  }
+
+  .quiz-option.is-wrong {
+    border-color: #a4463c;
+    color: #8c3a30;
+    background-color: #fbf0ef;
+  }
+
+  .quiz-option:disabled {
+    cursor: default;
+  }
+
+  .quiz-done {
+    padding: 24px 0;
+  }
+
+  .quiz-done p {
+    text-align: center;
+    text-indent: 0;
+    font-size: 0.9em;
+  }
+
+  .theme-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 4px;
+  }
+
+  .theme-swatch {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 5px 12px;
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    background: none;
+    color: var(--ink-muted);
+    font-family: inherit;
+    font-size: 0.72em;
+    cursor: pointer;
+  }
+
+  .theme-swatch:hover {
+    border-color: var(--ink-muted);
+    color: var(--ink);
+  }
+
+  .theme-swatch.is-active {
+    border-color: var(--ink-muted);
+    color: var(--ink);
+  }
+
+  .swatch-dot {
+    width: 12px;
+    height: 12px;
+    border: 1px solid var(--rule);
+    border-radius: 50%;
+  }
+
+  .settings-note {
+    flex: 1;
+    min-width: 0;
+    color: var(--ink-muted);
+    font-size: 0.74em;
+    text-indent: 0;
+  }
+
+  .font-list {
+    margin-top: 8px;
+  }
+
+  .font-row {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .font-row:last-child {
+    border-bottom: none;
+  }
+
+  .font-row-head {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+
+  .font-name {
+    font-size: 0.84em;
+    font-weight: 600;
+  }
+
+  .font-note {
+    color: var(--ink-muted);
+    font-size: 0.68em;
+  }
+
+  .font-apply {
+    margin-left: auto;
+    padding: 4px 12px;
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    background: none;
+    color: var(--ink-muted);
+    font-family: inherit;
+    font-size: 0.72em;
+    cursor: pointer;
+  }
+
+  .font-apply:hover {
+    border-color: var(--ink-muted);
+    color: var(--ink);
+  }
+
+  .font-apply.is-active {
+    border-color: var(--ink-muted);
+    color: var(--ink);
+  }
+
+  .plain-btn {
+    padding: 5px 14px;
+    border: 1px solid var(--rule);
+    border-radius: 5px;
+    background: none;
+    color: var(--ink-muted);
+    font-family: inherit;
+    font-size: 0.74em;
+    cursor: pointer;
+  }
+
+  .plain-btn:hover {
+    border-color: var(--ink-muted);
+    color: var(--ink);
+  }
+
+  /* 键盘聚焦时不要出现生硬的黑色轮廓。 */
+  .plain-btn:focus-visible {
+    outline: 1px solid var(--rule);
+    outline-offset: 2px;
+  }
+
+  .plain-btn:focus:not(:focus-visible) {
+    outline: none;
+  }
+
+  .font-sample {
+    margin-top: 10px;
+    font-size: 0.92em;
+    line-height: 1.9;
+  }
+
+  .font-sample p {
+    margin: 0 0 6px;
+    text-indent: 0;
+    text-align: left;
+  }
+
+  .font-sample-small {
+    color: var(--ink-muted);
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .settings-section {
+    margin-top: 30px;
+    padding-top: 18px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .page-head + .settings-section {
+    margin-top: 26px;
+    padding-top: 0;
+    border-top: none;
+  }
+
+  .settings-title {
+    margin: 0 0 8px;
+    font-size: 0.8em;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+  }
+
+  .settings-row {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+  }
+
+  .settings-row input {
+    flex: 1;
+    min-width: 0;
+    padding: 5px 0;
+    border: none;
+    border-bottom: 1px solid var(--rule);
+    border-radius: 0;
+    background: none;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 0.76em;
+  }
+
+  .settings-row input:focus {
+    outline: none;
+    border-bottom-color: var(--ink-muted);
+  }
+
+  .settings-row button {
+    flex: none;
+  }
+
+  .llm-providers {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 14px;
+  }
+
+  .llm-row {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr 1fr 1.2fr auto;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .llm-row input {
+    min-width: 0;
+    padding: 5px 0;
+    border: none;
+    border-bottom: 1px solid var(--rule);
+    border-radius: 0;
+    background: none;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 0.76em;
+  }
+
+  .llm-row input:focus {
+    outline: none;
+    border-bottom-color: var(--ink-muted);
+  }
+
+  .llm-foot {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 16px;
+  }
+
+  #storyHome {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+  }
+
+  #storyHome[hidden] {
+    display: none;
+  }
+
+  .story-lead {
+    margin: 0 0 0.35em;
+    font-size: 1.42em;
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: 0.01em;
+    text-indent: 0;
+  }
+
+  .story-sub {
+    margin: 0 0 1.5em;
+    color: var(--ink-muted);
+    font-size: 0.82em;
+    text-indent: 0;
+  }
+
+  #storyPrompt,
+  #situationInput {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    background-color: #fff;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 0.95em;
+    line-height: 1.85;
+    resize: vertical;
+  }
+
+  #storyPrompt {
+    min-height: 96px;
+  }
+
+  #storyPrompt::placeholder,
+  #situationInput::placeholder {
+    color: #a8a59b;
+  }
+
+  #storyPrompt:focus,
+  #situationInput:focus {
+    outline: none;
+    border-color: var(--ink-muted);
+    box-shadow: 0 0 0 3px var(--selection);
+  }
+
+  .chat-input textarea {
+    padding: 8px 10px;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    background-color: #fff;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 0.8em;
+    line-height: 1.7;
+  }
+
+  .chat-input textarea:focus {
+    outline: none;
+    border-color: var(--ink-muted);
+  }
+
+  .story-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .story-actions button,
+  .story-toolbar-actions button,
+  .chat-head button,
+  #chatSend,
+  .settings-row button,
+  .llm-row button,
+  .llm-foot button {
+    padding: 5px 14px;
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    background: none;
+    color: var(--ink-muted);
+    font-family: inherit;
+    font-size: 0.74em;
+    cursor: pointer;
+  }
+
+  .story-actions button:hover:not(:disabled),
+  .story-toolbar-actions button:hover:not(:disabled),
+  .chat-head button:hover:not(:disabled),
+  #chatSend:hover:not(:disabled),
+  .settings-row button:hover:not(:disabled),
+  .llm-row button:hover:not(:disabled),
+  .llm-foot button:hover:not(:disabled) {
+    border-color: var(--ink-muted);
+    color: var(--ink);
+  }
+
+  .story-actions button:disabled,
+  .story-toolbar-actions button:disabled,
+  #chatSend:disabled,
+  .settings-row button:disabled,
+  .llm-row button:disabled,
+  .llm-foot button:disabled {
+    opacity: 0.5;
+    cursor: default;
+  }
+
+  .story-actions button.is-ghost {
+    color: var(--ink-muted);
+  }
+
+  .story-candidates {
+    display: flex;
+    flex-direction: column;
+    margin-top: 6px;
+  }
+
+  .story-candidate {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1px;
+    width: 100%;
+    padding: 11px 2px;
+    border: none;
+    border-bottom: 1px solid #ece6d8;
+    background: none;
+    color: var(--ink);
+    font-family: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .story-candidate:last-child {
+    border-bottom: none;
+  }
+
+  .story-candidate:hover .candidate-title {
+    color: #a4463c;
+  }
+
+  .candidate-title {
+    font-size: 0.88em;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+  }
+
+  .candidate-blurb {
+    color: var(--ink-muted);
+    font-size: 0.72em;
+  }
+
+  .story-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 1.6em;
+    padding-bottom: 1em;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .story-by {
+    color: var(--ink-muted);
+    font-size: 0.72em;
+    letter-spacing: 0.06em;
+  }
+
+  .story-toolbar-actions {
+    display: flex;
+    gap: 8px;
+  }
+
+  .story-body {
+    line-height: 1.95;
+  }
+
+  .story-related {
+    margin-top: 48px;
+    padding-top: 18px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .story-related[hidden] {
+    display: none;
+  }
+
+  .story-related-label {
+    display: block;
+    color: var(--ink-muted);
+    font-size: 0.68em;
+    letter-spacing: 0.08em;
+    text-indent: 0;
+  }
+
+  .story-related-title {
+    display: block;
+    margin-top: 6px;
+    padding: 0;
+    border: none;
+    background: none;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 0.95em;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .story-related-title:hover {
+    color: #a4463c;
+  }
+
+  #page-story {
+    display: flex;
+    overflow: hidden;
+  }
+
+  #page-story[hidden] {
+    display: none;
+  }
+
+  .story-main {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    overflow-y: auto;
+  }
+
+  .chat-panel {
+    display: flex;
+    flex-direction: column;
+    flex: none;
+    position: relative;
+    width: 322px;
+    min-width: 240px;
+    height: 100%;
+    padding: 16px 18px 14px;
+    border-left: 1px solid var(--rule);
+  }
+
+  .chat-panel[hidden] {
+    display: none;
+  }
+
+  .chat-resizer {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: -4px;
+    width: 8px;
+    cursor: col-resize;
+    touch-action: none;
+    background-color: transparent;
+    transition: background-color 0.15s ease;
+  }
+
+  .chat-resizer:hover,
+  html.is-resizing .chat-resizer {
+    background-color: var(--rule);
+  }
+
+  html.is-resizing {
+    cursor: col-resize;
+    user-select: none;
+  }
+
+  .story-assistant.is-streaming::after {
+    content: "";
+    display: inline-block;
+    width: 0.45em;
+    height: 0.95em;
+    margin-left: 2px;
+    vertical-align: -0.12em;
+    background-color: var(--ink-muted);
+    animation: stream-caret 1s steps(2, start) infinite;
+  }
+
+  @keyframes stream-caret {
+    50% {
+      opacity: 0;
+    }
+  }
+
+  .chat-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .chat-title {
+    font-size: 0.9em;
+    font-weight: 600;
+  }
+
+  .chat-body {
+    flex: 1;
+    min-height: 0;
+    margin: 12px 0;
+    overflow-y: auto;
+  }
+
+  .chat-input {
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+  }
+
+  .chat-input textarea {
+    flex: 1;
+    min-width: 0;
+    resize: none;
+  }
+
+  .hot-list {
+    margin: 2px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .hot-list li {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    padding: 10px 4px;
+    border-bottom: 1px solid #ece6d8;
+    font-size: 0.86em;
+  }
+
+  .hot-item {
+    cursor: pointer;
+    transition: background-color 120ms ease;
+  }
+
+  .hot-item:hover {
+    background-color: var(--selection);
+  }
+
+  .hot-item:active {
+    background-color: #ddd2b8;
+  }
+
+  .hot-list li:last-child {
+    border-bottom: 0;
+  }
+
+  .hot-rank {
+    flex: none;
+    width: 1.6em;
+    color: var(--ink-muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .hot-list li:nth-child(-n + 3) .hot-rank {
+    color: #a4463c;
+    font-weight: 600;
+  }
+
+  .hot-title {
+    flex: 1;
+    line-height: 1.6;
+  }
+
+  .hot-heat {
+    flex: none;
+    color: var(--ink-muted);
+    font-size: 0.86em;
+  }
+
+  .cookie-form {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  .cookie-form[hidden] {
+    display: none;
+  }
+
+  .cookie-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 5px 10px;
+    border: 1px solid #cdc4b2;
+    border-radius: 4px;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 0.76em;
+  }
+
+  .cookie-form button {
+    flex: none;
+    padding: 5px 14px;
+    border: 1px solid #cdc4b2;
+    border-radius: 4px;
+    background-color: #fbf9f3;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 0.76em;
+    cursor: pointer;
+  }
+
+  .meta {
+    margin: 0 0 2.4em;
+    padding-bottom: 1.4em;
+    border-bottom: 1px solid var(--rule);
+    color: var(--ink-muted);
+    font-size: 0.78em;
+    letter-spacing: 0.08em;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    margin: 2em 0 0.7em;
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: 0.01em;
+  }
+
+  h1 {
+    margin-top: 0;
+    font-size: 1.65em;
+  }
+
+  h2 {
+    font-size: 1.3em;
+  }
+
+  h3 {
+    font-size: 1.12em;
+  }
+
+  h4,
+  h5,
+  h6 {
+    font-size: 1em;
+  }
+
+  p {
+    margin: 0 0 1.1em;
+    text-indent: 2em;
+    text-align: justify;
+    hyphens: auto;
+  }
+
+  a {
+    color: var(--ink);
+    text-decoration-color: #b9b0a0;
+    text-underline-offset: 0.2em;
+  }
+
+  a:hover {
+    text-decoration-color: var(--ink);
+  }
+
+  strong {
+    font-weight: 600;
+  }
+
+  ul,
+  ol {
+    margin: 0 0 1.1em;
+    padding-left: 1.6em;
+  }
+
+  li {
+    margin-bottom: 0.35em;
+  }
+
+  blockquote {
+    margin: 1.6em 0;
+    padding: 0.2em 0 0.2em 1.1em;
+    border-left: 2px solid var(--rule);
+    color: var(--ink-muted);
+  }
+
+  blockquote p {
+    margin-bottom: 0.6em;
+    text-indent: 0;
+  }
+
+  hr {
+    margin: 2.4em auto;
+    width: 30%;
+    border: 0;
+    border-top: 1px solid var(--rule);
+  }
+
+  code {
+    padding: 0.1em 0.32em;
+    background-color: var(--code-bg);
+    border-radius: 3px;
+    font-family: "Cascadia Mono", Consolas, "SFMono-Regular", Menlo, monospace;
+    font-size: 0.86em;
+  }
+
+  pre {
+    margin: 1.4em 0;
+    padding: 1em 1.1em;
+    background-color: var(--code-bg);
+    border-radius: 4px;
+    overflow-x: auto;
+  }
+
+  pre code {
+    padding: 0;
+    background: none;
+    font-size: 0.82em;
+    line-height: 1.7;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: #ddd6c7;
+    border-radius: 5px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background-color: transparent;
+  }
+
+  @media (max-width: 620px) {
+    .sidebar {
+      width: 96px;
+    }
+
+    .brand {
+      padding: 0 14px;
+      letter-spacing: 0.1em;
+    }
+
+    .nav-item {
+      padding: 0 14px;
+    }
+
+    .reader,
+    .page-inner {
+      padding-left: 22px;
+      padding-right: 22px;
+    }
+
+    .llm-row {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  @media (max-width: 700px) {
+    #page-story.is-chatting .story-main {
+      display: none;
+    }
+
+    .chat-panel {
+      width: 100%;
+      min-width: 0;
+    }
+
+    .chat-resizer {
+      display: none;
+    }
+  }
+</style>
+</head>
+<body>
+  <aside class="sidebar" data-tauri-drag-region>
+    <span class="brand" data-tauri-drag-region>SlackCat</span>
+    <nav class="nav" id="nav">
+      <button type="button" class="nav-item is-active" data-page="story">故事</button>
+      <button type="button" class="nav-item" data-page="words">英语</button>
+      <button type="button" class="nav-item" data-page="zhihu">热榜</button>
+      <button type="button" class="nav-item" data-page="settings">设置</button>
+    </nav>
+  </aside>
+
+  <div class="shell">
+    <header class="topbar" data-tauri-drag-region>
+      <div class="window-actions">
+        <button type="button" class="bar-btn" id="winMinimize" title="最小化" aria-label="最小化">—</button>
+        <button type="button" class="bar-btn" id="winClose" title="收进托盘" aria-label="收进托盘">×</button>
+      </div>
+    </header>
+
+    <main class="pages">
+    <section class="page" id="page-story">
+      <div class="story-main" id="storyMain">
+        <article class="reader" id="storyHome">
+          <p class="story-lead">今天，想听一个什么故事？</p>
+          <div class="story-input">
+            <textarea id="storyPrompt" rows="3" placeholder="古今多少事，都可以从这里听起"></textarea>
+          </div>
+          <p class="menu-status" id="storyStatus"></p>
+          <div class="story-random">
+            <div class="story-random-head">
+              <span class="story-random-label">或者，随便听一段</span>
+              <button type="button" class="icon-btn" id="storyShuffle" title="换一批" aria-label="换一批">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><polyline points="20 4 20 11 13 11"/></svg>
+              </button>
+            </div>
+            <div class="story-candidates" id="storyCandidates"></div>
+          </div>
+          <p class="story-link-row">
+            <button type="button" class="story-link" id="storySituationToggle">心里有事？说说我的经历</button>
+          </p>
+        </article>
+
+        <article class="reader" id="storyView" hidden>
+          <div class="story-toolbar">
+            <span class="story-by" id="storyBy"></span>
+            <div class="story-toolbar-actions">
+              <button type="button" id="storyDeepen">深入聊聊</button>
+              <button type="button" id="storyBack">回到开始</button>
+            </div>
+          </div>
+          <p class="menu-status" id="storyViewStatus"></p>
+          <div class="story-body" id="storyBody"></div>
+          <div class="story-related" id="storyRelated" hidden>
+            <span class="story-related-label">另一个故事</span>
+            <button type="button" class="story-related-title" id="storyRelatedBtn"></button>
+          </div>
+        </article>
+      </div>
+
+      <aside class="chat-panel" id="chatDrawer" hidden>
+        <div class="chat-resizer" id="chatResizer" title="拖动调整宽度，双击恢复默认"></div>
+        <header class="chat-head">
+          <span class="chat-title">深入聊聊</span>
+          <button type="button" id="chatClose">收起</button>
+        </header>
+        <div class="chat-body" id="chatBody"></div>
+        <div class="chat-input">
+          <textarea id="chatInput" rows="2" placeholder="如果是你，会怎么选？"></textarea>
+          <button type="button" id="chatSend">发送</button>
+        </div>
+        <p class="menu-status" id="chatStatus"></p>
+      </aside>
+    </section>
+
+    <section class="page" id="page-words" hidden>
+      <div class="words-shell">
+        <div class="words-tabs" id="wordsTabs">
+          <button type="button" class="words-tab is-active" data-word-tab="today">今日单词</button>
+          <button type="button" class="words-tab" data-word-tab="reading">阅读</button>
+          <button type="button" class="words-tab" data-word-tab="books">故事</button>
+          <button type="button" class="words-tab" data-word-tab="library">我的书库</button>
+          <button type="button" class="words-tab" data-word-tab="stats">学习记录</button>
+          <button type="button" class="words-tab" data-word-tab="favorites">收藏本</button>
+        </div>
+
+        <div class="words-body">
+          <section class="words-pane" id="pane-today">
+            <div class="pane-head" id="todayHead">
+              <div>
+                <h2 class="pane-title">今日单词</h2>
+                <p class="page-meta"><span id="todayDate"></span><span id="todayProgress"></span></p>
+              </div>
+              <div class="pane-actions">
+                <button type="button" class="plain-btn" id="todayFlashBtn">翻卡</button>
+                <button type="button" class="plain-btn" id="todayQuizBtn">测验</button>
+              </div>
+            </div>
+            <p class="menu-status" id="todayStatus"></p>
+            <div class="word-list" id="todayList"></div>
+
+            <div class="flash" id="todayFlash" hidden>
+              <div class="flash-head">
+                <span class="flash-progress" id="flashProgress"></span>
+                <button type="button" class="flash-close" id="flashExit" title="退出翻卡" aria-label="退出翻卡">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+                </button>
+              </div>
+              <div class="flash-stage" id="flashStage">
+                <button type="button" class="flash-nav" id="flashPrev" title="上一张" aria-label="上一张">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <div class="flash-card" id="flashCard">
+                  <button type="button" class="flash-star" id="flashStar" hidden title="收藏" aria-label="收藏">☆</button>
+                  <div class="flash-front">
+                    <span class="flash-word" id="flashWord"></span>
+                    <span class="flash-phonetic" id="flashPhonetic"></span>
+                    <span class="flash-tip" id="flashTip">点击卡片或按空格看释义</span>
+                  </div>
+                  <div class="flash-back" id="flashBack" hidden></div>
+                </div>
+                <button type="button" class="flash-nav" id="flashNext" title="下一张" aria-label="下一张">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+              </div>
+              <div class="flash-actions" id="flashActions">
+                <button type="button" class="plain-btn" id="flashUnknown">不认识</button>
+                <button type="button" class="plain-btn" id="flashFuzzy">模糊</button>
+                <button type="button" class="plain-btn" id="flashKnown">认识</button>
+              </div>
+              <div class="flash-done" id="flashDone" hidden>
+                <p class="flash-done-title" id="flashDoneTitle"></p>
+                <p class="flash-done-sub" id="flashDoneSub"></p>
+                <div class="flash-stats" id="flashStats">
+                  <div class="flash-stat flash-stat--known">
+                    <strong id="flashKnownCount">0</strong><span>认识</span>
+                  </div>
+                  <div class="flash-stat flash-stat--fuzzy">
+                    <strong id="flashFuzzyCount">0</strong><span>模糊</span>
+                  </div>
+                  <div class="flash-stat flash-stat--unknown">
+                    <strong id="flashUnknownCount">0</strong><span>不认识</span>
+                  </div>
+                </div>
+                <div class="story-actions">
+                  <button type="button" id="flashQuiz">进入测验</button>
+                  <button type="button" id="flashAgain">再过一遍</button>
+                  <button type="button" id="flashClose">退出</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="quiz" id="todayQuiz" hidden>
+              <div class="flash-head">
+                <span class="flash-progress" id="quizProgress"></span>
+                <button type="button" class="plain-btn" id="quizExit">退出测验</button>
+              </div>
+              <div class="quiz-card">
+                <span class="quiz-word" id="quizWord"></span>
+                <span class="quiz-phonetic" id="quizPhonetic"></span>
+              </div>
+              <div class="quiz-options" id="quizOptions"></div>
+              <p class="menu-status" id="quizStatus"></p>
+              <div class="quiz-done" id="quizDone" hidden>
+                <p id="quizResult"></p>
+                <div class="story-actions">
+                  <button type="button" id="quizRestart">再测一次</button>
+                  <button type="button" id="quizFinish">结束</button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="words-pane words-pane--wide" id="pane-reading" hidden>
+            <div class="pane-head">
+              <div>
+                <h2 class="pane-title" id="readingTitle">阅读</h2>
+                <p class="page-meta" id="readingMeta"></p>
+              </div>
+              <div class="pane-actions">
+                <button type="button" class="plain-btn" id="readingPrev" hidden>上一篇</button>
+                <button type="button" class="plain-btn" id="readingNext" hidden>下一篇</button>
+                <button type="button" class="plain-btn" id="readingQuestions">题目</button>
+                <button type="button" class="plain-btn" id="readingBack" hidden>返回阅读</button>
+              </div>
+            </div>
+            <p class="menu-status" id="readingStatus"></p>
+
+            <div class="reading-split" id="readingSplit">
+              <div class="reading-col reading-col--passage">
+                <article class="reading-article" id="readingArticle"></article>
+              </div>
+              <div class="reading-col reading-col--questions">
+                <div class="reading-q-head">
+                  <span class="reading-q-score" id="readingScore"></span>
+                  <button type="button" class="plain-btn" id="readingSubmit">提交</button>
+                </div>
+                <div class="reading-q-list" id="readingQuestionsList"></div>
+              </div>
+            </div>
+
+            <div class="reading-pop" id="readingPop" hidden></div>
+          </section>
+
+          <section class="words-pane words-pane--wide" id="pane-books" hidden>
+            <div class="pane-head">
+              <div>
+                <h2 class="pane-title" id="booksTitle">故事</h2>
+                <p class="page-meta" id="booksMeta"></p>
+              </div>
+              <div class="pane-actions">
+                <button type="button" class="plain-btn" id="booksBack" hidden>返回书目</button>
+                <div class="seg" id="booksLang">
+                  <button type="button" class="seg-btn is-active" data-lang="both">双语</button>
+                  <button type="button" class="seg-btn" data-lang="en">纯英</button>
+                </div>
+              </div>
+            </div>
+            <p class="menu-status" id="booksStatus"></p>
+            <div class="book-shelf" id="booksShelf"></div>
+            <article class="story-reader" id="booksReader" hidden></article>
+            <div class="word-pop" id="wordPop" hidden></div>
+          </section>
+
+          <section class="words-pane" id="pane-library" hidden>
+            <div class="pane-head">
+              <div>
+                <h2 class="pane-title">我的书库</h2>
+                <p class="page-meta" id="libraryMeta">词书导入与牛津书虫图书都在这里</p>
+              </div>
+              <div class="pane-actions">
+                <div class="seg" id="librarySwitch">
+                  <button type="button" class="seg-btn is-active" data-lib="words">我的词书</button>
+                  <button type="button" class="seg-btn" data-lib="books">我的图书</button>
+                </div>
+              </div>
+            </div>
+
+            <div id="libraryWordsView">
+            <div class="pane-head pane-head--sub">
+              <div>
+                <h2 class="pane-title pane-title--sub">我的词书</h2>
+                <p class="page-meta">一章一个 txt，导入后自动按书和章节归档</p>
+              </div>
+              <div class="pane-actions">
+                <button type="button" class="plain-btn" id="templateBtn">导入模板</button>
+                <button type="button" class="plain-btn" id="importBtn">导入章节</button>
+                <button type="button" class="plain-btn" id="createBookBtn">新建词书</button>
+              </div>
+            </div>
+
+            <div class="library-row">
+              <label class="library-label" for="dailyBookSelect">今日单词来源</label>
+              <select id="dailyBookSelect"></select>
+              <span class="library-hint">改完后从下一次计划开始生效</span>
+            </div>
+
+            <div class="book-create" id="bookCreate" hidden>
+              <input type="text" id="bookTitleInput" placeholder="词书名称，例如 新概念英语 2">
+              <button type="button" id="bookCreateConfirm">创建</button>
+              <button type="button" id="bookCreateCancel">取消</button>
+            </div>
+
+            <input type="file" id="wordFile" accept=".txt,text/plain" hidden>
+
+            <div class="word-import" id="importPanel" hidden>
+              <p class="word-import-info" id="importInfo"></p>
+              <p class="menu-status" id="importStatus"></p>
+              <label class="word-replace">
+                <input type="checkbox" id="wordReplace"> 替换本章（删除文件里没有的词）
+              </label>
+              <div class="story-actions">
+                <button type="button" id="importConfirm">确认导入</button>
+                <button type="button" id="importCancel">取消</button>
+              </div>
+            </div>
+
+            <div class="template-panel" id="templatePanel" hidden>
+              <pre class="template-text" id="templateText"></pre>
+              <p class="menu-status" id="templateStatus"></p>
+              <div class="story-actions">
+                <button type="button" id="templateSave">保存到数据目录</button>
+                <button type="button" id="templateCopy">复制</button>
+                <button type="button" id="templateClose">关闭</button>
+              </div>
+            </div>
+
+            <p class="menu-status" id="libraryStatus"></p>
+            <div class="book-list" id="bookList"></div>
+            <div class="chapter-words" id="chapterWords" hidden></div>
+            </div>
+
+            <div id="libraryBooksView" hidden>
+              <div class="pane-head pane-head--sub">
+                <div>
+                  <h2 class="pane-title pane-title--sub">我的图书</h2>
+                  <p class="page-meta" id="libraryBooksMeta">牛津书虫分级读物 · 公版经典简化改写</p>
+                </div>
+              </div>
+              <div class="book-shelf" id="libraryShelf"></div>
+            </div>
+          </section>
+
+          <section class="words-pane" id="pane-stats" hidden>
+            <div class="pane-head">
+              <div>
+                <h2 class="pane-title" id="statsTitle">学习记录</h2>
+                <p class="page-meta" id="statsMeta">首次见面即认识，或不同日期累计 5 次认识，才算掌握</p>
+              </div>
+              <div class="pane-actions">
+                <button type="button" class="plain-btn" id="masteredBack" hidden>返回记录</button>
+              </div>
+            </div>
+
+            <div id="statsOverview">
+              <div class="stat-grid">
+                <div class="stat stat--link" id="statMasteredCard" role="button" tabindex="0" title="点开查看已掌握单词">
+                  <strong id="statMastered">0</strong><span>已掌握单词 ›</span>
+                </div>
+                <div class="stat stat--link" id="statDaysCard" role="button" tabindex="0" title="点开查看学习日历">
+                  <strong id="statDays">0</strong><span>累计学习天数 ›</span>
+                </div>
+                <div class="stat"><strong id="statHours">0.0</strong><span>累计学时 (h)</span></div>
+                <div class="stat"><strong id="statBooks">0</strong><span>学过的词书</span></div>
+              </div>
+              <h3 class="stat-heading">词书进度</h3>
+              <div class="stat-books" id="statBooksList"></div>
+              <h3 class="stat-heading">每天掌握</h3>
+              <div class="stat-daily" id="statDailyList"></div>
+            </div>
+
+            <div id="calendarView" hidden>
+              <div class="cal-bar">
+                <button type="button" class="cal-nav" id="calPrev" title="上一个月" aria-label="上一个月">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <span class="cal-month" id="calMonth"></span>
+                <button type="button" class="cal-nav" id="calNext" title="下一个月" aria-label="下一个月">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+              </div>
+              <div class="cal-weekdays">
+                <span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span>
+              </div>
+              <div class="cal-grid" id="calGrid"></div>
+              <p class="cal-summary" id="calSummary"></p>
+              <div class="cal-detail" id="calDetail" hidden>
+                <div class="cal-detail-item">
+                  <strong id="calDetailWords">0</strong><span>学习单词</span>
+                </div>
+                <div class="cal-detail-item">
+                  <strong id="calDetailTime">0 分</strong><span>学习时长</span>
+                </div>
+                <span class="cal-detail-date" id="calDetailDate"></span>
+              </div>
+            </div>
+
+            <div id="masteredView" hidden>
+              <p class="menu-status" id="masteredStatus"></p>
+              <div class="word-list" id="masteredList"></div>
+            </div>
+          </section>
+
+          <section class="words-pane" id="pane-favorites" hidden>
+            <div class="pane-head">
+              <div>
+                <h2 class="pane-title">收藏本</h2>
+                <p class="page-meta">词书单词与故事生词都收在这里，不区分来源</p>
+              </div>
+            </div>
+            <p class="menu-status" id="favoritesStatus"></p>
+            <div class="word-list" id="favoritesList"></div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="page-zhihu" hidden>
+      <div class="page-inner">
+        <header class="page-head">
+          <div>
+            <h1 class="page-title">知乎热榜</h1>
+            <p class="page-meta"><span id="zhihuUpdated"></span><span id="zhihuExpiry"></span></p>
+          </div>
+          <div class="page-actions">
+            <button type="button" class="icon-btn" id="zhihuRefresh" title="刷新" aria-label="刷新">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><polyline points="20 4 20 11 13 11"/></svg>
+            </button>
+          </div>
+        </header>
+        <p class="menu-status" id="zhihuStatus"></p>
+        <ol class="hot-list" id="zhihuList"></ol>
+      </div>
+    </section>
+
+
+    <section class="page" id="page-settings" hidden>
+      <div class="page-inner">
+        <header class="page-head">
+          <div>
+            <h1 class="page-title">设置</h1>
+            <p class="page-meta">修改后立即生效，无需重启</p>
+          </div>
+        </header>
+
+        <section class="settings-section">
+          <h4 class="settings-title">外观</h4>
+          <div class="theme-row">
+            <button type="button" class="theme-swatch is-active" data-theme="white">
+              <span class="swatch-dot" style="background: #fbfbf9"></span>软白
+            </button>
+            <button type="button" class="theme-swatch" data-theme="pure">
+              <span class="swatch-dot" style="background: #ffffff"></span>纯白
+            </button>
+            <button type="button" class="theme-swatch" data-theme="beige">
+              <span class="swatch-dot" style="background: #f7f4ec"></span>米色
+            </button>
+            <button type="button" class="theme-swatch" data-theme="gray">
+              <span class="swatch-dot" style="background: #f4f4f2"></span>浅灰
+            </button>
+            <button type="button" class="theme-swatch" data-theme="green">
+              <span class="swatch-dot" style="background: #f1f5f1"></span>淡青
+            </button>
+          </div>
+          <div class="settings-row">
+            <span class="settings-note">当前字体：<span id="fontCurrent">微软雅黑</span></span>
+            <button type="button" id="fontPreview">预览并更换</button>
+          </div>
+        </section>
+
+        <section class="settings-section">
+          <h4 class="settings-title">数据目录</h4>
+          <div class="settings-row">
+            <input type="text" id="dataDirInput" spellcheck="false">
+            <button type="button" id="dataDirApply">应用</button>
+            <button type="button" id="dataDirOpen">打开</button>
+            <button type="button" id="dataDirReset">恢复默认</button>
+          </div>
+          <p class="menu-status" id="dataDirHint"></p>
+        </section>
+
+        <section class="settings-section">
+          <h4 class="settings-title">模型配置</h4>
+          <p class="page-meta">按顺序尝试，失败自动切换到下一个</p>
+          <div class="llm-providers" id="llmProviders"></div>
+          <div class="llm-foot">
+            <button type="button" id="llmAdd">添加提供商</button>
+            <button type="button" id="llmSave">保存</button>
+          </div>
+          <p class="menu-status" id="llmStatus"></p>
+        </section>
+      </div>
+    </section>
+
+    <section class="page" id="page-situation" hidden>
+      <div class="page-inner">
+        <header class="page-head">
+          <div>
+            <h1 class="page-title">说说我的经历</h1>
+            <p class="page-meta">我会找几位处境相近的人，讲讲他们当时怎么选、后来怎样</p>
+          </div>
+          <div class="page-actions">
+            <button type="button" class="plain-btn" id="situationBack">返回故事</button>
+          </div>
+        </header>
+        <div class="situation-form">
+          <textarea id="situationInput" rows="6" placeholder="把眼下的选择、困惑写下来。"></textarea>
+          <div class="story-actions">
+            <button type="button" id="situationSubmit">听听相似的往事</button>
+          </div>
+          <p class="menu-status" id="situationStatus"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="page-fonts" hidden>
+      <div class="page-inner">
+        <header class="page-head">
+          <div>
+            <h1 class="page-title">字体</h1>
+            <p class="page-meta">挑一款读起来最清楚的，点击后立即全局生效</p>
+          </div>
+          <div class="page-actions">
+            <button type="button" class="plain-btn" id="fontBack">返回设置</button>
+          </div>
+        </header>
+
+        <div class="font-list">
+          <article class="font-row">
+            <div class="font-row-head">
+              <span class="font-name">微软雅黑</span>
+              <span class="font-note">Windows 默认界面字体</span>
+              <button type="button" class="font-apply" data-font="yahei">使用这款</button>
+            </div>
+            <div class="font-sample" style="font-family: 'Microsoft YaHei', '微软雅黑', sans-serif">
+              <p>今天，想听一个什么故事？苏轼在黄州写下《定风波》的那年，四十七岁。</p>
+              <p class="font-sample-small">The quick brown fox jumps over the lazy dog. 0123456789 —— 写下你正面对的事，我会找几位处境相近的人，讲讲他们当时怎么选、后来怎样。</p>
+            </div>
+          </article>
+
+          <article class="font-row">
+            <div class="font-row-head">
+              <span class="font-name">等线</span>
+              <span class="font-note">Office 默认字体，笔画均匀</span>
+              <button type="button" class="font-apply" data-font="dengxian">使用这款</button>
+            </div>
+            <div class="font-sample" style="font-family: 'DengXian', '等线', 'Microsoft YaHei', sans-serif">
+              <p>今天，想听一个什么故事？苏轼在黄州写下《定风波》的那年，四十七岁。</p>
+              <p class="font-sample-small">The quick brown fox jumps over the lazy dog. 0123456789 —— 写下你正面对的事，我会找几位处境相近的人，讲讲他们当时怎么选、后来怎样。</p>
+            </div>
+          </article>
+
+          <article class="font-row">
+            <div class="font-row-head">
+              <span class="font-name">思源黑体</span>
+              <span class="font-note">网页常见开源黑体，未安装时回退雅黑</span>
+              <button type="button" class="font-apply" data-font="sourcehan">使用这款</button>
+            </div>
+            <div class="font-sample" style="font-family: 'Source Han Sans SC', 'Noto Sans CJK SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+              <p>今天，想听一个什么故事？苏轼在黄州写下《定风波》的那年，四十七岁。</p>
+              <p class="font-sample-small">The quick brown fox jumps over the lazy dog. 0123456789 —— 写下你正面对的事，我会找几位处境相近的人，讲讲他们当时怎么选、后来怎样。</p>
+            </div>
+          </article>
+
+          <article class="font-row">
+            <div class="font-row-head">
+              <span class="font-name">黑体</span>
+              <span class="font-note">老网站常见，字重偏重</span>
+              <button type="button" class="font-apply" data-font="heiti">使用这款</button>
+            </div>
+            <div class="font-sample" style="font-family: 'SimHei', '黑体', 'Microsoft YaHei', sans-serif">
+              <p>今天，想听一个什么故事？苏轼在黄州写下《定风波》的那年，四十七岁。</p>
+              <p class="font-sample-small">The quick brown fox jumps over the lazy dog. 0123456789 —— 写下你正面对的事，我会找几位处境相近的人，讲讲他们当时怎么选、后来怎样。</p>
+            </div>
+          </article>
+
+          <article class="font-row">
+            <div class="font-row-head">
+              <span class="font-name">宋体</span>
+              <span class="font-note">原来的阅读字体，笔画细，小字号易发虚</span>
+              <button type="button" class="font-apply" data-font="songti">使用这款</button>
+            </div>
+            <div class="font-sample" style="font-family: 'Iowan Old Style', 'Palatino Linotype', Georgia, 'Times New Roman', 'Songti SC', SimSun, serif">
+              <p>今天，想听一个什么故事？苏轼在黄州写下《定风波》的那年，四十七岁。</p>
+              <p class="font-sample-small">The quick brown fox jumps over the lazy dog. 0123456789 —— 写下你正面对的事，我会找几位处境相近的人，讲讲他们当时怎么选、后来怎样。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    </main>
+  </div>
+
+  <script src="markdown.js"></script>
+  <script src="zhihu.js"></script>
+  <script src="story.js"></script>
+  <script src="books.js"></script>
+  <script src="words.js"></script>
+  <script src="settings.js"></script>
+  <script src="nav.js"></script>
+  <script src="appearance.js"></script>
+</body>
+</html>
